@@ -11,7 +11,7 @@
   --bg: #f6f5f3; --surface: #ffffff; --fg: #1d1b1a; --muted: #6b6461; --line: #e2dedb;
   --tkd: #1f4f9c; --tkd-soft: #e2eaf7; --kb: #a3262a; --kb-soft: #f6e4e3;
   --sd: #b4540f; --sd-soft: #f8e9dc; --wr: #2f6b3a; --wr-soft: #e1efe3; --ct: #6b3fa0; --ct-soft: #ece4f6;
-  --st: #be123c; --st-soft: #fbe4ea; --wg: #0f766e; --wg-soft: #dcf3f0; --bj: #4338ca; --bj-soft: #e5e7fb;
+  --st: #be123c; --st-soft: #fbe4ea; --wg: #0f766e; --wg-soft: #dcf3f0; --bj: #4338ca; --bj-soft: #e5e7fb; --sb: #0369a1; --sb-soft: #e0f0fa;
   --display: "Barlow Condensed", "Arial Narrow", Arial, sans-serif;
   --body: "Source Sans 3", "Segoe UI", system-ui, sans-serif;
 }
@@ -19,13 +19,13 @@
   :root:not([data-theme="light"]) {
     --bg: #161414; --surface: #1f1c1c; --fg: #eeeae7; --muted: #a39b97; --line: #353030;
     --tkd: #7fa6ea; --tkd-soft: #1f2a3d; --kb: #e0686b; --kb-soft: #3a2223;
-    --sd: #f0a060; --sd-soft: #3b2a1c; --wr: #7cc48a; --wr-soft: #1e3324; --ct: #b79be6; --ct-soft: #2c2240; --st: #fb7185; --st-soft: #3b1a24; --wg: #5eead4; --wg-soft: #133430; --bj: #a5b4fc; --bj-soft: #23254a; color-scheme: dark;
+    --sd: #f0a060; --sd-soft: #3b2a1c; --wr: #7cc48a; --wr-soft: #1e3324; --ct: #b79be6; --ct-soft: #2c2240; --st: #fb7185; --st-soft: #3b1a24; --wg: #5eead4; --wg-soft: #133430; --bj: #a5b4fc; --bj-soft: #23254a; --sb: #7dd3fc; --sb-soft: #13293a; color-scheme: dark;
   }
 }
 :root[data-theme="dark"] {
   --bg: #161414; --surface: #1f1c1c; --fg: #eeeae7; --muted: #a39b97; --line: #353030;
   --tkd: #7fa6ea; --tkd-soft: #1f2a3d; --kb: #e0686b; --kb-soft: #3a2223;
-    --sd: #f0a060; --sd-soft: #3b2a1c; --wr: #7cc48a; --wr-soft: #1e3324; --ct: #b79be6; --ct-soft: #2c2240; --st: #fb7185; --st-soft: #3b1a24; --wg: #5eead4; --wg-soft: #133430; --bj: #a5b4fc; --bj-soft: #23254a; color-scheme: dark;
+    --sd: #f0a060; --sd-soft: #3b2a1c; --wr: #7cc48a; --wr-soft: #1e3324; --ct: #b79be6; --ct-soft: #2c2240; --st: #fb7185; --st-soft: #3b1a24; --wg: #5eead4; --wg-soft: #133430; --bj: #a5b4fc; --bj-soft: #23254a; --sb: #7dd3fc; --sb-soft: #13293a; color-scheme: dark;
 }
 body { margin: 0; background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 16px; line-height: 1.5; }
 .wrap {
@@ -79,6 +79,7 @@ h2 { font-size: 1.7rem; }
 .sheet.st { --c: var(--st); --soft: var(--st-soft); }
 .sheet.wg { --c: var(--wg); --soft: var(--wg-soft); }
 .sheet.bj { --c: var(--bj); --soft: var(--bj-soft); }
+.sheet.sb { --c: var(--sb); --soft: var(--sb-soft); }
 .back { display: inline-block; margin-bottom: 10px; font-size: .9rem; color: var(--muted); text-decoration: none; }
 .back:hover, .back:focus-visible { color: var(--fg); text-decoration: underline; }
 </style>
@@ -118,7 +119,7 @@ h2 { font-size: 1.7rem; }
   <header>
     <a class="back" href="index.html">← All combo sheets</a>
     <h1>MMA Lessons</h1>
-    <p class="lede">Three must-do lessons: striking, wrestling and BJJ. Every technique is grouped by its first move and links to the moment it's shown in the video.</p>
+    <p class="lede">Four must-do lessons: striking, wrestling, BJJ and Combat Sambo. Every technique is grouped by its first move and links to the moment it's shown in the video.</p>
   </header>
 
   <div class="sheets">
@@ -152,10 +153,21 @@ h2 { font-size: 1.7rem; }
       <span class="open">Open lesson →</span>
       </div>
     </a>
+    <a class="sheet sb" href="mma-sambo.html">
+      <img class="sheet-img" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Grand_Prix_Paris_de_Sambo_2017_IMG_2682_%2834801055922%29.jpg/960px-Grand_Prix_Paris_de_Sambo_2017_IMG_2682_%2834801055922%29.jpg" srcset="https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Grand_Prix_Paris_de_Sambo_2017_IMG_2682_%2834801055922%29.jpg/500px-Grand_Prix_Paris_de_Sambo_2017_IMG_2682_%2834801055922%29.jpg 500w, https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Grand_Prix_Paris_de_Sambo_2017_IMG_2682_%2834801055922%29.jpg/960px-Grand_Prix_Paris_de_Sambo_2017_IMG_2682_%2834801055922%29.jpg 960w, https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Grand_Prix_Paris_de_Sambo_2017_IMG_2682_%2834801055922%29.jpg/1280px-Grand_Prix_Paris_de_Sambo_2017_IMG_2682_%2834801055922%29.jpg 1280w" sizes="(max-width: 600px) 100vw, 380px" width="960" height="640" alt="Two Sambo fighters in red and blue jackets and shorts grappling at the 2017 Paris Grand Prix" loading="lazy" decoding="async">
+      <div class="sheet-body">
+      <h2>Lesson 4: Combat Sambo</h2>
+      <div class="stats"><span class="stat">113 techniques</span><span class="stat">8 videos</span><span class="stat">1130 reps/day</span></div>
+      <p>Falls, throws, leg locks, arm locks, chokes and ground fighting.</p>
+      <p class="groups">Fall and roll · Throw or take down · Grab the foot (ankle and foot locks) · Catch the kick · Opponent down or turtled → leg lock · Wrap the leg (knee locks) · From mount → arm lock · Grab the wrist (wrist locks) · Chain arm and leg locks · From behind or the side → choke or neck crank · Caught in a headlock or choke → escape · Caught in a lock → escape and counter · On your back → fight from the bottom · On top → ground offence</p>
+      <span class="open">Open lesson →</span>
+      </div>
+    </a>
   </div>
 
-  <p class="footer">Start with Lesson 1, then work through Lessons 2 and 3. Each lesson lists its videos first, then the techniques by group.</p>
+  <p class="footer">Start with Lesson 1, then work through Lessons 2 to 4. Each lesson lists its videos first, then the techniques by group.</p>
   <p class="credits">Photos from Unsplash, free to use under the Unsplash licence: <a href="https://unsplash.com/photos/man-wearing-boxing-gloves-punching-HapGMtCiJ5Q" target="_blank" rel="noopener">Striking</a>, <a href="https://unsplash.com/photos/two-wrestlers-grappling-on-a-mat-during-a-match-rY-NLTOPmXc" target="_blank" rel="noopener">Wrestling</a>, <a href="https://unsplash.com/photos/shallow-focus-photo-of-two-man-playing-taekwondo-Yf1SegAI84o" target="_blank" rel="noopener">BJJ</a>.</p>
+  <p class="credits">Sambo photo: <a href="https://commons.wikimedia.org/wiki/File:Grand_Prix_Paris_de_Sambo_2017_IMG_2682_(34801055922).jpg" target="_blank" rel="noopener">Grand Prix Paris de Sambo 2017</a> by CFS Sambo France, <a href="https://creativecommons.org/licenses/by-sa/2.0/" target="_blank" rel="noopener">CC BY-SA 2.0</a>, via Wikimedia Commons.</p>
 </div>
 </body>
 </html>
