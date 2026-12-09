@@ -66,6 +66,11 @@ h2 { font-size: 1.7rem; }
 .track-title { font-size: 1.9rem; color: var(--fg); }
 .track-purpose { margin: 2px 0 0; color: var(--muted); }
 .optional { font-family: var(--body); font-size: .75rem; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); border: 1px solid var(--line); border-radius: 999px; padding: 2px 8px; vertical-align: middle; }
+.sheet { padding: 0; overflow: hidden; gap: 0; }
+.sheet-img { display: block; width: 100%; max-width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; background: var(--soft); }
+.sheet-body { display: grid; gap: 10px; align-content: start; padding: 16px 20px 20px; min-width: 0; }
+.credits { font-size: .8rem; color: var(--muted); margin: 0; }
+.credits a { color: var(--muted); }
 .theme-toggle {
   position: fixed; z-index: 20;
   top: calc(12px + env(safe-area-inset-top, 0px));
@@ -126,18 +131,24 @@ h2 { font-size: 1.7rem; }
     </div>
     <div class="sheets">
     <a class="sheet mm" href="mma.html">
+      <img class="sheet-img" src="https://images.unsplash.com/photo-1680022702604-292f21514497?fit=crop&auto=format&q=70&w=800&h=450" srcset="https://images.unsplash.com/photo-1680022702604-292f21514497?fit=crop&auto=format&q=70&w=480&h=270 480w, https://images.unsplash.com/photo-1680022702604-292f21514497?fit=crop&auto=format&q=70&w=800&h=450 800w, https://images.unsplash.com/photo-1680022702604-292f21514497?fit=crop&auto=format&q=70&w=1200&h=675 1200w" sizes="(max-width: 600px) 100vw, 380px" width="800" height="450" alt="Two MMA fighters in a cage" loading="lazy" decoding="async">
+      <div class="sheet-body">
       <h2>MMA Lessons</h2>
       <div class="stats"><span class="stat">3 lessons</span><span class="stat">234 techniques</span><span class="stat">33 videos</span></div>
       <p>Must-do fundamentals: striking, wrestling and BJJ, from Duane Ludwig's Tao of MMA, GSP and Matt Arroyo.</p>
       <p class="groups">Lesson 1: Striking · Lesson 2: Wrestling · Lesson 3: BJJ</p>
       <span class="open">Open lessons →</span>
+      </div>
     </a>
     <a class="sheet wr" href="wrestling.html">
+      <img class="sheet-img" src="https://images.unsplash.com/photo-1541337082051-5959dbb57d5d?fit=crop&auto=format&q=70&w=800&h=450" srcset="https://images.unsplash.com/photo-1541337082051-5959dbb57d5d?fit=crop&auto=format&q=70&w=480&h=270 480w, https://images.unsplash.com/photo-1541337082051-5959dbb57d5d?fit=crop&auto=format&q=70&w=800&h=450 800w, https://images.unsplash.com/photo-1541337082051-5959dbb57d5d?fit=crop&auto=format&q=70&w=1200&h=675 1200w" sizes="(max-width: 600px) 100vw, 380px" width="800" height="450" alt="Two wrestlers scrambling on the mat" loading="lazy" decoding="async">
+      <div class="sheet-body">
       <h2>Wrestling <span class="optional">Optional</span></h2>
       <div class="stats"><span class="stat">21 techniques</span><span class="stat">11 videos</span></div>
       <p>Takedowns, throws and the scarf-hold system.</p>
       <p class="groups">Level change · Clinch or underhook · Catch their kick · From the scarf hold</p>
       <span class="open">Open sheet →</span>
+      </div>
     </a>
     </div>
   </section>
@@ -150,18 +161,24 @@ h2 { font-size: 1.7rem; }
     </div>
     <div class="sheets">
     <a class="sheet" href="taekwondo.html">
+      <img class="sheet-img" src="https://images.unsplash.com/photo-1767971162450-9477017b2cb1?fit=crop&auto=format&q=70&w=800&h=450" srcset="https://images.unsplash.com/photo-1767971162450-9477017b2cb1?fit=crop&auto=format&q=70&w=480&h=270 480w, https://images.unsplash.com/photo-1767971162450-9477017b2cb1?fit=crop&auto=format&q=70&w=800&h=450 800w, https://images.unsplash.com/photo-1767971162450-9477017b2cb1?fit=crop&auto=format&q=70&w=1200&h=675 1200w" sizes="(max-width: 600px) 100vw, 380px" width="800" height="450" alt="Two taekwondo fighters in body protectors during a match" loading="lazy" decoding="async">
+      <div class="sheet-body">
       <h2>Taekwondo</h2>
       <div class="stats"><span class="stat">22 combos</span><span class="stat">4 videos</span><span class="stat">220 reps/day</span></div>
       <p>Sparring combos from Tae Kwon Do Fury, W1 Taekwondo and JYMOON Taekwondo.</p>
       <p class="groups">Cut kick · Back-leg cut · Retreat step · Roundhouse · Fake, tap or check · Defence first</p>
       <span class="open">Open sheet →</span>
+      </div>
     </a>
     <a class="sheet kb" href="kickboxing.html">
+      <img class="sheet-img" src="https://images.unsplash.com/photo-1525680996651-0222228be6f0?fit=crop&auto=format&q=70&w=800&h=450" srcset="https://images.unsplash.com/photo-1525680996651-0222228be6f0?fit=crop&auto=format&q=70&w=480&h=270 480w, https://images.unsplash.com/photo-1525680996651-0222228be6f0?fit=crop&auto=format&q=70&w=800&h=450 800w, https://images.unsplash.com/photo-1525680996651-0222228be6f0?fit=crop&auto=format&q=70&w=1200&h=675 1200w" sizes="(max-width: 600px) 100vw, 380px" width="800" height="450" alt="A Muay Thai fighter kicking an opponent in the ring" loading="lazy" decoding="async">
+      <div class="sheet-body">
       <h2>Kickboxing</h2>
       <div class="stats"><span class="stat">48 combos</span><span class="stat">5 videos</span><span class="stat">480 reps/day</span></div>
       <p>Offence, counters and anti-pressure moves from Jeff Chan (MMAShredded).</p>
       <p class="groups">Jab · Cross · Hook · Low or calf kick · Body or rear kick · Trap or sweep · Defence first</p>
       <span class="open">Open sheet →</span>
+      </div>
     </a>
     </div>
   </section>
@@ -174,23 +191,30 @@ h2 { font-size: 1.7rem; }
     </div>
     <div class="sheets">
     <a class="sheet sd" href="sanda.html">
+      <img class="sheet-img" src="https://images.unsplash.com/photo-1773289337835-7703c1f03d59?fit=crop&auto=format&q=70&w=800&h=450" srcset="https://images.unsplash.com/photo-1773289337835-7703c1f03d59?fit=crop&auto=format&q=70&w=480&h=270 480w, https://images.unsplash.com/photo-1773289337835-7703c1f03d59?fit=crop&auto=format&q=70&w=800&h=450 800w, https://images.unsplash.com/photo-1773289337835-7703c1f03d59?fit=crop&auto=format&q=70&w=1200&h=675 1200w" sizes="(max-width: 600px) 100vw, 380px" width="800" height="450" alt="Two fighters sparring in a ring, one throwing a kick" loading="lazy" decoding="async">
+      <div class="sheet-body">
       <h2>Sanda</h2>
       <div class="stats"><span class="stat">20 combos</span><span class="stat">5 videos</span><span class="stat">200 reps/day</span></div>
       <p>Striking into double-leg and single-leg takedowns, kick catches and trips.</p>
       <p class="groups">Knee tap · Hand feint or punch · Kick or kick feint · Catch their kick · Parry their jab</p>
       <span class="open">Open sheet →</span>
+      </div>
     </a>
     <a class="sheet ct" href="counters.html">
+      <img class="sheet-img" src="https://images.unsplash.com/photo-1517438322307-e67111335449?fit=crop&auto=format&q=70&w=800&h=450" srcset="https://images.unsplash.com/photo-1517438322307-e67111335449?fit=crop&auto=format&q=70&w=480&h=270 480w, https://images.unsplash.com/photo-1517438322307-e67111335449?fit=crop&auto=format&q=70&w=800&h=450 800w, https://images.unsplash.com/photo-1517438322307-e67111335449?fit=crop&auto=format&q=70&w=1200&h=675 1200w" sizes="(max-width: 600px) 100vw, 380px" width="800" height="450" alt="Two people sparring in a boxing gym" loading="lazy" decoding="async">
+      <div class="sheet-body">
       <h2>Counters</h2>
       <div class="stats"><span class="stat">41 counters</span><span class="stat">15 videos</span><span class="stat">410 reps/day</span></div>
       <p>Answers to punches, kicks, elbows, takedowns and the scarf hold.</p>
       <p class="groups">Parry · Slip or duck · Cover up · Skip back · Check, block or jam · Block and hold · Stop the shot · Leg caught · Replant · Frame</p>
       <span class="open">Open sheet →</span>
+      </div>
     </a>
     </div>
   </section>
 
   <p class="footer">How to use: work through the tracks in order. In each sheet, watch the videos first, then drill each group. Techniques that start with the same move are grouped together, so you can practise the follow-ups side by side.</p>
+  <p class="credits">Photos from Unsplash, free to use under the Unsplash licence: <a href="https://unsplash.com/photos/a-couple-of-men-standing-next-to-each-other-in-a-cage-wEvO6fsQiG4" target="_blank" rel="noopener">MMA</a>, <a href="https://unsplash.com/photos/two-men-diving-on-floor-TxxSLvOvfCk" target="_blank" rel="noopener">Wrestling</a>, <a href="https://unsplash.com/photos/two-fighters-competing-in-a-martial-arts-match-J26TT4wzMEE" target="_blank" rel="noopener">Taekwondo</a>, <a href="https://unsplash.com/photos/muay-thai-boxer-kick-opponent-h8sl-oNcat0" target="_blank" rel="noopener">Kickboxing</a>, <a href="https://unsplash.com/photos/two-boxers-sparring-in-a-boxing-ring-aXz04TFpxPE" target="_blank" rel="noopener">Sanda</a>, <a href="https://unsplash.com/photos/two-men-sparring-inside-boxing-gym-FH6JcaCrYJ0" target="_blank" rel="noopener">Counters</a>.</p>
 </div>
 </body>
 </html>

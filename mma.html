@@ -59,6 +59,11 @@ h2 { font-size: 1.7rem; }
 .open { font-weight: 600; color: var(--c); }
 .footer { font-size: .85rem; color: var(--muted); border-top: 1px solid var(--line); padding-top: 14px; }
 
+.sheet { padding: 0; overflow: hidden; gap: 0; }
+.sheet-img { display: block; width: 100%; max-width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; background: var(--soft); }
+.sheet-body { display: grid; gap: 10px; align-content: start; padding: 16px 20px 20px; min-width: 0; }
+.credits { font-size: .8rem; color: var(--muted); margin: 0; }
+.credits a { color: var(--muted); }
 .theme-toggle {
   position: fixed; z-index: 20;
   top: calc(12px + env(safe-area-inset-top, 0px));
@@ -118,29 +123,39 @@ h2 { font-size: 1.7rem; }
 
   <div class="sheets">
     <a class="sheet st" href="mma-striking.html">
+      <img class="sheet-img" src="https://images.unsplash.com/photo-1787750440263-96f8eae1eda2?fit=crop&auto=format&q=70&w=800&h=450" srcset="https://images.unsplash.com/photo-1787750440263-96f8eae1eda2?fit=crop&auto=format&q=70&w=480&h=270 480w, https://images.unsplash.com/photo-1787750440263-96f8eae1eda2?fit=crop&auto=format&q=70&w=800&h=450 800w, https://images.unsplash.com/photo-1787750440263-96f8eae1eda2?fit=crop&auto=format&q=70&w=1200&h=675 1200w" sizes="(max-width: 600px) 100vw, 380px" width="800" height="450" alt="A fighter in boxing gloves throwing a punch" loading="lazy" decoding="async">
+      <div class="sheet-body">
       <h2>Lesson 1: Striking</h2>
       <div class="stats"><span class="stat">62 techniques</span><span class="stat">9 videos</span><span class="stat">620 reps/day</span></div>
       <p>Stance, footwork, angles, punches, kicks and clinch strikes.</p>
       <p class="groups">Set the stance · Step (linear footwork) · Shuffle or pendulum to an angle · Disguise the angle · Punch · Kick or knee · Defend first · Clinch or elbow · Drill it</p>
       <span class="open">Open lesson →</span>
+      </div>
     </a>
     <a class="sheet wg" href="mma-wrestling.html">
+      <img class="sheet-img" src="https://images.unsplash.com/photo-1770772858570-d424034311e0?fit=crop&auto=format&q=70&w=800&h=450" srcset="https://images.unsplash.com/photo-1770772858570-d424034311e0?fit=crop&auto=format&q=70&w=480&h=270 480w, https://images.unsplash.com/photo-1770772858570-d424034311e0?fit=crop&auto=format&q=70&w=800&h=450 800w, https://images.unsplash.com/photo-1770772858570-d424034311e0?fit=crop&auto=format&q=70&w=1200&h=675 1200w" sizes="(max-width: 600px) 100vw, 380px" width="800" height="450" alt="Two wrestlers grappling on a mat during a match" loading="lazy" decoding="async">
+      <div class="sheet-body">
       <h2>Lesson 2: Wrestling</h2>
       <div class="stats"><span class="stat">85 techniques</span><span class="stat">8 videos</span><span class="stat">850 reps/day</span></div>
       <p>Takedowns, clinch work, cage work and the von Flue choke.</p>
       <p class="groups">Move (wrestling footwork) · Level change (shoot) · Double leg at the cage → chain · Pummel (over-under) · Take the back (from the clinch) · Take an angle · Duck under · Collar tie, reach or slap · Shoulder pin and arm control · Arm drag · Stiff arm · Defend the shot · Guillotine and von Flue</p>
       <span class="open">Open lesson →</span>
+      </div>
     </a>
     <a class="sheet bj" href="mma-bjj.html">
+      <img class="sheet-img" src="https://images.unsplash.com/photo-1564415315949-7a0c4c73aab4?fit=crop&auto=format&q=70&w=800&h=450" srcset="https://images.unsplash.com/photo-1564415315949-7a0c4c73aab4?fit=crop&auto=format&q=70&w=480&h=270 480w, https://images.unsplash.com/photo-1564415315949-7a0c4c73aab4?fit=crop&auto=format&q=70&w=800&h=450 800w, https://images.unsplash.com/photo-1564415315949-7a0c4c73aab4?fit=crop&auto=format&q=70&w=1200&h=675 1200w" sizes="(max-width: 600px) 100vw, 380px" width="800" height="450" alt="Two grapplers in gis on the mat" loading="lazy" decoding="async">
+      <div class="sheet-body">
       <h2>Lesson 3: BJJ</h2>
       <div class="stats"><span class="stat">87 techniques</span><span class="stat">18 videos</span><span class="stat">870 reps/day</span></div>
       <p>Guard, passing, pressure, submissions and escapes.</p>
       <p class="groups">Move on the mat · From guard (bottom) · Triangle (from guard) · In their guard (top) · Top pressure (side control) · From mount (top) · Isolate the arm (Americana, kimura) · From the back (top) · Escape the mount · Escape side control · Escape the back · Grab a leg or the neck</p>
       <span class="open">Open lesson →</span>
+      </div>
     </a>
   </div>
 
   <p class="footer">Start with Lesson 1, then work through Lessons 2 and 3. Each lesson lists its videos first, then the techniques by group.</p>
+  <p class="credits">Photos from Unsplash, free to use under the Unsplash licence: <a href="https://unsplash.com/photos/man-wearing-boxing-gloves-punching-HapGMtCiJ5Q" target="_blank" rel="noopener">Striking</a>, <a href="https://unsplash.com/photos/two-wrestlers-grappling-on-a-mat-during-a-match-rY-NLTOPmXc" target="_blank" rel="noopener">Wrestling</a>, <a href="https://unsplash.com/photos/shallow-focus-photo-of-two-man-playing-taekwondo-Yf1SegAI84o" target="_blank" rel="noopener">BJJ</a>.</p>
 </div>
 </body>
 </html>
