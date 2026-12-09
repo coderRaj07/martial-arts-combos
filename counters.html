@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Counters Sheet</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Source+Sans+3:wght@400;600&display=swap">
+<style>
+/* Layout: one narrow reading column; video key up top, then move groups A–G as compact lists with step chips */
+:root {
+  --bg: #f6f5f3;
+  --surface: #ffffff;
+  --fg: #1d1b1a;
+  --muted: #6b6461;
+  --line: #e2dedb;
+  --accent: #6b3fa0;
+  --accent-soft: #ece4f6;
+  --chip: #eeebe8;
+  --display: "Barlow Condensed", "Arial Narrow", Arial, sans-serif;
+  --body: "Source Sans 3", "Segoe UI", system-ui, sans-serif;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #161414; --surface: #1f1c1c; --fg: #eeeae7; --muted: #a39b97;
+    --line: #353030; --accent: #b79be6; --accent-soft: #2c2240; --chip: #2b2727;
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #161414; --surface: #1f1c1c; --fg: #eeeae7; --muted: #a39b97;
+  --line: #353030; --accent: #b79be6; --accent-soft: #2c2240; --chip: #2b2727;
+  color-scheme: dark;
+}
+body { margin: 0; background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 16px; line-height: 1.5; }
+.wrap {
+  max-width: 760px; margin: 0 auto;
+  padding-block: 64px 56px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 32px;
+}
+h1, h2 { font-family: var(--display); font-weight: 700; letter-spacing: .01em; text-wrap: balance; margin: 0; line-height: 1.1; }
+h1 { font-size: 2.4rem; }
+h2 { font-size: 1.5rem; display: flex; align-items: baseline; gap: 10px; }
+h2 .letter { color: var(--accent); }
+h2 .count { font-family: var(--body); font-size: .85rem; font-weight: 600; color: var(--muted); }
+.lede { color: var(--muted); margin: 8px 0 0; max-width: 62ch; }
+.label { font-size: .75rem; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); margin: 0 0 10px; }
+
+.videos { background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 16px 18px; }
+.videos ol { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
+.videos li { display: grid; grid-template-columns: 44px 1fr; gap: 10px; align-items: baseline; }
+.videos li > div { min-width: 0; }
+.vtag { font-family: var(--display); font-weight: 700; font-size: 1.05rem; color: var(--accent); }
+.videos a { color: var(--fg); font-weight: 600; text-decoration: none; }
+.videos a:hover, .videos a:focus-visible { color: var(--accent); text-decoration: underline; }
+.videos .url { display: block; font-size: .8rem; color: var(--muted); overflow-wrap: anywhere; }
+
+section.group { display: grid; gap: 10px; }
+.combos { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--line); }
+.combos li { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 8px; padding: 10px 0; border-bottom: 1px solid var(--line); }
+.steps { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 6px; flex: 1 1 320px; min-width: 0; }
+.step { background: var(--chip); border-radius: 5px; padding: 1px 8px; font-size: .95rem; }
+.arrow { color: var(--muted); font-size: .9rem; }
+.src { font-family: var(--display); font-weight: 600; font-size: .85rem; color: var(--accent); background: var(--accent-soft); border-radius: 999px; padding: 1px 10px; white-space: nowrap; text-decoration: none; font-variant-numeric: tabular-nums; }
+.src::after { content: " ▸"; font-size: .7rem; }
+.src:hover, .src:focus-visible { background: var(--accent); color: var(--surface); outline: none; }
+.footer a { color: var(--accent); }
+.note { font-size: .8rem; color: var(--muted); font-style: italic; flex-basis: 100%; }
+.footer { font-size: .85rem; color: var(--muted); border-top: 1px solid var(--line); padding-top: 14px; }
+.back { display: inline-block; margin-bottom: 10px; font-size: .9rem; color: var(--muted); text-decoration: none; }
+.back:hover, .back:focus-visible { color: var(--accent); text-decoration: underline; }
+
+.theme-toggle {
+  position: fixed; z-index: 20;
+  top: calc(12px + env(safe-area-inset-top, 0px));
+  right: max(12px, env(safe-area-inset-right, 0px));
+  display: inline-flex; align-items: center; gap: 6px;
+  font: 600 .85rem/1 var(--body); color: var(--fg);
+  background: var(--surface); border: 1px solid var(--line); border-radius: 999px;
+  padding: 8px 12px; cursor: pointer;
+}
+.theme-toggle:hover { border-color: var(--fg); }
+.theme-toggle:focus-visible { outline: 2px solid var(--fg); outline-offset: 2px; }
+.theme-toggle .icon { font-size: 1rem; }
+
+h3 { font-family: var(--display); font-weight: 600; font-size: 1.15rem; margin: 6px 0 0; color: var(--fg); }
+.part { display: grid; gap: 12px; }
+.plain { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 0 24px; border-top: 1px solid var(--line); }
+.plain li { padding: 7px 0; border-bottom: 1px solid var(--line); min-width: 0; }
+.plain .sub { color: var(--muted); font-size: .9rem; display: block; }
+.combos .num { font-family: var(--display); font-weight: 700; color: var(--accent); min-width: 1.6em; font-variant-numeric: tabular-nums; }
+.combos .text { flex: 1 1 280px; min-width: 0; }
+.reps { font-family: var(--display); font-weight: 600; font-size: .85rem; color: var(--muted); border: 1px solid var(--line); border-radius: 999px; padding: 0 9px; white-space: nowrap; font-variant-numeric: tabular-nums; }
+.novideo { font-size: .8rem; color: var(--muted); white-space: nowrap; }
+.meditation { background: var(--accent-soft); color: var(--accent); border-radius: 10px; padding: 12px 16px; font-weight: 600; margin: 0; }
+</style>
+<script>
+(function () {
+  try {
+    var t = localStorage.getItem("theme");
+    if (t === "light" || t === "dark") document.documentElement.setAttribute("data-theme", t);
+  } catch (e) {}
+})();
+</script>
+</head>
+<body><button class="theme-toggle" id="theme-toggle" type="button" aria-label="Switch colour theme"><span class="icon" aria-hidden="true"></span><span class="text"></span></button>
+<script>
+(function () {
+  var root = document.documentElement, btn = document.getElementById("theme-toggle");
+  var mq = window.matchMedia("(prefers-color-scheme: dark)");
+  function current() { return root.getAttribute("data-theme") || (mq.matches ? "dark" : "light"); }
+  function render() {
+    var dark = current() === "dark";
+    btn.querySelector(".icon").textContent = dark ? "\u2600" : "\u263E";
+    btn.querySelector(".text").textContent = dark ? "Light mode" : "Dark mode";
+    btn.setAttribute("aria-pressed", dark ? "true" : "false");
+  }
+  btn.addEventListener("click", function () {
+    var next = current() === "dark" ? "light" : "dark";
+    root.setAttribute("data-theme", next);
+    try { localStorage.setItem("theme", next); } catch (e) {}
+    render();
+  });
+  if (mq.addEventListener) mq.addEventListener("change", render);
+  render();
+})();
+</script>
+
+<div class="wrap">
+  <header>
+    <a class="back" href="index.html">← All combo sheets</a>
+    <h1>Counters Sheet</h1>
+    <p class="lede">A class plan for countering the jab, cross, low kick, body kick and takedown. Each technique is 10 reps.</p>
+  </header>
+
+  <div class="videos">
+    <p class="label">Videos</p>
+    <ol>
+      <li><span class="vtag">V1</span><div><a href="https://youtu.be/0xDQkoSMams" target="_blank" rel="noopener">How to Always Counter the Low Kick</a><span class="url">Jeff Chan MMAShredded · youtu.be/0xDQkoSMams</span></div></li>
+      <li><span class="vtag">V2</span><div><a href="https://youtu.be/Mr2I7Jb9394" target="_blank" rel="noopener">Thigh Tap: Sanda Shuai Jiao Takedown</a><span class="url">Dynasty MMA · youtu.be/Mr2I7Jb9394</span></div></li>
+      <li><span class="vtag">V3</span><div><a href="https://youtu.be/jQFAtWw1vho" target="_blank" rel="noopener">Wushu Sanda Leg Catch</a><span class="url">Team Lakay · youtu.be/jQFAtWw1vho</span></div></li>
+      <li><span class="vtag">V4</span><div><a href="https://youtu.be/fu2X6eVvd6E" target="_blank" rel="noopener">Countering Double &amp; Sprawl Defenses</a><span class="url">Howcast · youtu.be/fu2X6eVvd6E</span></div></li>
+      <li><span class="vtag">V5</span><div><a href="https://youtu.be/RgFwY9poHgg" target="_blank" rel="noopener">How to Defend Takedowns Without Sprawling</a><span class="url">Stay Safe Martial Arts · youtu.be/RgFwY9poHgg</span></div></li>
+    </ol>
+  </div>
+
+  <section class="group part">
+    <h2>Warm-up</h2>
+    <ul class="plain"><li>Jogging<span class="sub">7 rounds, full circle</span></li><li>Side-to-side snaps<span class="sub">full circle</span></li><li>High knees<span class="sub">full circle</span></li><li>Butt kicks<span class="sub">full circle</span></li><li>Push-ups<span class="sub">2 × 10</span></li><li>Cossack squat variations<span class="sub">2 × 10</span></li><li>Jump squats<span class="sub">1 × 10</span></li><li>Mountain climbers<span class="sub">1 × 10</span></li><li>Crunches<span class="sub">2 × 10</span></li><li>Dynamic shoulder stretch</li><li>Dynamic biceps stretch</li><li>Dynamic triceps stretch</li><li>Leg raises<span class="sub">straight (go), corner (come)</span></li><li>Neck, hand, shoulder and feet rotations<span class="sub">10x each way</span></li><li>Standing twist<span class="sub">Katichakrasana</span></li></ul>
+  </section>
+  <section class="group part">
+    <h2>Technique</h2>
+    <h3>Counter the jab</h3>
+    <ul class="combos"><li><span class="text">Parry the jab with the rear hand → <strong>jab and low kick</strong></span><span class="reps">10x</span><span class="novideo">no video</span></li><li><span class="text">Parry the jab with the rear hand → <strong>cross</strong></span><span class="reps">10x</span><span class="novideo">no video</span></li><li><span class="text">Parry the jab with the rear hand → <strong>hook</strong></span><span class="reps">10x</span><span class="novideo">no video</span></li><li><span class="text">Parry the jab with the rear hand → change angle → level change → snatch the lead leg → <strong>single-leg takedown</strong></span><span class="reps">10x</span><span class="novideo">no video</span></li></ul>
+    <h3>Counter the cross</h3>
+    <ul class="combos"><li><span class="text">Parry the cross with the lead hand → <strong>jab</strong></span><span class="reps">10x</span><span class="novideo">no video</span></li><li><span class="text">Parry the cross with the lead hand → <strong>lead-leg head kick</strong></span><span class="reps">10x</span><span class="novideo">no video</span></li><li><span class="text">Parry the cross with the lead hand → <strong>lead hook</strong></span><span class="reps">10x</span><span class="novideo">no video</span></li></ul>
+    <h3>Counter the low kick</h3>
+    <ul class="combos"><li><span class="text">Skip back → <strong>superman punch</strong></span><span class="reps">10x</span><a class="src" href="https://youtu.be/0xDQkoSMams?t=21" target="_blank" rel="noopener" title="Open V1 at 0:21">V1 · 0:21</a></li><li><span class="text">Skip back → <strong>low kick</strong> to their lead leg</span><span class="reps">10x</span><a class="src" href="https://youtu.be/0xDQkoSMams?t=48" target="_blank" rel="noopener" title="Open V1 at 0:48">V1 · 0:48</a></li><li><span class="text">Skip back → step forward with a <strong>side kick</strong></span><span class="reps">10x</span><span class="novideo">no video</span><span class="note">Not shown in the video.</span></li></ul>
+    <h3>Counter the body kick</h3>
+    <ul class="combos"><li><span class="text">Block the body kick → hold → <strong>rotation throw</strong></span><span class="reps">10x</span><a class="src" href="https://youtu.be/Mr2I7Jb9394?t=0" target="_blank" rel="noopener" title="Open V2 at 0:00">V2 · 0:00</a></li><li><span class="text">Block the body kick → hold → <strong>outside trip</strong></span><span class="reps">10x</span><a class="src" href="https://youtu.be/jQFAtWw1vho?t=0" target="_blank" rel="noopener" title="Open V3 at 0:00">V3 · 0:00</a></li></ul>
+    <h3>Counter the takedown</h3>
+    <ul class="combos"><li><span class="text"><strong>Sprawl</strong></span><span class="reps">10x</span><a class="src" href="https://youtu.be/fu2X6eVvd6E?t=0" target="_blank" rel="noopener" title="Open V4 at 0:00">V4 · 0:00</a></li><li><span class="text"><strong>No-sprawl defence</strong> (hip check)</span><span class="reps">10x</span><a class="src" href="https://youtu.be/RgFwY9poHgg?t=161" target="_blank" rel="noopener" title="Open V5 at 2:41">V5 · 2:41</a></li></ul>
+  </section>
+  <section class="group part">
+    <h2>Stretching</h2>
+    <ul class="plain"><li>Forward bend on knees, arms extended</li><li>Mountain pose</li><li>Cobra</li><li>One-leg stretches</li><li>180° stretch</li></ul>
+    <p class="meditation">Meditation: 1 minute</p>
+  </section>
+
+  <p class="footer">Low-kick timestamps (0:21, 0:48) are from your notes and match V1's chapters. The no-sprawl tag opens V5 at “Executing the technique”. Jab and cross counters have no video yet.</p>
+</div>
+</body>
+</html>

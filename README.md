@@ -1,11 +1,14 @@
 # Combo Sheets
 
-Striking combos collected from YouTube videos, grouped by first move, with every combo linked to its timestamp. Practise each combo 10 times a day.
+Combos, takedowns and class plans collected from YouTube videos, with every technique linked to its timestamp. Practise each one 10 times a day.
 
 Open [`index.html`](index.html) for the formatted pages.
 
 - [Taekwondo Combo Sheet](#taekwondo-combo-sheet): 22 combos from 4 videos
 - [Kickboxing Combo Sheet](#kickboxing-combo-sheet): 48 combos from 5 videos
+- [Sanda Sheet](#sanda-sheet): top 10 strikes to takedowns + Day 4 class plan
+- [Wrestling Sheet](#wrestling-sheet): 20 techniques from 11 videos
+- [Counters Sheet](#counters-sheet): 14 counters + class plan
 
 ## Taekwondo Combo Sheet
 
@@ -147,3 +150,206 @@ Formatted page: [`kickboxing.html`](kickboxing.html)
 
 48 combos × 10 reps = 480 reps a day.
 In V5, combo 4 is missing from the captions, so it is not listed: [watch it from 2:45](https://youtu.be/gRD9NDZIPow?t=165).
+
+## Sanda Sheet
+
+Mixing strikes into takedowns, plus the Day 4 class plan: striking with single-leg and double-leg takedowns.
+
+Formatted page: [`sanda.html`](sanda.html)
+
+**Videos**
+
+- **V1:** [10 Ways to Mix Striking Into Takedowns](https://youtu.be/C-HIpOy_kwI) (Jeff Chan MMAShredded)
+- **V2:** [Khabib Nurmagomedov MMA Back Sweep Variation](https://youtu.be/BMDj7udRmo4) (BattleBeetle)
+- **V3:** [Wushu Sanda Leg Catch](https://youtu.be/jQFAtWw1vho) (Team Lakay)
+- **V4:** [Thigh Tap: Sanda Shuai Jiao Takedown](https://youtu.be/Mr2I7Jb9394) (Dynasty MMA)
+
+### Top 10 strikes to double-leg takedown
+
+1. Two hands up (they shell up) → double-leg takedown — [V1 · 1:20](https://youtu.be/C-HIpOy_kwI?t=80)
+2. Face hook (overhand) → double-leg takedown — [V1 · 1:04](https://youtu.be/C-HIpOy_kwI?t=64)
+3. Knee tap → face hook → double-leg takedown — [V1 · 1:47](https://youtu.be/C-HIpOy_kwI?t=107)
+4. Inside kick → double-leg takedown — [V1 · 5:19](https://youtu.be/C-HIpOy_kwI?t=319) _(Closest match: kick, step back to southpaw, duck their counter and shoot.)_
+5. Fake hook → leg behind the opponent → scissor trip — [V2 · 0:00](https://youtu.be/BMDj7udRmo4?t=0), [V1 · 3:51](https://youtu.be/C-HIpOy_kwI?t=231)
+6. Catch the roundhouse → outside trip — [V1 · 3:01](https://youtu.be/C-HIpOy_kwI?t=181)
+7. Catch the roundhouse → outside trip → change to double-leg takedown — [V1 · 4:15](https://youtu.be/C-HIpOy_kwI?t=255)
+8. Switch kicks to set up → fake switch kick → double-leg takedown — [V1 · 5:01](https://youtu.be/C-HIpOy_kwI?t=301)
+9. Fake low kick (they check) → double-leg takedown — [V1 · 6:48](https://youtu.be/C-HIpOy_kwI?t=408)
+10. Catch their low kick → double-leg takedown — [V1 · 7:17](https://youtu.be/C-HIpOy_kwI?t=437) _(Risky.)_
+
+### Day 4: Striking + single-leg / double-leg takedowns
+
+**Warm-up**
+
+- Jogging: 7 rounds, full circle
+- Side-to-side shuffle: full circle
+- Low front kick snaps: full circle
+- Side-to-side snaps: full circle
+- High knees: full circle
+- Butt kicks: full circle
+- Chest-to-knee jumps: 5x
+- Bear walk: go
+- Crab walk: come
+- Reverse crab walk: go
+- Duck walk: come
+- Push-ups: 3 × 10
+- Cossack squat variations: 2 × 10
+- Jump squats: 1 × 10
+- Mountain climbers
+- Dynamic shoulder stretch
+- Dynamic biceps stretch
+- Dynamic triceps stretch
+- Leg raises: straight (go), corner (come), inside to outside (go), outside to inside (come)
+- Standing twist: Katichakrasana
+
+**Technique: knee tap set-ups**
+
+- Knee tap → cross (10x)
+- Knee tap → high kick (10x)
+- Knee tap → hook (10x)
+- Knee tap → hook → scissor throw (10x) — [V2 · 0:00](https://youtu.be/BMDj7udRmo4?t=0)
+- Knee tap → hook → level change → single-leg takedown (10x)
+
+**Technique: kick and parry into single leg**
+
+- Inside low kick → step back → level change → single-leg takedown (10x)
+- Outside low kick → step back → level change → single-leg takedown (10x)
+- Parry their jab → level change → single-leg takedown (10x)
+- Parry their jab + outside low kick together → step back → level change → single-leg takedown (10x)
+
+**Technique: leg-catch throws**
+
+- Outside trip (5x) — [V3 · 0:00](https://youtu.be/jQFAtWw1vho?t=0)
+- Rotation throw (5x) — [V4 · 0:00](https://youtu.be/Mr2I7Jb9394?t=0)
+
+**Stretching**
+
+- Forward bend on knees, arms extended
+- Mountain pose
+- Cobra
+- One-leg stretches
+- 180° stretch
+
+**Meditation: 1 minute**
+
+## Wrestling Sheet
+
+Top takedowns, throws and pins, each with its video. Tags jump to the part of the video that shows the move.
+
+Formatted page: [`wrestling.html`](wrestling.html)
+
+**Videos**
+
+- **V1:** [How to Do a Single Leg Takedown](https://youtu.be/U8LafxIE4UE) (Howcast)
+- **V2:** [How to Finish the Double Leg](https://youtu.be/MLpmTrMzVJ0) (Howcast)
+- **V3:** [How to Do Failed Double Leg Takedown](https://youtu.be/ZQIGFYdsafQ) (Howcast)
+- **V4:** [How to Make Your Lateral Drop Unstoppable](https://youtu.be/tLNuUVveRZ8) (Robot Dolphin Jiu-Jitsu)
+- **V5:** [Scarfhold Submission System (part 1)](https://youtu.be/QNPoxw7aDIk) (Energia Martial Arts)
+- **V6:** [Scarfhold Submission System (part 2)](https://youtu.be/QdWruEZn8DY) (Energia Martial Arts)
+- **V7:** [Underhook to Knee Pick](https://youtu.be/cG2z6ArQl3c) (Askren Wrestling Academy)
+- **V8:** [How to Do a Hip Throw](https://youtu.be/ongeKGyAJwM) (Howcast)
+- **V9:** [O Soto Gari vs. O Soto Otoshi](https://youtu.be/YWgM3IlcOXM) (DadBod Judo)
+- **V10:** [Wushu Sanda Leg Catch](https://youtu.be/jQFAtWw1vho) (Team Lakay)
+- **V11:** [Sanda Roundhouse Kick Leg Pull Throw](https://youtu.be/Acf1cUI7ayE) (Flash Mavi)
+
+### Takedowns
+
+- Single-leg takedown — [V1 · 0:00](https://youtu.be/U8LafxIE4UE?t=0)
+- Double-leg takedown: finishing it, and what to do when it fails — [V2 · 0:00](https://youtu.be/MLpmTrMzVJ0?t=0), [V3 · 0:00](https://youtu.be/ZQIGFYdsafQ?t=0)
+- Knee pick from the underhook — [V7 · 0:00](https://youtu.be/cG2z6ArQl3c?t=0)
+- Leg-catch throws: catch the kick, then trip or pull — [V10 · 0:00](https://youtu.be/jQFAtWw1vho?t=0), [V11 · 0:00](https://youtu.be/Acf1cUI7ayE?t=0)
+
+### Throws
+
+- Lateral drop — [V4 · 0:00](https://youtu.be/tLNuUVveRZ8?t=0)
+- O goshi (hip throw) — [V8 · 0:00](https://youtu.be/ongeKGyAJwM?t=0)
+- O soto gari: overview — [V9 · 0:31](https://youtu.be/YWgM3IlcOXM?t=31)
+- O soto gari: hands and arms — [V9 · 1:18](https://youtu.be/YWgM3IlcOXM?t=78)
+- O soto gari: legs and hips — [V9 · 5:34](https://youtu.be/YWgM3IlcOXM?t=334)
+- O soto gari: reaping the leg — [V9 · 8:43](https://youtu.be/YWgM3IlcOXM?t=523)
+- O soto otoshi (the drop variation) — [V9 · 11:05](https://youtu.be/YWgM3IlcOXM?t=665)
+
+### Scarf hold (kesa gatame)
+
+- Scarf hold position — [V5 · 0:31](https://youtu.be/QNPoxw7aDIk?t=31)
+- Summary of control — [V5 · 2:48](https://youtu.be/QNPoxw7aDIk?t=168)
+- Americana — [V5 · 3:55](https://youtu.be/QNPoxw7aDIk?t=235)
+- Armbar from scarf hold — [V5 · 5:25](https://youtu.be/QNPoxw7aDIk?t=325)
+- Transition to crucifix — [V5 · 8:22](https://youtu.be/QNPoxw7aDIk?t=502)
+- Fist choke and Ezekiel choke — [V6 · 1:08](https://youtu.be/QdWruEZn8DY?t=68)
+- Bas Rutten body lock — [V6 · 2:15](https://youtu.be/QdWruEZn8DY?t=135)
+- Shoulder lock — [V6 · 3:47](https://youtu.be/QdWruEZn8DY?t=227)
+- Arm triangle variation — [V6 · 5:00](https://youtu.be/QdWruEZn8DY?t=300)
+
+## Counters Sheet
+
+A class plan for countering the jab, cross, low kick, body kick and takedown. Each technique is 10 reps.
+
+Formatted page: [`counters.html`](counters.html)
+
+**Videos**
+
+- **V1:** [How to Always Counter the Low Kick](https://youtu.be/0xDQkoSMams) (Jeff Chan MMAShredded)
+- **V2:** [Thigh Tap: Sanda Shuai Jiao Takedown](https://youtu.be/Mr2I7Jb9394) (Dynasty MMA)
+- **V3:** [Wushu Sanda Leg Catch](https://youtu.be/jQFAtWw1vho) (Team Lakay)
+- **V4:** [Countering Double & Sprawl Defenses](https://youtu.be/fu2X6eVvd6E) (Howcast)
+- **V5:** [How to Defend Takedowns Without Sprawling](https://youtu.be/RgFwY9poHgg) (Stay Safe Martial Arts)
+
+### Warm-up
+
+- Jogging: 7 rounds, full circle
+- Side-to-side snaps: full circle
+- High knees: full circle
+- Butt kicks: full circle
+- Push-ups: 2 × 10
+- Cossack squat variations: 2 × 10
+- Jump squats: 1 × 10
+- Mountain climbers: 1 × 10
+- Crunches: 2 × 10
+- Dynamic shoulder stretch
+- Dynamic biceps stretch
+- Dynamic triceps stretch
+- Leg raises: straight (go), corner (come)
+- Neck, hand, shoulder and feet rotations: 10x each way
+- Standing twist: Katichakrasana
+
+### Technique
+
+**Counter the jab**
+
+- Parry the jab with the rear hand → jab and low kick (10x) — no video
+- Parry the jab with the rear hand → cross (10x) — no video
+- Parry the jab with the rear hand → hook (10x) — no video
+- Parry the jab with the rear hand → change angle → level change → snatch the lead leg → single-leg takedown (10x) — no video
+
+**Counter the cross**
+
+- Parry the cross with the lead hand → jab (10x) — no video
+- Parry the cross with the lead hand → lead-leg head kick (10x) — no video
+- Parry the cross with the lead hand → lead hook (10x) — no video
+
+**Counter the low kick**
+
+- Skip back → superman punch (10x) — [V1 · 0:21](https://youtu.be/0xDQkoSMams?t=21)
+- Skip back → low kick to their lead leg (10x) — [V1 · 0:48](https://youtu.be/0xDQkoSMams?t=48)
+- Skip back → step forward with a side kick (10x) — no video _(Not shown in the video.)_
+
+**Counter the body kick**
+
+- Block the body kick → hold → rotation throw (10x) — [V2 · 0:00](https://youtu.be/Mr2I7Jb9394?t=0)
+- Block the body kick → hold → outside trip (10x) — [V3 · 0:00](https://youtu.be/jQFAtWw1vho?t=0)
+
+**Counter the takedown**
+
+- Sprawl (10x) — [V4 · 0:00](https://youtu.be/fu2X6eVvd6E?t=0)
+- No-sprawl defence (hip check) (10x) — [V5 · 2:41](https://youtu.be/RgFwY9poHgg?t=161)
+
+### Stretching
+
+- Forward bend on knees, arms extended
+- Mountain pose
+- Cobra
+- One-leg stretches
+- 180° stretch
+
+**Meditation: 1 minute**
