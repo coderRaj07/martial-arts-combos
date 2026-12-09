@@ -84,16 +84,8 @@ section.group { display: grid; gap: 10px; }
 .theme-toggle:focus-visible { outline: 2px solid var(--fg); outline-offset: 2px; }
 .theme-toggle .icon { font-size: 1rem; }
 
-h3 { font-family: var(--display); font-weight: 600; font-size: 1.15rem; margin: 6px 0 0; color: var(--fg); }
-.part { display: grid; gap: 12px; }
-.plain { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 0 24px; border-top: 1px solid var(--line); }
-.plain li { padding: 7px 0; border-bottom: 1px solid var(--line); min-width: 0; }
-.plain .sub { color: var(--muted); font-size: .9rem; display: block; }
-.combos .num { font-family: var(--display); font-weight: 700; color: var(--accent); min-width: 1.6em; font-variant-numeric: tabular-nums; }
-.combos .text { flex: 1 1 280px; min-width: 0; }
-.reps { font-family: var(--display); font-weight: 600; font-size: .85rem; color: var(--muted); border: 1px solid var(--line); border-radius: 999px; padding: 0 9px; white-space: nowrap; font-variant-numeric: tabular-nums; }
+.refs { display: inline-flex; flex-wrap: wrap; gap: 6px; }
 .novideo { font-size: .8rem; color: var(--muted); white-space: nowrap; }
-.meditation { background: var(--accent-soft); color: var(--accent); border-radius: 10px; padding: 12px 16px; font-weight: 600; margin: 0; }
 </style>
 <script>
 (function () {
@@ -131,7 +123,7 @@ h3 { font-family: var(--display); font-weight: 600; font-size: 1.15rem; margin: 
   <header>
     <a class="back" href="index.html">← All combo sheets</a>
     <h1>Counters Sheet</h1>
-    <p class="lede">A class plan for countering the jab, cross, low kick, body kick and takedown. Each technique is 10 reps.</p>
+    <p class="lede">Counters to the jab, cross, low kick, body kick and takedown, grouped by your first move. Each one is 10 reps.</p>
   </header>
 
   <div class="videos">
@@ -145,30 +137,28 @@ h3 { font-family: var(--display); font-weight: 600; font-size: 1.15rem; margin: 
     </ol>
   </div>
 
-  <section class="group part">
-    <h2>Warm-up</h2>
-    <ul class="plain"><li>Jogging<span class="sub">7 rounds, full circle</span></li><li>Side-to-side snaps<span class="sub">full circle</span></li><li>High knees<span class="sub">full circle</span></li><li>Butt kicks<span class="sub">full circle</span></li><li>Push-ups<span class="sub">2 × 10</span></li><li>Cossack squat variations<span class="sub">2 × 10</span></li><li>Jump squats<span class="sub">1 × 10</span></li><li>Mountain climbers<span class="sub">1 × 10</span></li><li>Crunches<span class="sub">2 × 10</span></li><li>Dynamic shoulder stretch</li><li>Dynamic biceps stretch</li><li>Dynamic triceps stretch</li><li>Leg raises<span class="sub">straight (go), corner (come)</span></li><li>Neck, hand, shoulder and feet rotations<span class="sub">10x each way</span></li><li>Standing twist<span class="sub">Katichakrasana</span></li></ul>
+  <section class="group">
+    <h2><span class="letter">A.</span> Parry with the rear hand (vs jab) <span class="count">4</span></h2>
+    <ul class="combos"><li><span class="steps"><span class="step">Parry the jab</span><span class="arrow" aria-label="then">→</span><span class="step">jab and low kick</span></span><span class="novideo">no video</span></li><li><span class="steps"><span class="step">Parry the jab</span><span class="arrow" aria-label="then">→</span><span class="step">cross</span></span><span class="novideo">no video</span></li><li><span class="steps"><span class="step">Parry the jab</span><span class="arrow" aria-label="then">→</span><span class="step">hook</span></span><span class="novideo">no video</span></li><li><span class="steps"><span class="step">Parry the jab</span><span class="arrow" aria-label="then">→</span><span class="step">change angle</span><span class="arrow" aria-label="then">→</span><span class="step">level change</span><span class="arrow" aria-label="then">→</span><span class="step">snatch the lead leg</span><span class="arrow" aria-label="then">→</span><span class="step">single-leg takedown</span></span><span class="novideo">no video</span></li></ul>
   </section>
-  <section class="group part">
-    <h2>Technique</h2>
-    <h3>Counter the jab</h3>
-    <ul class="combos"><li><span class="text">Parry the jab with the rear hand → <strong>jab and low kick</strong></span><span class="reps">10x</span><span class="novideo">no video</span></li><li><span class="text">Parry the jab with the rear hand → <strong>cross</strong></span><span class="reps">10x</span><span class="novideo">no video</span></li><li><span class="text">Parry the jab with the rear hand → <strong>hook</strong></span><span class="reps">10x</span><span class="novideo">no video</span></li><li><span class="text">Parry the jab with the rear hand → change angle → level change → snatch the lead leg → <strong>single-leg takedown</strong></span><span class="reps">10x</span><span class="novideo">no video</span></li></ul>
-    <h3>Counter the cross</h3>
-    <ul class="combos"><li><span class="text">Parry the cross with the lead hand → <strong>jab</strong></span><span class="reps">10x</span><span class="novideo">no video</span></li><li><span class="text">Parry the cross with the lead hand → <strong>lead-leg head kick</strong></span><span class="reps">10x</span><span class="novideo">no video</span></li><li><span class="text">Parry the cross with the lead hand → <strong>lead hook</strong></span><span class="reps">10x</span><span class="novideo">no video</span></li></ul>
-    <h3>Counter the low kick</h3>
-    <ul class="combos"><li><span class="text">Skip back → <strong>superman punch</strong></span><span class="reps">10x</span><a class="src" href="https://youtu.be/0xDQkoSMams?t=21" target="_blank" rel="noopener" title="Open V1 at 0:21">V1 · 0:21</a></li><li><span class="text">Skip back → <strong>low kick</strong> to their lead leg</span><span class="reps">10x</span><a class="src" href="https://youtu.be/0xDQkoSMams?t=48" target="_blank" rel="noopener" title="Open V1 at 0:48">V1 · 0:48</a></li><li><span class="text">Skip back → step forward with a <strong>side kick</strong></span><span class="reps">10x</span><span class="novideo">no video</span><span class="note">Not shown in the video.</span></li></ul>
-    <h3>Counter the body kick</h3>
-    <ul class="combos"><li><span class="text">Block the body kick → hold → <strong>rotation throw</strong></span><span class="reps">10x</span><a class="src" href="https://youtu.be/Mr2I7Jb9394?t=0" target="_blank" rel="noopener" title="Open V2 at 0:00">V2 · 0:00</a></li><li><span class="text">Block the body kick → hold → <strong>outside trip</strong></span><span class="reps">10x</span><a class="src" href="https://youtu.be/jQFAtWw1vho?t=0" target="_blank" rel="noopener" title="Open V3 at 0:00">V3 · 0:00</a></li></ul>
-    <h3>Counter the takedown</h3>
-    <ul class="combos"><li><span class="text"><strong>Sprawl</strong></span><span class="reps">10x</span><a class="src" href="https://youtu.be/fu2X6eVvd6E?t=0" target="_blank" rel="noopener" title="Open V4 at 0:00">V4 · 0:00</a></li><li><span class="text"><strong>No-sprawl defence</strong> (hip check)</span><span class="reps">10x</span><a class="src" href="https://youtu.be/RgFwY9poHgg?t=161" target="_blank" rel="noopener" title="Open V5 at 2:41">V5 · 2:41</a></li></ul>
+  <section class="group">
+    <h2><span class="letter">B.</span> Parry with the lead hand (vs cross) <span class="count">3</span></h2>
+    <ul class="combos"><li><span class="steps"><span class="step">Parry the cross</span><span class="arrow" aria-label="then">→</span><span class="step">jab</span></span><span class="novideo">no video</span></li><li><span class="steps"><span class="step">Parry the cross</span><span class="arrow" aria-label="then">→</span><span class="step">lead-leg head kick</span></span><span class="novideo">no video</span></li><li><span class="steps"><span class="step">Parry the cross</span><span class="arrow" aria-label="then">→</span><span class="step">lead hook</span></span><span class="novideo">no video</span></li></ul>
   </section>
-  <section class="group part">
-    <h2>Stretching</h2>
-    <ul class="plain"><li>Forward bend on knees, arms extended</li><li>Mountain pose</li><li>Cobra</li><li>One-leg stretches</li><li>180° stretch</li></ul>
-    <p class="meditation">Meditation: 1 minute</p>
+  <section class="group">
+    <h2><span class="letter">C.</span> Skip back (vs low kick) <span class="count">3</span></h2>
+    <ul class="combos"><li><span class="steps"><span class="step">Skip back</span><span class="arrow" aria-label="then">→</span><span class="step">superman punch</span></span><span class="refs"><a class="src" href="https://youtu.be/0xDQkoSMams?t=21" target="_blank" rel="noopener" title="Open V1 at 0:21">V1 · 0:21</a></span></li><li><span class="steps"><span class="step">Skip back</span><span class="arrow" aria-label="then">→</span><span class="step">low kick to their lead leg</span></span><span class="refs"><a class="src" href="https://youtu.be/0xDQkoSMams?t=48" target="_blank" rel="noopener" title="Open V1 at 0:48">V1 · 0:48</a></span></li><li><span class="steps"><span class="step">Skip back</span><span class="arrow" aria-label="then">→</span><span class="step">step forward</span><span class="arrow" aria-label="then">→</span><span class="step">side kick</span></span><span class="novideo">no video</span><span class="note">Not shown in the video.</span></li></ul>
+  </section>
+  <section class="group">
+    <h2><span class="letter">D.</span> Block and hold (vs body kick) <span class="count">2</span></h2>
+    <ul class="combos"><li><span class="steps"><span class="step">Block the body kick</span><span class="arrow" aria-label="then">→</span><span class="step">hold</span><span class="arrow" aria-label="then">→</span><span class="step">rotation throw</span></span><span class="refs"><a class="src" href="https://youtu.be/Mr2I7Jb9394?t=0" target="_blank" rel="noopener" title="Open V2 at 0:00">V2 · 0:00</a></span></li><li><span class="steps"><span class="step">Block the body kick</span><span class="arrow" aria-label="then">→</span><span class="step">hold</span><span class="arrow" aria-label="then">→</span><span class="step">outside trip</span></span><span class="refs"><a class="src" href="https://youtu.be/jQFAtWw1vho?t=0" target="_blank" rel="noopener" title="Open V3 at 0:00">V3 · 0:00</a></span></li></ul>
+  </section>
+  <section class="group">
+    <h2><span class="letter">E.</span> Stop the shot (vs takedown) <span class="count">2</span></h2>
+    <ul class="combos"><li><span class="steps"><span class="step">Sprawl</span></span><span class="refs"><a class="src" href="https://youtu.be/fu2X6eVvd6E?t=0" target="_blank" rel="noopener" title="Open V4 at 0:00">V4 · 0:00</a></span></li><li><span class="steps"><span class="step">Hip check (no-sprawl defence)</span></span><span class="refs"><a class="src" href="https://youtu.be/RgFwY9poHgg?t=161" target="_blank" rel="noopener" title="Open V5 at 2:41">V5 · 2:41</a></span></li></ul>
   </section>
 
-  <p class="footer">Low-kick timestamps (0:21, 0:48) are from your notes and match V1's chapters. The no-sprawl tag opens V5 at “Executing the technique”. Jab and cross counters have no video yet.</p>
+  <p class="footer">14 counters × 10 reps = 140 reps a day. Low-kick timestamps (0:21, 0:48) are from your notes and match V1's chapters. Jab and cross counters have no video yet.</p>
 </div>
 </body>
 </html>
