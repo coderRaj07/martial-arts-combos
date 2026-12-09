@@ -10,7 +10,7 @@
 :root {
   --bg: #f6f5f3; --surface: #ffffff; --fg: #1d1b1a; --muted: #6b6461; --line: #e2dedb;
   --tkd: #1f4f9c; --tkd-soft: #e2eaf7; --kb: #a3262a; --kb-soft: #f6e4e3;
-  --sd: #b4540f; --sd-soft: #f8e9dc; --wr: #2f6b3a; --wr-soft: #e1efe3; --ct: #6b3fa0; --ct-soft: #ece4f6;
+  --sd: #b4540f; --sd-soft: #f8e9dc; --wr: #2f6b3a; --wr-soft: #e1efe3; --ct: #6b3fa0; --ct-soft: #ece4f6; --mm: #334155; --mm-soft: #e7ebf0;
   --display: "Barlow Condensed", "Arial Narrow", Arial, sans-serif;
   --body: "Source Sans 3", "Segoe UI", system-ui, sans-serif;
 }
@@ -18,13 +18,13 @@
   :root:not([data-theme="light"]) {
     --bg: #161414; --surface: #1f1c1c; --fg: #eeeae7; --muted: #a39b97; --line: #353030;
     --tkd: #7fa6ea; --tkd-soft: #1f2a3d; --kb: #e0686b; --kb-soft: #3a2223;
-    --sd: #f0a060; --sd-soft: #3b2a1c; --wr: #7cc48a; --wr-soft: #1e3324; --ct: #b79be6; --ct-soft: #2c2240; color-scheme: dark;
+    --sd: #f0a060; --sd-soft: #3b2a1c; --wr: #7cc48a; --wr-soft: #1e3324; --ct: #b79be6; --ct-soft: #2c2240; --mm: #cbd5e1; --mm-soft: #262c35; color-scheme: dark;
   }
 }
 :root[data-theme="dark"] {
   --bg: #161414; --surface: #1f1c1c; --fg: #eeeae7; --muted: #a39b97; --line: #353030;
   --tkd: #7fa6ea; --tkd-soft: #1f2a3d; --kb: #e0686b; --kb-soft: #3a2223;
-    --sd: #f0a060; --sd-soft: #3b2a1c; --wr: #7cc48a; --wr-soft: #1e3324; --ct: #b79be6; --ct-soft: #2c2240; color-scheme: dark;
+    --sd: #f0a060; --sd-soft: #3b2a1c; --wr: #7cc48a; --wr-soft: #1e3324; --ct: #b79be6; --ct-soft: #2c2240; --mm: #cbd5e1; --mm-soft: #262c35; color-scheme: dark;
 }
 body { margin: 0; background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 16px; line-height: 1.5; }
 .wrap {
@@ -48,6 +48,7 @@ h2 { font-size: 1.7rem; }
 .sheet.sd { --c: var(--sd); --soft: var(--sd-soft); }
 .sheet.wr { --c: var(--wr); --soft: var(--wr-soft); }
 .sheet.ct { --c: var(--ct); --soft: var(--ct-soft); }
+.sheet.mm { --c: var(--mm); --soft: var(--mm-soft); }
 .section-label { font-size: .75rem; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); margin: 0 0 -12px; }
 .sheet:hover, .sheet:focus-visible { border-color: var(--c); outline: none; }
 .sheet h2 { color: var(--c); }
@@ -107,7 +108,7 @@ h2 { font-size: 1.7rem; }
 <div class="wrap">
   <header>
     <h1>Combo Sheets</h1>
-    <p class="lede">Combos, takedowns and counters collected from YouTube videos. Every technique links to the moment it's shown in the video. Practise each one 10 times a day.</p>
+    <p class="lede">Combos, takedowns, counters and MMA lessons collected from YouTube videos. Every technique links to the moment it's shown in the video. Practise each one 10 times a day.</p>
   </header>
 
   <p class="section-label">Striking combos</p>
@@ -150,6 +151,17 @@ h2 { font-size: 1.7rem; }
       <p>Answers to punches, kicks, elbows, takedowns and the scarf hold.</p>
       <p class="groups">Parry · Slip or duck · Cover up · Skip back · Check, block or jam · Block and hold · Stop the shot · Leg caught · Replant · Frame</p>
       <span class="open">Open sheet →</span>
+    </a>
+  </div>
+
+  <p class="section-label">MMA</p>
+  <div class="sheets">
+    <a class="sheet mm" href="mma.html">
+      <h2>MMA Lessons</h2>
+      <div class="stats"><span class="stat">3 lessons</span><span class="stat">234 techniques</span><span class="stat">33 videos</span></div>
+      <p>Must-do fundamentals: striking, wrestling and BJJ, from Duane Ludwig's Tao of MMA, GSP and Matt Arroyo.</p>
+      <p class="groups">Lesson 1: Striking · Lesson 2: Wrestling · Lesson 3: BJJ</p>
+      <span class="open">Open lessons →</span>
     </a>
   </div>
 

@@ -1,6 +1,6 @@
 # Combo Sheets
 
-Combos, takedowns and counters collected from YouTube videos, with every technique linked to its timestamp. Practise each one 10 times a day.
+Combos, takedowns, counters and MMA lessons collected from YouTube videos, with every technique linked to its timestamp. Practise each one 10 times a day.
 
 Open [`index.html`](index.html) for the formatted pages.
 
@@ -9,6 +9,7 @@ Open [`index.html`](index.html) for the formatted pages.
 - [Sanda Sheet](#sanda-sheet): 20 strike-to-takedown combos from 5 videos
 - [Wrestling Sheet](#wrestling-sheet): 21 techniques from 11 videos
 - [Counters Sheet](#counters-sheet): 41 counters from 15 videos
+- [MMA](#mma): 3 lessons (striking, wrestling, BJJ), 234 techniques from 33 videos
 
 ## Taekwondo Combo Sheet
 
@@ -356,3 +357,411 @@ Formatted page: [`counters.html`](counters.html)
 - Arm trap escape — [V14 · 14:08](https://youtu.be/kzJWX1E8niE?t=848)
 
 41 counters × 10 reps = 410 reps a day. Howcast videos have no chapters, so their timestamps come from the narration. Two cross counters still have no video.
+
+## MMA
+
+Three lessons: striking, wrestling and BJJ. Formatted page: [`mma.html`](mma.html)
+
+### MMA Striking
+
+Lesson 1. Stance, footwork, angles, punches, kicks and clinch strikes, grouped by the first move. Practise each one 10 times a day.
+
+Formatted page: [`mma-striking.html`](mma-striking.html)
+
+**Videos**
+
+- **V1:** [The Tao of MMA, Vol. 1 (Duane Ludwig)](https://youtu.be/rCgWxlCfsZ4) (Fundamentals · Androgamer 131501 (re-upload))
+- **V2:** [The Tao of MMA, Vol. 2 (Duane Ludwig)](https://youtu.be/t8PrxtcmiZM) (Fundamentals · Androgamer 131501 (re-upload))
+- **V3:** [MMA Fundamentals by Georges St-Pierre, Part 1](https://youtu.be/cP-E4YHSYQg) (Fundamentals · Red eagle championship)
+- **V4:** [MMA Fundamentals by Georges St-Pierre, Part 2](https://youtu.be/CC6L4gk8hyY) (Fundamentals · Red eagle championship)
+- **V5:** [How to Actually Create Angles in Boxing](https://youtu.be/FjpcCCGai2U) (Angle principles · Jack Storey)
+- **V6:** [Angles in Boxing the Right Way](https://youtu.be/FIPrBr8mp-M) (Drills: shuffle step / pendulum skip · Coach Pillow Fists)
+- **V7:** [Why Your Angles Don't Work in a Fight](https://youtu.be/t9T7quqH_yQ) (Techniques · Coach Pillow Fists)
+- **V8:** [The Tao of MMA, Vol. 7 (Duane Ludwig)](https://youtu.be/Nd7pMGbWqZ4) (Striking chapters; also in the BJJ lesson · Androgamer 131501 (re-upload))
+- **V9:** [The Tao of MMA, Vol. 8 (Duane Ludwig)](https://youtu.be/2d9fx65Ka7s) (Striking chapters; also in the BJJ lesson · Androgamer 131501 (re-upload))
+
+#### A. Set the stance (5)
+
+- Stance — [V1 · 22:09](https://youtu.be/rCgWxlCfsZ4?t=1329)
+- Stance and distance basics — [V3 · 0:00](https://youtu.be/cP-E4YHSYQg?t=0)
+- Open-stance movement — [V3 · 6:27](https://youtu.be/cP-E4YHSYQg?t=387)
+- Square stance (why it works in MMA) — [V8 · 21:11](https://youtu.be/Nd7pMGbWqZ4?t=1271)
+- Weight distribution for angles — [V7 · 0:30](https://youtu.be/t9T7quqH_yQ?t=30)
+
+#### B. Step (linear footwork) (8)
+
+- Footwork — [V1 · 24:51](https://youtu.be/rCgWxlCfsZ4?t=1491)
+- Rhythm — [V1 · 32:02](https://youtu.be/rCgWxlCfsZ4?t=1922)
+- Walk with punches — [V1 · 35:11](https://youtu.be/rCgWxlCfsZ4?t=2111)
+- Sprint step — [V1 · 40:42](https://youtu.be/rCgWxlCfsZ4?t=2442)
+- Linear footwork — [V3 · 2:52](https://youtu.be/cP-E4YHSYQg?t=172)
+- Distance control drill — [V3 · 4:26](https://youtu.be/cP-E4YHSYQg?t=266)
+- Full movement drill — [V3 · 8:40](https://youtu.be/cP-E4YHSYQg?t=520)
+- Handle corner pressure — [V3 · 18:41](https://youtu.be/cP-E4YHSYQg?t=1121)
+
+#### C. Shuffle or pendulum to an angle (11)
+
+- Angle principle 1 — [V5 · 0:32](https://youtu.be/FjpcCCGai2U?t=32)
+- Angle principle 2 — [V5 · 2:45](https://youtu.be/FjpcCCGai2U?t=165)
+- Angle footwork tricks — [V5 · 4:18](https://youtu.be/FjpcCCGai2U?t=258), [V5 · 5:20](https://youtu.be/FjpcCCGai2U?t=320)
+- Lateral shuffle — [V6 · 0:11](https://youtu.be/FIPrBr8mp-M?t=11)
+- Shuffle → angle to the rear-hand side — [V6 · 0:47](https://youtu.be/FIPrBr8mp-M?t=47)
+- Shuffle → angle to the lead-hand side — [V6 · 1:49](https://youtu.be/FIPrBr8mp-M?t=109)
+- Which side to angle to — [V6 · 2:33](https://youtu.be/FIPrBr8mp-M?t=153)
+- Slip → angle — [V6 · 3:43](https://youtu.be/FIPrBr8mp-M?t=223)
+- Angle → counterattack — [V3 · 14:08](https://youtu.be/cP-E4YHSYQg?t=848)
+- Defensive angles — [V3 · 15:42](https://youtu.be/cP-E4YHSYQg?t=942)
+- Angle while attacking — [V3 · 16:48](https://youtu.be/cP-E4YHSYQg?t=1008)
+
+#### D. Disguise the angle (4)
+
+- Set up the rear-side angle — [V7 · 1:07](https://youtu.be/t9T7quqH_yQ?t=67)
+- Set up the lead-side angle — [V7 · 2:12](https://youtu.be/t9T7quqH_yQ?t=132)
+- Jab → angle — [V7 · 2:48](https://youtu.be/t9T7quqH_yQ?t=168)
+- Combination → angle — [V7 · 3:14](https://youtu.be/t9T7quqH_yQ?t=194)
+
+#### E. Punch (12)
+
+- Jab — [V1 · 1:09:17](https://youtu.be/rCgWxlCfsZ4?t=4157), [V4 · 0:00](https://youtu.be/CC6L4gk8hyY?t=0)
+- Cross — [V1 · 1:14:03](https://youtu.be/rCgWxlCfsZ4?t=4443), [V4 · 2:34](https://youtu.be/CC6L4gk8hyY?t=154)
+- Lead hook — [V1 · 1:16:28](https://youtu.be/rCgWxlCfsZ4?t=4588), [V4 · 3:48](https://youtu.be/CC6L4gk8hyY?t=228)
+- Rear hook and overhand — [V1 · 1:22:45](https://youtu.be/rCgWxlCfsZ4?t=4965)
+- Lead uppercut — [V1 · 1:27:08](https://youtu.be/rCgWxlCfsZ4?t=5228)
+- Rear uppercut — [V1 · 1:30:38](https://youtu.be/rCgWxlCfsZ4?t=5438)
+- Uppercuts, long and close — [V4 · 4:57](https://youtu.be/CC6L4gk8hyY?t=297), [V4 · 6:29](https://youtu.be/CC6L4gk8hyY?t=389)
+- Punch numbers (the numbering system) — [V2 · 3:01](https://youtu.be/t8PrxtcmiZM?t=181)
+- Numbers on the mitts — [V2 · 5:44](https://youtu.be/t8PrxtcmiZM?t=344)
+- Two-punch flow — [V2 · 7:57](https://youtu.be/t8PrxtcmiZM?t=477)
+- Numbers → kicks — [V2 · 1:15:19](https://youtu.be/t8PrxtcmiZM?t=4519)
+- Top 10 combos — [V9 · 20:16](https://youtu.be/2d9fx65Ka7s?t=1216)
+
+#### F. Kick or knee (10)
+
+- Low kick — [V2 · 15:25](https://youtu.be/t8PrxtcmiZM?t=925)
+- Body roundhouse kick — [V2 · 40:18](https://youtu.be/t8PrxtcmiZM?t=2418)
+- Inside low kick — [V2 · 1:08:57](https://youtu.be/t8PrxtcmiZM?t=4137)
+- Proper kicking technique — [V8 · 28:38](https://youtu.be/Nd7pMGbWqZ4?t=1718)
+- Head kick set-up — [V8 · 31:49](https://youtu.be/Nd7pMGbWqZ4?t=1909)
+- Front kick — [V4 · 8:50](https://youtu.be/CC6L4gk8hyY?t=530)
+- Side kick — [V4 · 10:28](https://youtu.be/CC6L4gk8hyY?t=628)
+- Roundhouse kick variations — [V4 · 11:52](https://youtu.be/CC6L4gk8hyY?t=712)
+- Back kick — [V4 · 13:22](https://youtu.be/CC6L4gk8hyY?t=802)
+- Knee strikes — [V4 · 14:18](https://youtu.be/CC6L4gk8hyY?t=858)
+
+#### G. Defend first (4)
+
+- Catch punches — [V2 · 0:00](https://youtu.be/t8PrxtcmiZM?t=0)
+- Slip rope — [V2 · 11:46](https://youtu.be/t8PrxtcmiZM?t=706)
+- React → attack (timing) — [V3 · 12:23](https://youtu.be/cP-E4YHSYQg?t=743)
+- Counter the inside leg kick — [V8 · 32:58](https://youtu.be/Nd7pMGbWqZ4?t=1978)
+
+#### H. Clinch or elbow (3)
+
+- Elbow strikes — [V4 · 7:12](https://youtu.be/CC6L4gk8hyY?t=432)
+- Clinch pro tip — [V8 · 34:28](https://youtu.be/Nd7pMGbWqZ4?t=2068)
+- Elbow in the clinch — [V8 · 35:24](https://youtu.be/Nd7pMGbWqZ4?t=2124)
+
+#### I. Drill it (5)
+
+- Shadowboxing — [V1 · 43:51](https://youtu.be/rCgWxlCfsZ4?t=2631)
+- Ingrained fundamentals — [V1 · 1:01:39](https://youtu.be/rCgWxlCfsZ4?t=3699)
+- Offensive positioning drill — [V3 · 10:18](https://youtu.be/cP-E4YHSYQg?t=618)
+- Core twist drill — [V8 · 25:53](https://youtu.be/Nd7pMGbWqZ4?t=1553)
+- Putting it all together — [V9 · 36:09](https://youtu.be/2d9fx65Ka7s?t=2169)
+
+Timestamps come from each video's chapters. The Tao of MMA re-uploads list their chapters one step off in the YouTube player, so these links use the times from the video descriptions.
+
+### MMA Wrestling
+
+Lesson 2. Takedowns, clinch work, cage work and the von Flue choke, grouped by the first move. Practise each one 10 times a day.
+
+Formatted page: [`mma-wrestling.html`](mma-wrestling.html)
+
+**Videos**
+
+- **V1:** [The Tao of MMA, Vol. 3 (Duane Ludwig)](https://youtu.be/uEPQ7WLFZfQ) (Fundamentals · Androgamer 131501 (re-upload))
+- **V2:** [The Tao of MMA, Vol. 4 (Duane Ludwig)](https://youtu.be/86etkowmCWw) (Fundamentals · Androgamer 131501 (re-upload))
+- **V3:** [MMA Fundamentals by Georges St-Pierre, Part 3](https://youtu.be/ZF0vyZn_jhM) (Fundamentals · Androgamer 131501 (re-upload))
+- **V4:** [MMA Fundamentals by Georges St-Pierre, Part 4](https://youtu.be/13oB4-_W9rM) (Fundamentals · Androgamer 131501 (re-upload))
+- **V5:** [Jab Feint into a Deep-Elbow Double Leg, Finish with the von Flue](https://youtu.be/1I6MAQpI7SY) (GSP-style takedown · GSP Podcast)
+- **V6:** [Gabriel Bonfim's von Flue Choke](https://youtu.be/lwRq2r0U2As) (GSP-style takedown · Merge Grappling)
+- **V7:** [Side Mount Position (2 Escapes)](https://youtu.be/3V6p_aPUlW0) (von Flue defence · Androgamer 131501 (re-upload))
+- **V8:** [Simple von Flue Choke Counter](https://youtu.be/BXEmwAuOUTg) (von Flue defence · TeachMeGrappling)
+
+#### A. Move (wrestling footwork) (2)
+
+- Wrestling stance and footwork — [V1 · 0:00](https://youtu.be/uEPQ7WLFZfQ?t=0)
+- Footwork with a partner — [V1 · 2:17](https://youtu.be/uEPQ7WLFZfQ?t=137)
+
+#### B. Level change (shoot) (8)
+
+- Double leg — [V1 · 9:15](https://youtu.be/uEPQ7WLFZfQ?t=555)
+- Single leg — [V1 · 12:18](https://youtu.be/uEPQ7WLFZfQ?t=738)
+- Strikes → double leg — [V1 · 20:06](https://youtu.be/uEPQ7WLFZfQ?t=1206)
+- Strikes → single leg — [V1 · 25:57](https://youtu.be/uEPQ7WLFZfQ?t=1557)
+- Finish the double leg — [V2 · 0:00](https://youtu.be/86etkowmCWw?t=0)
+- Finish the single leg — [V2 · 7:03](https://youtu.be/86etkowmCWw?t=423)
+- Jab feint → deep-elbow double leg → turn the corner — [V5 · 0:00](https://youtu.be/1I6MAQpI7SY?t=0)
+- Jab decoy → double leg (at the cage) — [V4 · 0:00](https://youtu.be/13oB4-_W9rM?t=0), [V4 · 0:18](https://youtu.be/13oB4-_W9rM?t=18)
+
+#### C. Double leg at the cage → chain (9)
+
+- Double leg → ko soto gake — [V4 · 1:48](https://youtu.be/13oB4-_W9rM?t=108)
+- Ko soto gake → crotch lift — [V4 · 3:02](https://youtu.be/13oB4-_W9rM?t=182)
+- Ko soto gake → crotch lift → bar cigar — [V4 · 4:41](https://youtu.be/13oB4-_W9rM?t=281)
+- Crotch lift → reshoot the double leg — [V4 · 6:19](https://youtu.be/13oB4-_W9rM?t=379)
+- Crotch lift → chest pressure — [V4 · 8:08](https://youtu.be/13oB4-_W9rM?t=488)
+- Crotch lift → chest pressure → double leg — [V4 · 9:51](https://youtu.be/13oB4-_W9rM?t=591)
+- Sweep and slap takedown — [V4 · 11:05](https://youtu.be/13oB4-_W9rM?t=665)
+- Double leg → golf-swing takedown — [V4 · 16:45](https://youtu.be/13oB4-_W9rM?t=1005)
+- Cage takedown — [V2 · 41:39](https://youtu.be/86etkowmCWw?t=2499)
+
+#### D. Pummel (over-under) (13)
+
+- Pummeling — [V1 · 4:45](https://youtu.be/uEPQ7WLFZfQ?t=285)
+- Pummel → break the posture — [V3 · 0:00](https://youtu.be/ZF0vyZn_jhM?t=0)
+- Over-under → hip throw — [V3 · 0:43](https://youtu.be/ZF0vyZn_jhM?t=43)
+- Over-under → fireman's carry — [V3 · 6:12](https://youtu.be/ZF0vyZn_jhM?t=372)
+- Over-under → elbow strike exit — [V3 · 7:04](https://youtu.be/ZF0vyZn_jhM?t=424)
+- Elbow strike exit → striking combo — [V3 · 7:54](https://youtu.be/ZF0vyZn_jhM?t=474)
+- Over-under → spinning elbow — [V3 · 9:31](https://youtu.be/ZF0vyZn_jhM?t=571)
+- Over-under → jumping spinning back kick — [V3 · 10:20](https://youtu.be/ZF0vyZn_jhM?t=620)
+- Pummel → double underhooks — [V4 · 28:50](https://youtu.be/13oB4-_W9rM?t=1730)
+- Double underhooks → ko soto gake — [V4 · 33:28](https://youtu.be/13oB4-_W9rM?t=2008)
+- Double underhooks → o uchi gari — [V4 · 34:52](https://youtu.be/13oB4-_W9rM?t=2092)
+- Body lock — [V1 · 16:02](https://youtu.be/uEPQ7WLFZfQ?t=962)
+- Finish the body lock — [V2 · 13:02](https://youtu.be/86etkowmCWw?t=782)
+
+#### E. Take the back (from the clinch) (4)
+
+- Back → walking foot sweep — [V3 · 1:32](https://youtu.be/ZF0vyZn_jhM?t=92)
+- Back → forward throw — [V3 · 2:22](https://youtu.be/ZF0vyZn_jhM?t=142)
+- Back → backward foot sweep — [V3 · 3:20](https://youtu.be/ZF0vyZn_jhM?t=200)
+- Back → striking combo — [V3 · 4:41](https://youtu.be/ZF0vyZn_jhM?t=281)
+
+#### F. Take an angle (7)
+
+- Lead-leg sasae — [V3 · 11:36](https://youtu.be/ZF0vyZn_jhM?t=696)
+- Harai goshi — [V3 · 12:34](https://youtu.be/ZF0vyZn_jhM?t=754)
+- O uchi gari — [V3 · 13:28](https://youtu.be/ZF0vyZn_jhM?t=808)
+- Knee tap — [V3 · 14:13](https://youtu.be/ZF0vyZn_jhM?t=853)
+- O uchi gari → knee tap — [V3 · 15:27](https://youtu.be/ZF0vyZn_jhM?t=927)
+- Outside hip toss — [V3 · 16:48](https://youtu.be/ZF0vyZn_jhM?t=1008)
+- Greco-Roman trip — [V3 · 18:06](https://youtu.be/ZF0vyZn_jhM?t=1086)
+
+#### G. Duck under (6)
+
+- Duck under → back → walking foot sweep — [V3 · 24:43](https://youtu.be/ZF0vyZn_jhM?t=1483)
+- Duck under → back → forward throw — [V3 · 25:43](https://youtu.be/ZF0vyZn_jhM?t=1543)
+- Duck under → back → backward foot sweep — [V3 · 26:37](https://youtu.be/ZF0vyZn_jhM?t=1597)
+- Duck under → back → striking combo — [V3 · 27:52](https://youtu.be/ZF0vyZn_jhM?t=1672)
+- Outside duck under → double underhooks — [V4 · 30:19](https://youtu.be/13oB4-_W9rM?t=1819)
+- Outside duck under → double underhooks → foot sweep — [V4 · 36:31](https://youtu.be/13oB4-_W9rM?t=2191)
+
+#### H. Collar tie, reach or slap (4)
+
+- Reach across → striking combo — [V3 · 20:34](https://youtu.be/ZF0vyZn_jhM?t=1234)
+- Collar tie → striking combo — [V3 · 21:46](https://youtu.be/ZF0vyZn_jhM?t=1306), [V4 · 38:20](https://youtu.be/13oB4-_W9rM?t=2300)
+- Slap → hook throw → striking combo — [V3 · 23:43](https://youtu.be/ZF0vyZn_jhM?t=1423)
+- Collar tie → backward throw from the back — [V4 · 40:36](https://youtu.be/13oB4-_W9rM?t=2436)
+
+#### I. Shoulder pin and arm control (10)
+
+- Shoulder pin — [V3 · 29:35](https://youtu.be/ZF0vyZn_jhM?t=1775)
+- Shoulder pin → elbow strike exit — [V3 · 30:43](https://youtu.be/ZF0vyZn_jhM?t=1843)
+- Arm trap → striking combo — [V3 · 32:02](https://youtu.be/ZF0vyZn_jhM?t=1922)
+- Shoulder pin → fence tackle → double leg — [V4 · 20:06](https://youtu.be/13oB4-_W9rM?t=1206)
+- Shoulder pin → fence tackle → o uchi gari — [V4 · 21:36](https://youtu.be/13oB4-_W9rM?t=1296)
+- Arm control (with shoulder pin) → strikes → reshoot — [V4 · 22:42](https://youtu.be/13oB4-_W9rM?t=1362)
+- Arm control (no shoulder pin) → strikes → reshoot — [V4 · 24:16](https://youtu.be/13oB4-_W9rM?t=1456)
+- Shoulder pin → spinning elbow — [V4 · 27:00](https://youtu.be/13oB4-_W9rM?t=1620)
+- Shoulder pin → spinning back kick — [V4 · 28:01](https://youtu.be/13oB4-_W9rM?t=1681)
+- Cage control — [V2 · 31:58](https://youtu.be/86etkowmCWw?t=1918)
+
+#### J. Arm drag (8)
+
+- Arm drag → back → walking foot sweep — [V3 · 33:39](https://youtu.be/ZF0vyZn_jhM?t=2019)
+- Arm drag → back → forward throw — [V3 · 35:25](https://youtu.be/ZF0vyZn_jhM?t=2125)
+- Arm drag → back → backward foot sweep — [V3 · 35:58](https://youtu.be/ZF0vyZn_jhM?t=2158)
+- Arm drag → back → striking combo — [V3 · 37:09](https://youtu.be/ZF0vyZn_jhM?t=2229)
+- Arm drag → single-leg position → double leg — [V3 · 39:34](https://youtu.be/ZF0vyZn_jhM?t=2374)
+- Arm drag → single-leg position → chest pressure — [V3 · 41:16](https://youtu.be/ZF0vyZn_jhM?t=2476)
+- Arm drag → chest pressure → double leg — [V3 · 42:57](https://youtu.be/ZF0vyZn_jhM?t=2577)
+- Drag down — [V3 · 44:14](https://youtu.be/ZF0vyZn_jhM?t=2654)
+
+#### K. Stiff arm (2)
+
+- Stiff arm → single leg → double underhooks — [V4 · 31:10](https://youtu.be/13oB4-_W9rM?t=1870)
+- Stiff arm → single leg → double underhooks → back — [V4 · 42:47](https://youtu.be/13oB4-_W9rM?t=2567)
+
+#### L. Defend the shot (7)
+
+- Defend the double leg — [V2 · 15:51](https://youtu.be/86etkowmCWw?t=951)
+- Defend the single leg — [V2 · 21:56](https://youtu.be/86etkowmCWw?t=1316)
+- Defend the body lock — [V2 · 28:32](https://youtu.be/86etkowmCWw?t=1712)
+- Takedown defence → striking combo — [V3 · 19:19](https://youtu.be/ZF0vyZn_jhM?t=1159)
+- Closed-stance double-leg defence → strikes → reshoot — [V4 · 12:37](https://youtu.be/13oB4-_W9rM?t=757)
+- Open-stance double-leg defence → strikes → reshoot — [V4 · 14:36](https://youtu.be/13oB4-_W9rM?t=876)
+- Get off the cage — [V2 · 36:16](https://youtu.be/86etkowmCWw?t=2176)
+
+#### M. Guillotine and von Flue (5)
+
+- Caught in a guillotine → defend — [V6 · 0:00](https://youtu.be/lwRq2r0U2As?t=0)
+- Defend the guillotine → set up the von Flue — [V6 · 0:26](https://youtu.be/lwRq2r0U2As?t=26)
+- Von Flue choke → finish — [V6 · 1:20](https://youtu.be/lwRq2r0U2As?t=80), [V5 · 0:00](https://youtu.be/1I6MAQpI7SY?t=0)
+- Von Flue choke → counter — [V8 · 0:00](https://youtu.be/BXEmwAuOUTg?t=0)
+- Side mount → 2 escapes — [V7 · 0:00](https://youtu.be/3V6p_aPUlW0?t=0)
+
+Timestamps come from each video's chapters; the Tao of MMA and GSP Part 3–4 re-uploads use the times written in their chapter titles. The three short clips have no chapters, so they open at 0:00.
+
+### MMA BJJ
+
+Lesson 3. Guard, passing, pressure, submissions and escapes, grouped by the starting position. Practise each one 10 times a day.
+
+Formatted page: [`mma-bjj.html`](mma-bjj.html)
+
+**Videos**
+
+- **V1:** [The Tao of MMA, Vol. 5 (Duane Ludwig)](https://youtu.be/rY5SkLk_oKQ) (Fundamentals · Androgamer 131501 (re-upload))
+- **V2:** [The Tao of MMA, Vol. 6 (Duane Ludwig)](https://youtu.be/R_uqIn2lp-0) (Fundamentals · Androgamer 131501 (re-upload))
+- **V3:** [The Tao of MMA, Vol. 7 (Duane Ludwig)](https://youtu.be/Nd7pMGbWqZ4) (Fundamentals · Androgamer 131501 (re-upload))
+- **V4:** [The Tao of MMA, Vol. 8 (Duane Ludwig)](https://youtu.be/2d9fx65Ka7s) (Fundamentals · Androgamer 131501 (re-upload))
+- **V5:** [The Best 3 Submissions and Sweeps for Every White Belt](https://youtu.be/epLSjcBQLqw) (Escapes playlist · Matt Arroyo Jiu Jitsu)
+- **V6:** [The Secret Black Belt Framework to Escape the Mount](https://youtu.be/wafcVZd4kiU) (Escapes playlist · Matt Arroyo Jiu Jitsu)
+- **V7:** [The Invisible Detail That Makes Your Top Pressure Unbearable](https://youtu.be/NEKw26sF-WM) (Escapes playlist · Matt Arroyo Jiu Jitsu)
+- **V8:** [The Only Tips You Need to Have Soul-Crushing Pressure](https://youtu.be/m6WJ4WtdZ7Q) (Escapes playlist · Matt Arroyo Jiu Jitsu)
+- **V9:** [Escape the Body Triangle Every Time](https://youtu.be/-2ei5smf_SA) (Escapes playlist · Matt Arroyo Jiu Jitsu)
+- **V10:** [The Easiest Way to Escape Side Control](https://youtu.be/U9Mk1zoLfJE) (Escapes playlist · Matt Arroyo Jiu Jitsu)
+- **V11:** [Finish the Kimura Every Time](https://youtu.be/FWVeQnJ7RF4) (Escapes playlist · Matt Arroyo Jiu Jitsu)
+- **V12:** [How to Never Get Stuck in the Closed Guard Again](https://youtu.be/d_zfY7Kjezo) (Escapes playlist · Matt Arroyo Jiu Jitsu)
+- **V13:** [One of the Most Effective Guard Passes](https://youtu.be/CRfoejUk-_k) (Escapes playlist · Matt Arroyo Jiu Jitsu)
+- **V14:** [How to Escape the Back Every Time](https://youtu.be/N6lKNqUOZoY) (Escapes playlist · Matt Arroyo Jiu Jitsu)
+- **V15:** [Secrets to a Deadly Americana](https://youtu.be/_XjAAnIBlhA) (Escapes playlist · Matt Arroyo Jiu Jitsu)
+- **V16:** [How to Do the Rear Naked Choke](https://youtu.be/KW2RvtWgBxU) (Escapes playlist · Matt Arroyo Jiu Jitsu)
+- **V17:** [How to Do the Triangle](https://youtu.be/20j7LcZ5xRY) (Escapes playlist · Matt Arroyo Jiu Jitsu)
+- **V18:** [How to Do the Armbar from Mount](https://youtu.be/iUap4TaYVQc) (Escapes playlist · Matt Arroyo Jiu Jitsu)
+
+#### A. Move on the mat (3)
+
+- Breakfalls — [V1 · 0:00](https://youtu.be/rY5SkLk_oKQ?t=0)
+- Warm-up drill — [V1 · 5:05](https://youtu.be/rY5SkLk_oKQ?t=305)
+- Hip escape and upkicks — [V1 · 14:01](https://youtu.be/rY5SkLk_oKQ?t=841)
+
+#### B. From guard (bottom) (9)
+
+- The guard — [V1 · 18:45](https://youtu.be/rY5SkLk_oKQ?t=1125)
+- Guard and half guard — [V1 · 26:04](https://youtu.be/rY5SkLk_oKQ?t=1564)
+- Guard positioning and set-up — [V5 · 1:14](https://youtu.be/epLSjcBQLqw?t=74)
+- Guard → kimura — [V5 · 3:11](https://youtu.be/epLSjcBQLqw?t=191)
+- Guard → guillotine — [V5 · 4:56](https://youtu.be/epLSjcBQLqw?t=296), [V2 · 18:35](https://youtu.be/R_uqIn2lp-0?t=1115)
+- Guard → bump sweep — [V5 · 6:27](https://youtu.be/epLSjcBQLqw?t=387)
+- Kimura, guillotine and bump sweep as one system — [V5 · 8:25](https://youtu.be/epLSjcBQLqw?t=505)
+- Guard → armbar — [V2 · 28:06](https://youtu.be/R_uqIn2lp-0?t=1686), [V18 · 12:10](https://youtu.be/iUap4TaYVQc?t=730)
+- Elbows from the bottom — [V3 · 37:25](https://youtu.be/Nd7pMGbWqZ4?t=2245)
+
+#### C. Triangle (from guard) (9)
+
+- Triangle choke — [V2 · 36:56](https://youtu.be/R_uqIn2lp-0?t=2216)
+- The triangle recipe — [V17 · 0:27](https://youtu.be/20j7LcZ5xRY?t=27)
+- Lock the diamond — [V17 · 1:03](https://youtu.be/20j7LcZ5xRY?t=63)
+- Maximise pressure → finish — [V17 · 1:33](https://youtu.be/20j7LcZ5xRY?t=93)
+- Shake-and-bake finish — [V17 · 2:07](https://youtu.be/20j7LcZ5xRY?t=127)
+- Common triangle mistakes — [V17 · 4:30](https://youtu.be/20j7LcZ5xRY?t=270)
+- Triangle set-ups — [V17 · 6:01](https://youtu.be/20j7LcZ5xRY?t=361)
+- Sweep → triangle — [V17 · 7:19](https://youtu.be/20j7LcZ5xRY?t=439)
+- Triangle drills — [V17 · 9:07](https://youtu.be/20j7LcZ5xRY?t=547)
+
+#### D. In their guard (top) (9)
+
+- Escape the guard — [V3 · 38:57](https://youtu.be/Nd7pMGbWqZ4?t=2337)
+- Stop the closed guard before it closes — [V12 · 0:43](https://youtu.be/d_zfY7Kjezo?t=43)
+- Posture in the guard — [V12 · 1:25](https://youtu.be/d_zfY7Kjezo?t=85)
+- Kneeling guard break — [V12 · 2:31](https://youtu.be/d_zfY7Kjezo?t=151)
+- Standing guard break — [V12 · 4:36](https://youtu.be/d_zfY7Kjezo?t=276)
+- Double-under pass — [V13 · 0:00](https://youtu.be/CRfoejUk-_k?t=0)
+- Double-under pass → advanced options — [V13 · 2:16](https://youtu.be/CRfoejUk-_k?t=136)
+- Pass a flexible opponent — [V13 · 2:54](https://youtu.be/CRfoejUk-_k?t=174)
+- Counter butterfly hooks — [V13 · 3:28](https://youtu.be/CRfoejUk-_k?t=208)
+
+#### E. Top pressure (side control) (9)
+
+- The water-bed concept — [V7 · 0:30](https://youtu.be/NEKw26sF-WM?t=30)
+- Avoid the plywood approach — [V7 · 2:06](https://youtu.be/NEKw26sF-WM?t=126)
+- Dead weight — [V7 · 3:06](https://youtu.be/NEKw26sF-WM?t=186), [V8 · 0:32](https://youtu.be/m6WJ4WtdZ7Q?t=32)
+- Save energy on top — [V7 · 5:12](https://youtu.be/NEKw26sF-WM?t=312)
+- Pressure in each position — [V7 · 7:14](https://youtu.be/NEKw26sF-WM?t=434), [V8 · 1:57](https://youtu.be/m6WJ4WtdZ7Q?t=117)
+- Relax in closed guard — [V8 · 4:20](https://youtu.be/m6WJ4WtdZ7Q?t=260)
+- Advanced side-control tactics — [V8 · 5:34](https://youtu.be/m6WJ4WtdZ7Q?t=334)
+- Knees from side mount — [V4 · 0:00](https://youtu.be/2d9fx65Ka7s?t=0)
+- Palm strikes on the ground — [V4 · 1:49](https://youtu.be/2d9fx65Ka7s?t=109)
+
+#### F. From mount (top) (6)
+
+- Control the mount — [V18 · 0:30](https://youtu.be/iUap4TaYVQc?t=30)
+- Mount → force the arm up — [V18 · 1:58](https://youtu.be/iUap4TaYVQc?t=118)
+- Mount → S-mount — [V18 · 3:45](https://youtu.be/iUap4TaYVQc?t=225)
+- S-mount → armbar — [V18 · 5:23](https://youtu.be/iUap4TaYVQc?t=323)
+- When to attack the armbar — [V18 · 7:57](https://youtu.be/iUap4TaYVQc?t=477)
+- Armbar drill — [V18 · 9:52](https://youtu.be/iUap4TaYVQc?t=592)
+
+#### G. Isolate the arm (Americana, kimura) (13)
+
+- Isolate the arm → Americana — [V15 · 0:38](https://youtu.be/_XjAAnIBlhA?t=38)
+- Secure the Americana — [V15 · 2:00](https://youtu.be/_XjAAnIBlhA?t=120)
+- Finish the Americana — [V15 · 3:23](https://youtu.be/_XjAAnIBlhA?t=203)
+- Stop Americana counters — [V15 · 4:18](https://youtu.be/_XjAAnIBlhA?t=258)
+- Americana → gift wrap — [V15 · 5:02](https://youtu.be/_XjAAnIBlhA?t=302)
+- Americana → armbar — [V15 · 7:27](https://youtu.be/_XjAAnIBlhA?t=447)
+- Alternative and one-arm Americana — [V15 · 8:23](https://youtu.be/_XjAAnIBlhA?t=503), [V15 · 9:25](https://youtu.be/_XjAAnIBlhA?t=565)
+- Americana from side control — [V15 · 10:40](https://youtu.be/_XjAAnIBlhA?t=640)
+- Break their hands to the mat → kimura — [V11 · 0:26](https://youtu.be/FWVeQnJ7RF4?t=26)
+- Torpedo method — [V11 · 1:17](https://youtu.be/FWVeQnJ7RF4?t=77)
+- Kimura position and grip — [V11 · 2:05](https://youtu.be/FWVeQnJ7RF4?t=125), [V11 · 2:44](https://youtu.be/FWVeQnJ7RF4?t=164)
+- Kimura on long or short arms — [V11 · 3:36](https://youtu.be/FWVeQnJ7RF4?t=216)
+- Bulldoze the arm free → finish — [V11 · 4:24](https://youtu.be/FWVeQnJ7RF4?t=264), [V11 · 6:11](https://youtu.be/FWVeQnJ7RF4?t=371)
+
+#### H. From the back (top) (6)
+
+- Back position — [V2 · 0:00](https://youtu.be/R_uqIn2lp-0?t=0)
+- Rear naked choke — [V2 · 9:18](https://youtu.be/R_uqIn2lp-0?t=558), [V16 · 0:22](https://youtu.be/KW2RvtWgBxU?t=22)
+- Rear naked choke: common mistakes — [V16 · 3:32](https://youtu.be/KW2RvtWgBxU?t=212)
+- Rear naked choke vs their defences — [V16 · 6:26](https://youtu.be/KW2RvtWgBxU?t=386)
+- Back attacks — [V16 · 12:47](https://youtu.be/KW2RvtWgBxU?t=767)
+- Mandible choke — [V16 · 13:52](https://youtu.be/KW2RvtWgBxU?t=832)
+
+#### I. Escape the mount (4)
+
+- Mount escape set-up — [V6 · 0:31](https://youtu.be/wafcVZd4kiU?t=31)
+- Elbow escape — [V6 · 1:58](https://youtu.be/wafcVZd4kiU?t=118)
+- Counter a modified mount — [V6 · 5:48](https://youtu.be/wafcVZd4kiU?t=348)
+- Kipping escape — [V6 · 7:33](https://youtu.be/wafcVZd4kiU?t=453)
+
+#### J. Escape side control (5)
+
+- Manage your energy under side control — [V10 · 1:07](https://youtu.be/U9Mk1zoLfJE?t=67)
+- Set up the escape — [V10 · 2:19](https://youtu.be/U9Mk1zoLfJE?t=139)
+- Shrimp → escape — [V10 · 5:58](https://youtu.be/U9Mk1zoLfJE?t=358)
+- Alternative transition — [V10 · 7:10](https://youtu.be/U9Mk1zoLfJE?t=430)
+- Side-control reversal — [V4 · 10:27](https://youtu.be/2d9fx65Ka7s?t=627)
+
+#### K. Escape the back (9)
+
+- Protect your neck — [V14 · 0:00](https://youtu.be/N6lKNqUOZoY?t=0)
+- Escape the back — [V14 · 5:09](https://youtu.be/N6lKNqUOZoY?t=309)
+- Back escape when flattened out — [V2 · 5:04](https://youtu.be/R_uqIn2lp-0?t=304)
+- Back escape → deal with the mount — [V14 · 7:03](https://youtu.be/N6lKNqUOZoY?t=423)
+- Advanced back escapes — [V14 · 8:45](https://youtu.be/N6lKNqUOZoY?t=525)
+- Stop the body triangle — [V9 · 0:35](https://youtu.be/-2ei5smf_SA?t=35)
+- Body triangle → escape the submission — [V9 · 2:22](https://youtu.be/-2ei5smf_SA?t=142)
+- Body triangle escape — [V9 · 6:35](https://youtu.be/-2ei5smf_SA?t=395)
+- Rolling body-triangle escape — [V9 · 11:02](https://youtu.be/-2ei5smf_SA?t=662)
+
+#### L. Grab a leg or the neck (5)
+
+- Heel hook — [V4 · 3:50](https://youtu.be/2d9fx65Ka7s?t=230)
+- Toe hold — [V4 · 5:44](https://youtu.be/2d9fx65Ka7s?t=344)
+- Advanced toe hold — [V4 · 8:15](https://youtu.be/2d9fx65Ka7s?t=495)
+- Bas Rutten neck crank — [V4 · 12:15](https://youtu.be/2d9fx65Ka7s?t=735)
+- Chicken-wing neck crank set-up — [V4 · 14:58](https://youtu.be/2d9fx65Ka7s?t=898)
+
+Timestamps come from each video's chapters; the Tao of MMA re-uploads use the times from their descriptions. The escapes playlist covers more than escapes, so its videos appear in every group they teach.

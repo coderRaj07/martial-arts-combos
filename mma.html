@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>MMA Lessons</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Source+Sans+3:wght@400;600&display=swap">
+<style>
+/* Layout: one narrow column; two sheet cards side by side, stacking on phones */
+:root {
+  --bg: #f6f5f3; --surface: #ffffff; --fg: #1d1b1a; --muted: #6b6461; --line: #e2dedb;
+  --tkd: #1f4f9c; --tkd-soft: #e2eaf7; --kb: #a3262a; --kb-soft: #f6e4e3;
+  --sd: #b4540f; --sd-soft: #f8e9dc; --wr: #2f6b3a; --wr-soft: #e1efe3; --ct: #6b3fa0; --ct-soft: #ece4f6;
+  --st: #be123c; --st-soft: #fbe4ea; --wg: #0f766e; --wg-soft: #dcf3f0; --bj: #4338ca; --bj-soft: #e5e7fb;
+  --display: "Barlow Condensed", "Arial Narrow", Arial, sans-serif;
+  --body: "Source Sans 3", "Segoe UI", system-ui, sans-serif;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #161414; --surface: #1f1c1c; --fg: #eeeae7; --muted: #a39b97; --line: #353030;
+    --tkd: #7fa6ea; --tkd-soft: #1f2a3d; --kb: #e0686b; --kb-soft: #3a2223;
+    --sd: #f0a060; --sd-soft: #3b2a1c; --wr: #7cc48a; --wr-soft: #1e3324; --ct: #b79be6; --ct-soft: #2c2240; --st: #fb7185; --st-soft: #3b1a24; --wg: #5eead4; --wg-soft: #133430; --bj: #a5b4fc; --bj-soft: #23254a; color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #161414; --surface: #1f1c1c; --fg: #eeeae7; --muted: #a39b97; --line: #353030;
+  --tkd: #7fa6ea; --tkd-soft: #1f2a3d; --kb: #e0686b; --kb-soft: #3a2223;
+    --sd: #f0a060; --sd-soft: #3b2a1c; --wr: #7cc48a; --wr-soft: #1e3324; --ct: #b79be6; --ct-soft: #2c2240; --st: #fb7185; --st-soft: #3b1a24; --wg: #5eead4; --wg-soft: #133430; --bj: #a5b4fc; --bj-soft: #23254a; color-scheme: dark;
+}
+body { margin: 0; background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 16px; line-height: 1.5; }
+.wrap {
+  max-width: 760px; margin: 0 auto; padding-block: 64px 56px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 28px;
+}
+h1, h2 { font-family: var(--display); font-weight: 700; margin: 0; line-height: 1.1; text-wrap: balance; }
+h1 { font-size: 2.6rem; }
+h2 { font-size: 1.7rem; }
+.lede { color: var(--muted); margin: 8px 0 0; max-width: 60ch; }
+.sheets { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px; }
+.sheet {
+  --c: var(--tkd); --soft: var(--tkd-soft);
+  display: grid; gap: 10px; align-content: start;
+  background: var(--surface); border: 1px solid var(--line); border-top: 4px solid var(--c);
+  border-radius: 10px; padding: 18px 20px 20px; color: var(--fg); text-decoration: none;
+}
+.sheet.kb { --c: var(--kb); --soft: var(--kb-soft); }
+.sheet.sd { --c: var(--sd); --soft: var(--sd-soft); }
+.sheet.wr { --c: var(--wr); --soft: var(--wr-soft); }
+.sheet.ct { --c: var(--ct); --soft: var(--ct-soft); }
+.section-label { font-size: .75rem; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); margin: 0 0 -12px; }
+.sheet:hover, .sheet:focus-visible { border-color: var(--c); outline: none; }
+.sheet h2 { color: var(--c); }
+.stats { display: flex; flex-wrap: wrap; gap: 6px; }
+.stat { background: var(--soft); color: var(--c); border-radius: 999px; padding: 0 10px; font-family: var(--display); font-weight: 600; font-variant-numeric: tabular-nums; }
+.sheet p { margin: 0; color: var(--muted); font-size: .95rem; }
+.groups { font-size: .9rem; }
+.open { font-weight: 600; color: var(--c); }
+.footer { font-size: .85rem; color: var(--muted); border-top: 1px solid var(--line); padding-top: 14px; }
+
+.theme-toggle {
+  position: fixed; z-index: 20;
+  top: calc(12px + env(safe-area-inset-top, 0px));
+  right: max(12px, env(safe-area-inset-right, 0px));
+  display: inline-flex; align-items: center; gap: 6px;
+  font: 600 .85rem/1 var(--body); color: var(--fg);
+  background: var(--surface); border: 1px solid var(--line); border-radius: 999px;
+  padding: 8px 12px; cursor: pointer;
+}
+.theme-toggle:hover { border-color: var(--fg); }
+.theme-toggle:focus-visible { outline: 2px solid var(--fg); outline-offset: 2px; }
+.theme-toggle .icon { font-size: 1rem; }
+.sheet.st { --c: var(--st); --soft: var(--st-soft); }
+.sheet.wg { --c: var(--wg); --soft: var(--wg-soft); }
+.sheet.bj { --c: var(--bj); --soft: var(--bj-soft); }
+.back { display: inline-block; margin-bottom: 10px; font-size: .9rem; color: var(--muted); text-decoration: none; }
+.back:hover, .back:focus-visible { color: var(--fg); text-decoration: underline; }
+</style>
+<script>
+(function () {
+  try {
+    var t = localStorage.getItem("theme");
+    if (t === "light" || t === "dark") document.documentElement.setAttribute("data-theme", t);
+  } catch (e) {}
+})();
+</script>
+</head>
+<body><button class="theme-toggle" id="theme-toggle" type="button" aria-label="Switch colour theme"><span class="icon" aria-hidden="true"></span><span class="text"></span></button>
+<script>
+(function () {
+  var root = document.documentElement, btn = document.getElementById("theme-toggle");
+  var mq = window.matchMedia("(prefers-color-scheme: dark)");
+  function current() { return root.getAttribute("data-theme") || (mq.matches ? "dark" : "light"); }
+  function render() {
+    var dark = current() === "dark";
+    btn.querySelector(".icon").textContent = dark ? "\u2600" : "\u263E";
+    btn.querySelector(".text").textContent = dark ? "Light mode" : "Dark mode";
+    btn.setAttribute("aria-pressed", dark ? "true" : "false");
+  }
+  btn.addEventListener("click", function () {
+    var next = current() === "dark" ? "light" : "dark";
+    root.setAttribute("data-theme", next);
+    try { localStorage.setItem("theme", next); } catch (e) {}
+    render();
+  });
+  if (mq.addEventListener) mq.addEventListener("change", render);
+  render();
+})();
+</script>
+
+<div class="wrap">
+  <header>
+    <a class="back" href="index.html">← All combo sheets</a>
+    <h1>MMA Lessons</h1>
+    <p class="lede">Three must-do lessons: striking, wrestling and BJJ. Every technique is grouped by its first move and links to the moment it's shown in the video.</p>
+  </header>
+
+  <div class="sheets">
+    <a class="sheet st" href="mma-striking.html">
+      <h2>Lesson 1: Striking</h2>
+      <div class="stats"><span class="stat">62 techniques</span><span class="stat">9 videos</span><span class="stat">620 reps/day</span></div>
+      <p>Stance, footwork, angles, punches, kicks and clinch strikes.</p>
+      <p class="groups">Set the stance · Step (linear footwork) · Shuffle or pendulum to an angle · Disguise the angle · Punch · Kick or knee · Defend first · Clinch or elbow · Drill it</p>
+      <span class="open">Open lesson →</span>
+    </a>
+    <a class="sheet wg" href="mma-wrestling.html">
+      <h2>Lesson 2: Wrestling</h2>
+      <div class="stats"><span class="stat">85 techniques</span><span class="stat">8 videos</span><span class="stat">850 reps/day</span></div>
+      <p>Takedowns, clinch work, cage work and the von Flue choke.</p>
+      <p class="groups">Move (wrestling footwork) · Level change (shoot) · Double leg at the cage → chain · Pummel (over-under) · Take the back (from the clinch) · Take an angle · Duck under · Collar tie, reach or slap · Shoulder pin and arm control · Arm drag · Stiff arm · Defend the shot · Guillotine and von Flue</p>
+      <span class="open">Open lesson →</span>
+    </a>
+    <a class="sheet bj" href="mma-bjj.html">
+      <h2>Lesson 3: BJJ</h2>
+      <div class="stats"><span class="stat">87 techniques</span><span class="stat">18 videos</span><span class="stat">870 reps/day</span></div>
+      <p>Guard, passing, pressure, submissions and escapes.</p>
+      <p class="groups">Move on the mat · From guard (bottom) · Triangle (from guard) · In their guard (top) · Top pressure (side control) · From mount (top) · Isolate the arm (Americana, kimura) · From the back (top) · Escape the mount · Escape side control · Escape the back · Grab a leg or the neck</p>
+      <span class="open">Open lesson →</span>
+    </a>
+  </div>
+
+  <p class="footer">Start with Lesson 1, then work through Lessons 2 and 3. Each lesson lists its videos first, then the techniques by group.</p>
+</div>
+</body>
+</html>

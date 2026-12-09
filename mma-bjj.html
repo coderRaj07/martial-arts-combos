@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>MMA BJJ</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Source+Sans+3:wght@400;600&display=swap">
+<style>
+/* Layout: one narrow reading column; video key up top, then move groups A–G as compact lists with step chips */
+:root {
+  --bg: #f6f5f3;
+  --surface: #ffffff;
+  --fg: #1d1b1a;
+  --muted: #6b6461;
+  --line: #e2dedb;
+  --accent: #4338ca;
+  --accent-soft: #e5e7fb;
+  --chip: #eeebe8;
+  --display: "Barlow Condensed", "Arial Narrow", Arial, sans-serif;
+  --body: "Source Sans 3", "Segoe UI", system-ui, sans-serif;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #161414; --surface: #1f1c1c; --fg: #eeeae7; --muted: #a39b97;
+    --line: #353030; --accent: #a5b4fc; --accent-soft: #23254a; --chip: #2b2727;
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #161414; --surface: #1f1c1c; --fg: #eeeae7; --muted: #a39b97;
+  --line: #353030; --accent: #a5b4fc; --accent-soft: #23254a; --chip: #2b2727;
+  color-scheme: dark;
+}
+body { margin: 0; background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 16px; line-height: 1.5; }
+.wrap {
+  max-width: 760px; margin: 0 auto;
+  padding-block: 64px 56px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 32px;
+}
+h1, h2 { font-family: var(--display); font-weight: 700; letter-spacing: .01em; text-wrap: balance; margin: 0; line-height: 1.1; }
+h1 { font-size: 2.4rem; }
+h2 { font-size: 1.5rem; display: flex; align-items: baseline; gap: 10px; }
+h2 .letter { color: var(--accent); }
+h2 .count { font-family: var(--body); font-size: .85rem; font-weight: 600; color: var(--muted); }
+.lede { color: var(--muted); margin: 8px 0 0; max-width: 62ch; }
+.label { font-size: .75rem; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); margin: 0 0 10px; }
+
+.videos { background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 16px 18px; }
+.videos ol { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
+.videos li { display: grid; grid-template-columns: 44px 1fr; gap: 10px; align-items: baseline; }
+.videos li > div { min-width: 0; }
+.vtag { font-family: var(--display); font-weight: 700; font-size: 1.05rem; color: var(--accent); }
+.videos a { color: var(--fg); font-weight: 600; text-decoration: none; }
+.videos a:hover, .videos a:focus-visible { color: var(--accent); text-decoration: underline; }
+.videos .url { display: block; font-size: .8rem; color: var(--muted); overflow-wrap: anywhere; }
+
+section.group { display: grid; gap: 10px; }
+.combos { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--line); }
+.combos li { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 8px; padding: 10px 0; border-bottom: 1px solid var(--line); }
+.steps { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 6px; flex: 1 1 320px; min-width: 0; }
+.step { background: var(--chip); border-radius: 5px; padding: 1px 8px; font-size: .95rem; }
+.arrow { color: var(--muted); font-size: .9rem; }
+.src { font-family: var(--display); font-weight: 600; font-size: .85rem; color: var(--accent); background: var(--accent-soft); border-radius: 999px; padding: 1px 10px; white-space: nowrap; text-decoration: none; font-variant-numeric: tabular-nums; }
+.src::after { content: " ▸"; font-size: .7rem; }
+.src:hover, .src:focus-visible { background: var(--accent); color: var(--surface); outline: none; }
+.footer a { color: var(--accent); }
+.note { font-size: .8rem; color: var(--muted); font-style: italic; flex-basis: 100%; }
+.footer { font-size: .85rem; color: var(--muted); border-top: 1px solid var(--line); padding-top: 14px; }
+.back { display: inline-block; margin-bottom: 10px; font-size: .9rem; color: var(--muted); text-decoration: none; }
+.back:hover, .back:focus-visible { color: var(--accent); text-decoration: underline; }
+
+.theme-toggle {
+  position: fixed; z-index: 20;
+  top: calc(12px + env(safe-area-inset-top, 0px));
+  right: max(12px, env(safe-area-inset-right, 0px));
+  display: inline-flex; align-items: center; gap: 6px;
+  font: 600 .85rem/1 var(--body); color: var(--fg);
+  background: var(--surface); border: 1px solid var(--line); border-radius: 999px;
+  padding: 8px 12px; cursor: pointer;
+}
+.theme-toggle:hover { border-color: var(--fg); }
+.theme-toggle:focus-visible { outline: 2px solid var(--fg); outline-offset: 2px; }
+.theme-toggle .icon { font-size: 1rem; }
+
+.refs { display: inline-flex; flex-wrap: wrap; gap: 6px; }
+.novideo { font-size: .8rem; color: var(--muted); white-space: nowrap; }
+</style>
+<script>
+(function () {
+  try {
+    var t = localStorage.getItem("theme");
+    if (t === "light" || t === "dark") document.documentElement.setAttribute("data-theme", t);
+  } catch (e) {}
+})();
+</script>
+</head>
+<body><button class="theme-toggle" id="theme-toggle" type="button" aria-label="Switch colour theme"><span class="icon" aria-hidden="true"></span><span class="text"></span></button>
+<script>
+(function () {
+  var root = document.documentElement, btn = document.getElementById("theme-toggle");
+  var mq = window.matchMedia("(prefers-color-scheme: dark)");
+  function current() { return root.getAttribute("data-theme") || (mq.matches ? "dark" : "light"); }
+  function render() {
+    var dark = current() === "dark";
+    btn.querySelector(".icon").textContent = dark ? "\u2600" : "\u263E";
+    btn.querySelector(".text").textContent = dark ? "Light mode" : "Dark mode";
+    btn.setAttribute("aria-pressed", dark ? "true" : "false");
+  }
+  btn.addEventListener("click", function () {
+    var next = current() === "dark" ? "light" : "dark";
+    root.setAttribute("data-theme", next);
+    try { localStorage.setItem("theme", next); } catch (e) {}
+    render();
+  });
+  if (mq.addEventListener) mq.addEventListener("change", render);
+  render();
+})();
+</script>
+
+<div class="wrap">
+  <header>
+    <a class="back" href="mma.html">← MMA lessons</a>
+    <h1>MMA BJJ</h1>
+    <p class="lede">Lesson 3. Guard, passing, pressure, submissions and escapes, grouped by the starting position. Practise each one 10 times a day.</p>
+  </header>
+
+  <div class="videos">
+    <p class="label">Videos</p>
+    <ol>
+      <li><span class="vtag">V1</span><div><a href="https://youtu.be/rY5SkLk_oKQ" target="_blank" rel="noopener">The Tao of MMA, Vol. 5 (Duane Ludwig)</a><span class="url">Fundamentals · Androgamer 131501 (re-upload) · youtu.be/rY5SkLk_oKQ</span></div></li>
+      <li><span class="vtag">V2</span><div><a href="https://youtu.be/R_uqIn2lp-0" target="_blank" rel="noopener">The Tao of MMA, Vol. 6 (Duane Ludwig)</a><span class="url">Fundamentals · Androgamer 131501 (re-upload) · youtu.be/R_uqIn2lp-0</span></div></li>
+      <li><span class="vtag">V3</span><div><a href="https://youtu.be/Nd7pMGbWqZ4" target="_blank" rel="noopener">The Tao of MMA, Vol. 7 (Duane Ludwig)</a><span class="url">Fundamentals · Androgamer 131501 (re-upload) · youtu.be/Nd7pMGbWqZ4</span></div></li>
+      <li><span class="vtag">V4</span><div><a href="https://youtu.be/2d9fx65Ka7s" target="_blank" rel="noopener">The Tao of MMA, Vol. 8 (Duane Ludwig)</a><span class="url">Fundamentals · Androgamer 131501 (re-upload) · youtu.be/2d9fx65Ka7s</span></div></li>
+      <li><span class="vtag">V5</span><div><a href="https://youtu.be/epLSjcBQLqw" target="_blank" rel="noopener">The Best 3 Submissions and Sweeps for Every White Belt</a><span class="url">Escapes playlist · Matt Arroyo Jiu Jitsu · youtu.be/epLSjcBQLqw</span></div></li>
+      <li><span class="vtag">V6</span><div><a href="https://youtu.be/wafcVZd4kiU" target="_blank" rel="noopener">The Secret Black Belt Framework to Escape the Mount</a><span class="url">Escapes playlist · Matt Arroyo Jiu Jitsu · youtu.be/wafcVZd4kiU</span></div></li>
+      <li><span class="vtag">V7</span><div><a href="https://youtu.be/NEKw26sF-WM" target="_blank" rel="noopener">The Invisible Detail That Makes Your Top Pressure Unbearable</a><span class="url">Escapes playlist · Matt Arroyo Jiu Jitsu · youtu.be/NEKw26sF-WM</span></div></li>
+      <li><span class="vtag">V8</span><div><a href="https://youtu.be/m6WJ4WtdZ7Q" target="_blank" rel="noopener">The Only Tips You Need to Have Soul-Crushing Pressure</a><span class="url">Escapes playlist · Matt Arroyo Jiu Jitsu · youtu.be/m6WJ4WtdZ7Q</span></div></li>
+      <li><span class="vtag">V9</span><div><a href="https://youtu.be/-2ei5smf_SA" target="_blank" rel="noopener">Escape the Body Triangle Every Time</a><span class="url">Escapes playlist · Matt Arroyo Jiu Jitsu · youtu.be/-2ei5smf_SA</span></div></li>
+      <li><span class="vtag">V10</span><div><a href="https://youtu.be/U9Mk1zoLfJE" target="_blank" rel="noopener">The Easiest Way to Escape Side Control</a><span class="url">Escapes playlist · Matt Arroyo Jiu Jitsu · youtu.be/U9Mk1zoLfJE</span></div></li>
+      <li><span class="vtag">V11</span><div><a href="https://youtu.be/FWVeQnJ7RF4" target="_blank" rel="noopener">Finish the Kimura Every Time</a><span class="url">Escapes playlist · Matt Arroyo Jiu Jitsu · youtu.be/FWVeQnJ7RF4</span></div></li>
+      <li><span class="vtag">V12</span><div><a href="https://youtu.be/d_zfY7Kjezo" target="_blank" rel="noopener">How to Never Get Stuck in the Closed Guard Again</a><span class="url">Escapes playlist · Matt Arroyo Jiu Jitsu · youtu.be/d_zfY7Kjezo</span></div></li>
+      <li><span class="vtag">V13</span><div><a href="https://youtu.be/CRfoejUk-_k" target="_blank" rel="noopener">One of the Most Effective Guard Passes</a><span class="url">Escapes playlist · Matt Arroyo Jiu Jitsu · youtu.be/CRfoejUk-_k</span></div></li>
+      <li><span class="vtag">V14</span><div><a href="https://youtu.be/N6lKNqUOZoY" target="_blank" rel="noopener">How to Escape the Back Every Time</a><span class="url">Escapes playlist · Matt Arroyo Jiu Jitsu · youtu.be/N6lKNqUOZoY</span></div></li>
+      <li><span class="vtag">V15</span><div><a href="https://youtu.be/_XjAAnIBlhA" target="_blank" rel="noopener">Secrets to a Deadly Americana</a><span class="url">Escapes playlist · Matt Arroyo Jiu Jitsu · youtu.be/_XjAAnIBlhA</span></div></li>
+      <li><span class="vtag">V16</span><div><a href="https://youtu.be/KW2RvtWgBxU" target="_blank" rel="noopener">How to Do the Rear Naked Choke</a><span class="url">Escapes playlist · Matt Arroyo Jiu Jitsu · youtu.be/KW2RvtWgBxU</span></div></li>
+      <li><span class="vtag">V17</span><div><a href="https://youtu.be/20j7LcZ5xRY" target="_blank" rel="noopener">How to Do the Triangle</a><span class="url">Escapes playlist · Matt Arroyo Jiu Jitsu · youtu.be/20j7LcZ5xRY</span></div></li>
+      <li><span class="vtag">V18</span><div><a href="https://youtu.be/iUap4TaYVQc" target="_blank" rel="noopener">How to Do the Armbar from Mount</a><span class="url">Escapes playlist · Matt Arroyo Jiu Jitsu · youtu.be/iUap4TaYVQc</span></div></li>
+    </ol>
+  </div>
+
+  <section class="group">
+    <h2><span class="letter">A.</span> Move on the mat <span class="count">3</span></h2>
+    <ul class="combos"><li><span class="steps"><span class="step">Breakfalls</span></span><span class="refs"><a class="src" href="https://youtu.be/rY5SkLk_oKQ?t=0" target="_blank" rel="noopener" title="Open V1 at 0:00">V1 · 0:00</a></span></li><li><span class="steps"><span class="step">Warm-up drill</span></span><span class="refs"><a class="src" href="https://youtu.be/rY5SkLk_oKQ?t=305" target="_blank" rel="noopener" title="Open V1 at 5:05">V1 · 5:05</a></span></li><li><span class="steps"><span class="step">Hip escape and upkicks</span></span><span class="refs"><a class="src" href="https://youtu.be/rY5SkLk_oKQ?t=841" target="_blank" rel="noopener" title="Open V1 at 14:01">V1 · 14:01</a></span></li></ul>
+  </section>
+  <section class="group">
+    <h2><span class="letter">B.</span> From guard (bottom) <span class="count">9</span></h2>
+    <ul class="combos"><li><span class="steps"><span class="step">The guard</span></span><span class="refs"><a class="src" href="https://youtu.be/rY5SkLk_oKQ?t=1125" target="_blank" rel="noopener" title="Open V1 at 18:45">V1 · 18:45</a></span></li><li><span class="steps"><span class="step">Guard and half guard</span></span><span class="refs"><a class="src" href="https://youtu.be/rY5SkLk_oKQ?t=1564" target="_blank" rel="noopener" title="Open V1 at 26:04">V1 · 26:04</a></span></li><li><span class="steps"><span class="step">Guard positioning and set-up</span></span><span class="refs"><a class="src" href="https://youtu.be/epLSjcBQLqw?t=74" target="_blank" rel="noopener" title="Open V5 at 1:14">V5 · 1:14</a></span></li><li><span class="steps"><span class="step">Guard</span><span class="arrow" aria-label="then">→</span><span class="step">kimura</span></span><span class="refs"><a class="src" href="https://youtu.be/epLSjcBQLqw?t=191" target="_blank" rel="noopener" title="Open V5 at 3:11">V5 · 3:11</a></span></li><li><span class="steps"><span class="step">Guard</span><span class="arrow" aria-label="then">→</span><span class="step">guillotine</span></span><span class="refs"><a class="src" href="https://youtu.be/epLSjcBQLqw?t=296" target="_blank" rel="noopener" title="Open V5 at 4:56">V5 · 4:56</a><a class="src" href="https://youtu.be/R_uqIn2lp-0?t=1115" target="_blank" rel="noopener" title="Open V2 at 18:35">V2 · 18:35</a></span></li><li><span class="steps"><span class="step">Guard</span><span class="arrow" aria-label="then">→</span><span class="step">bump sweep</span></span><span class="refs"><a class="src" href="https://youtu.be/epLSjcBQLqw?t=387" target="_blank" rel="noopener" title="Open V5 at 6:27">V5 · 6:27</a></span></li><li><span class="steps"><span class="step">Kimura, guillotine and bump sweep as one system</span></span><span class="refs"><a class="src" href="https://youtu.be/epLSjcBQLqw?t=505" target="_blank" rel="noopener" title="Open V5 at 8:25">V5 · 8:25</a></span></li><li><span class="steps"><span class="step">Guard</span><span class="arrow" aria-label="then">→</span><span class="step">armbar</span></span><span class="refs"><a class="src" href="https://youtu.be/R_uqIn2lp-0?t=1686" target="_blank" rel="noopener" title="Open V2 at 28:06">V2 · 28:06</a><a class="src" href="https://youtu.be/iUap4TaYVQc?t=730" target="_blank" rel="noopener" title="Open V18 at 12:10">V18 · 12:10</a></span></li><li><span class="steps"><span class="step">Elbows from the bottom</span></span><span class="refs"><a class="src" href="https://youtu.be/Nd7pMGbWqZ4?t=2245" target="_blank" rel="noopener" title="Open V3 at 37:25">V3 · 37:25</a></span></li></ul>
+  </section>
+  <section class="group">
+    <h2><span class="letter">C.</span> Triangle (from guard) <span class="count">9</span></h2>
+    <ul class="combos"><li><span class="steps"><span class="step">Triangle choke</span></span><span class="refs"><a class="src" href="https://youtu.be/R_uqIn2lp-0?t=2216" target="_blank" rel="noopener" title="Open V2 at 36:56">V2 · 36:56</a></span></li><li><span class="steps"><span class="step">The triangle recipe</span></span><span class="refs"><a class="src" href="https://youtu.be/20j7LcZ5xRY?t=27" target="_blank" rel="noopener" title="Open V17 at 0:27">V17 · 0:27</a></span></li><li><span class="steps"><span class="step">Lock the diamond</span></span><span class="refs"><a class="src" href="https://youtu.be/20j7LcZ5xRY?t=63" target="_blank" rel="noopener" title="Open V17 at 1:03">V17 · 1:03</a></span></li><li><span class="steps"><span class="step">Maximise pressure</span><span class="arrow" aria-label="then">→</span><span class="step">finish</span></span><span class="refs"><a class="src" href="https://youtu.be/20j7LcZ5xRY?t=93" target="_blank" rel="noopener" title="Open V17 at 1:33">V17 · 1:33</a></span></li><li><span class="steps"><span class="step">Shake-and-bake finish</span></span><span class="refs"><a class="src" href="https://youtu.be/20j7LcZ5xRY?t=127" target="_blank" rel="noopener" title="Open V17 at 2:07">V17 · 2:07</a></span></li><li><span class="steps"><span class="step">Common triangle mistakes</span></span><span class="refs"><a class="src" href="https://youtu.be/20j7LcZ5xRY?t=270" target="_blank" rel="noopener" title="Open V17 at 4:30">V17 · 4:30</a></span></li><li><span class="steps"><span class="step">Triangle set-ups</span></span><span class="refs"><a class="src" href="https://youtu.be/20j7LcZ5xRY?t=361" target="_blank" rel="noopener" title="Open V17 at 6:01">V17 · 6:01</a></span></li><li><span class="steps"><span class="step">Sweep</span><span class="arrow" aria-label="then">→</span><span class="step">triangle</span></span><span class="refs"><a class="src" href="https://youtu.be/20j7LcZ5xRY?t=439" target="_blank" rel="noopener" title="Open V17 at 7:19">V17 · 7:19</a></span></li><li><span class="steps"><span class="step">Triangle drills</span></span><span class="refs"><a class="src" href="https://youtu.be/20j7LcZ5xRY?t=547" target="_blank" rel="noopener" title="Open V17 at 9:07">V17 · 9:07</a></span></li></ul>
+  </section>
+  <section class="group">
+    <h2><span class="letter">D.</span> In their guard (top) <span class="count">9</span></h2>
+    <ul class="combos"><li><span class="steps"><span class="step">Escape the guard</span></span><span class="refs"><a class="src" href="https://youtu.be/Nd7pMGbWqZ4?t=2337" target="_blank" rel="noopener" title="Open V3 at 38:57">V3 · 38:57</a></span></li><li><span class="steps"><span class="step">Stop the closed guard before it closes</span></span><span class="refs"><a class="src" href="https://youtu.be/d_zfY7Kjezo?t=43" target="_blank" rel="noopener" title="Open V12 at 0:43">V12 · 0:43</a></span></li><li><span class="steps"><span class="step">Posture in the guard</span></span><span class="refs"><a class="src" href="https://youtu.be/d_zfY7Kjezo?t=85" target="_blank" rel="noopener" title="Open V12 at 1:25">V12 · 1:25</a></span></li><li><span class="steps"><span class="step">Kneeling guard break</span></span><span class="refs"><a class="src" href="https://youtu.be/d_zfY7Kjezo?t=151" target="_blank" rel="noopener" title="Open V12 at 2:31">V12 · 2:31</a></span></li><li><span class="steps"><span class="step">Standing guard break</span></span><span class="refs"><a class="src" href="https://youtu.be/d_zfY7Kjezo?t=276" target="_blank" rel="noopener" title="Open V12 at 4:36">V12 · 4:36</a></span></li><li><span class="steps"><span class="step">Double-under pass</span></span><span class="refs"><a class="src" href="https://youtu.be/CRfoejUk-_k?t=0" target="_blank" rel="noopener" title="Open V13 at 0:00">V13 · 0:00</a></span></li><li><span class="steps"><span class="step">Double-under pass</span><span class="arrow" aria-label="then">→</span><span class="step">advanced options</span></span><span class="refs"><a class="src" href="https://youtu.be/CRfoejUk-_k?t=136" target="_blank" rel="noopener" title="Open V13 at 2:16">V13 · 2:16</a></span></li><li><span class="steps"><span class="step">Pass a flexible opponent</span></span><span class="refs"><a class="src" href="https://youtu.be/CRfoejUk-_k?t=174" target="_blank" rel="noopener" title="Open V13 at 2:54">V13 · 2:54</a></span></li><li><span class="steps"><span class="step">Counter butterfly hooks</span></span><span class="refs"><a class="src" href="https://youtu.be/CRfoejUk-_k?t=208" target="_blank" rel="noopener" title="Open V13 at 3:28">V13 · 3:28</a></span></li></ul>
+  </section>
+  <section class="group">
+    <h2><span class="letter">E.</span> Top pressure (side control) <span class="count">9</span></h2>
+    <ul class="combos"><li><span class="steps"><span class="step">The water-bed concept</span></span><span class="refs"><a class="src" href="https://youtu.be/NEKw26sF-WM?t=30" target="_blank" rel="noopener" title="Open V7 at 0:30">V7 · 0:30</a></span></li><li><span class="steps"><span class="step">Avoid the plywood approach</span></span><span class="refs"><a class="src" href="https://youtu.be/NEKw26sF-WM?t=126" target="_blank" rel="noopener" title="Open V7 at 2:06">V7 · 2:06</a></span></li><li><span class="steps"><span class="step">Dead weight</span></span><span class="refs"><a class="src" href="https://youtu.be/NEKw26sF-WM?t=186" target="_blank" rel="noopener" title="Open V7 at 3:06">V7 · 3:06</a><a class="src" href="https://youtu.be/m6WJ4WtdZ7Q?t=32" target="_blank" rel="noopener" title="Open V8 at 0:32">V8 · 0:32</a></span></li><li><span class="steps"><span class="step">Save energy on top</span></span><span class="refs"><a class="src" href="https://youtu.be/NEKw26sF-WM?t=312" target="_blank" rel="noopener" title="Open V7 at 5:12">V7 · 5:12</a></span></li><li><span class="steps"><span class="step">Pressure in each position</span></span><span class="refs"><a class="src" href="https://youtu.be/NEKw26sF-WM?t=434" target="_blank" rel="noopener" title="Open V7 at 7:14">V7 · 7:14</a><a class="src" href="https://youtu.be/m6WJ4WtdZ7Q?t=117" target="_blank" rel="noopener" title="Open V8 at 1:57">V8 · 1:57</a></span></li><li><span class="steps"><span class="step">Relax in closed guard</span></span><span class="refs"><a class="src" href="https://youtu.be/m6WJ4WtdZ7Q?t=260" target="_blank" rel="noopener" title="Open V8 at 4:20">V8 · 4:20</a></span></li><li><span class="steps"><span class="step">Advanced side-control tactics</span></span><span class="refs"><a class="src" href="https://youtu.be/m6WJ4WtdZ7Q?t=334" target="_blank" rel="noopener" title="Open V8 at 5:34">V8 · 5:34</a></span></li><li><span class="steps"><span class="step">Knees from side mount</span></span><span class="refs"><a class="src" href="https://youtu.be/2d9fx65Ka7s?t=0" target="_blank" rel="noopener" title="Open V4 at 0:00">V4 · 0:00</a></span></li><li><span class="steps"><span class="step">Palm strikes on the ground</span></span><span class="refs"><a class="src" href="https://youtu.be/2d9fx65Ka7s?t=109" target="_blank" rel="noopener" title="Open V4 at 1:49">V4 · 1:49</a></span></li></ul>
+  </section>
+  <section class="group">
+    <h2><span class="letter">F.</span> From mount (top) <span class="count">6</span></h2>
+    <ul class="combos"><li><span class="steps"><span class="step">Control the mount</span></span><span class="refs"><a class="src" href="https://youtu.be/iUap4TaYVQc?t=30" target="_blank" rel="noopener" title="Open V18 at 0:30">V18 · 0:30</a></span></li><li><span class="steps"><span class="step">Mount</span><span class="arrow" aria-label="then">→</span><span class="step">force the arm up</span></span><span class="refs"><a class="src" href="https://youtu.be/iUap4TaYVQc?t=118" target="_blank" rel="noopener" title="Open V18 at 1:58">V18 · 1:58</a></span></li><li><span class="steps"><span class="step">Mount</span><span class="arrow" aria-label="then">→</span><span class="step">S-mount</span></span><span class="refs"><a class="src" href="https://youtu.be/iUap4TaYVQc?t=225" target="_blank" rel="noopener" title="Open V18 at 3:45">V18 · 3:45</a></span></li><li><span class="steps"><span class="step">S-mount</span><span class="arrow" aria-label="then">→</span><span class="step">armbar</span></span><span class="refs"><a class="src" href="https://youtu.be/iUap4TaYVQc?t=323" target="_blank" rel="noopener" title="Open V18 at 5:23">V18 · 5:23</a></span></li><li><span class="steps"><span class="step">When to attack the armbar</span></span><span class="refs"><a class="src" href="https://youtu.be/iUap4TaYVQc?t=477" target="_blank" rel="noopener" title="Open V18 at 7:57">V18 · 7:57</a></span></li><li><span class="steps"><span class="step">Armbar drill</span></span><span class="refs"><a class="src" href="https://youtu.be/iUap4TaYVQc?t=592" target="_blank" rel="noopener" title="Open V18 at 9:52">V18 · 9:52</a></span></li></ul>
+  </section>
+  <section class="group">
+    <h2><span class="letter">G.</span> Isolate the arm (Americana, kimura) <span class="count">13</span></h2>
+    <ul class="combos"><li><span class="steps"><span class="step">Isolate the arm</span><span class="arrow" aria-label="then">→</span><span class="step">Americana</span></span><span class="refs"><a class="src" href="https://youtu.be/_XjAAnIBlhA?t=38" target="_blank" rel="noopener" title="Open V15 at 0:38">V15 · 0:38</a></span></li><li><span class="steps"><span class="step">Secure the Americana</span></span><span class="refs"><a class="src" href="https://youtu.be/_XjAAnIBlhA?t=120" target="_blank" rel="noopener" title="Open V15 at 2:00">V15 · 2:00</a></span></li><li><span class="steps"><span class="step">Finish the Americana</span></span><span class="refs"><a class="src" href="https://youtu.be/_XjAAnIBlhA?t=203" target="_blank" rel="noopener" title="Open V15 at 3:23">V15 · 3:23</a></span></li><li><span class="steps"><span class="step">Stop Americana counters</span></span><span class="refs"><a class="src" href="https://youtu.be/_XjAAnIBlhA?t=258" target="_blank" rel="noopener" title="Open V15 at 4:18">V15 · 4:18</a></span></li><li><span class="steps"><span class="step">Americana</span><span class="arrow" aria-label="then">→</span><span class="step">gift wrap</span></span><span class="refs"><a class="src" href="https://youtu.be/_XjAAnIBlhA?t=302" target="_blank" rel="noopener" title="Open V15 at 5:02">V15 · 5:02</a></span></li><li><span class="steps"><span class="step">Americana</span><span class="arrow" aria-label="then">→</span><span class="step">armbar</span></span><span class="refs"><a class="src" href="https://youtu.be/_XjAAnIBlhA?t=447" target="_blank" rel="noopener" title="Open V15 at 7:27">V15 · 7:27</a></span></li><li><span class="steps"><span class="step">Alternative and one-arm Americana</span></span><span class="refs"><a class="src" href="https://youtu.be/_XjAAnIBlhA?t=503" target="_blank" rel="noopener" title="Open V15 at 8:23">V15 · 8:23</a><a class="src" href="https://youtu.be/_XjAAnIBlhA?t=565" target="_blank" rel="noopener" title="Open V15 at 9:25">V15 · 9:25</a></span></li><li><span class="steps"><span class="step">Americana from side control</span></span><span class="refs"><a class="src" href="https://youtu.be/_XjAAnIBlhA?t=640" target="_blank" rel="noopener" title="Open V15 at 10:40">V15 · 10:40</a></span></li><li><span class="steps"><span class="step">Break their hands to the mat</span><span class="arrow" aria-label="then">→</span><span class="step">kimura</span></span><span class="refs"><a class="src" href="https://youtu.be/FWVeQnJ7RF4?t=26" target="_blank" rel="noopener" title="Open V11 at 0:26">V11 · 0:26</a></span></li><li><span class="steps"><span class="step">Torpedo method</span></span><span class="refs"><a class="src" href="https://youtu.be/FWVeQnJ7RF4?t=77" target="_blank" rel="noopener" title="Open V11 at 1:17">V11 · 1:17</a></span></li><li><span class="steps"><span class="step">Kimura position and grip</span></span><span class="refs"><a class="src" href="https://youtu.be/FWVeQnJ7RF4?t=125" target="_blank" rel="noopener" title="Open V11 at 2:05">V11 · 2:05</a><a class="src" href="https://youtu.be/FWVeQnJ7RF4?t=164" target="_blank" rel="noopener" title="Open V11 at 2:44">V11 · 2:44</a></span></li><li><span class="steps"><span class="step">Kimura on long or short arms</span></span><span class="refs"><a class="src" href="https://youtu.be/FWVeQnJ7RF4?t=216" target="_blank" rel="noopener" title="Open V11 at 3:36">V11 · 3:36</a></span></li><li><span class="steps"><span class="step">Bulldoze the arm free</span><span class="arrow" aria-label="then">→</span><span class="step">finish</span></span><span class="refs"><a class="src" href="https://youtu.be/FWVeQnJ7RF4?t=264" target="_blank" rel="noopener" title="Open V11 at 4:24">V11 · 4:24</a><a class="src" href="https://youtu.be/FWVeQnJ7RF4?t=371" target="_blank" rel="noopener" title="Open V11 at 6:11">V11 · 6:11</a></span></li></ul>
+  </section>
+  <section class="group">
+    <h2><span class="letter">H.</span> From the back (top) <span class="count">6</span></h2>
+    <ul class="combos"><li><span class="steps"><span class="step">Back position</span></span><span class="refs"><a class="src" href="https://youtu.be/R_uqIn2lp-0?t=0" target="_blank" rel="noopener" title="Open V2 at 0:00">V2 · 0:00</a></span></li><li><span class="steps"><span class="step">Rear naked choke</span></span><span class="refs"><a class="src" href="https://youtu.be/R_uqIn2lp-0?t=558" target="_blank" rel="noopener" title="Open V2 at 9:18">V2 · 9:18</a><a class="src" href="https://youtu.be/KW2RvtWgBxU?t=22" target="_blank" rel="noopener" title="Open V16 at 0:22">V16 · 0:22</a></span></li><li><span class="steps"><span class="step">Rear naked choke: common mistakes</span></span><span class="refs"><a class="src" href="https://youtu.be/KW2RvtWgBxU?t=212" target="_blank" rel="noopener" title="Open V16 at 3:32">V16 · 3:32</a></span></li><li><span class="steps"><span class="step">Rear naked choke vs their defences</span></span><span class="refs"><a class="src" href="https://youtu.be/KW2RvtWgBxU?t=386" target="_blank" rel="noopener" title="Open V16 at 6:26">V16 · 6:26</a></span></li><li><span class="steps"><span class="step">Back attacks</span></span><span class="refs"><a class="src" href="https://youtu.be/KW2RvtWgBxU?t=767" target="_blank" rel="noopener" title="Open V16 at 12:47">V16 · 12:47</a></span></li><li><span class="steps"><span class="step">Mandible choke</span></span><span class="refs"><a class="src" href="https://youtu.be/KW2RvtWgBxU?t=832" target="_blank" rel="noopener" title="Open V16 at 13:52">V16 · 13:52</a></span></li></ul>
+  </section>
+  <section class="group">
+    <h2><span class="letter">I.</span> Escape the mount <span class="count">4</span></h2>
+    <ul class="combos"><li><span class="steps"><span class="step">Mount escape set-up</span></span><span class="refs"><a class="src" href="https://youtu.be/wafcVZd4kiU?t=31" target="_blank" rel="noopener" title="Open V6 at 0:31">V6 · 0:31</a></span></li><li><span class="steps"><span class="step">Elbow escape</span></span><span class="refs"><a class="src" href="https://youtu.be/wafcVZd4kiU?t=118" target="_blank" rel="noopener" title="Open V6 at 1:58">V6 · 1:58</a></span></li><li><span class="steps"><span class="step">Counter a modified mount</span></span><span class="refs"><a class="src" href="https://youtu.be/wafcVZd4kiU?t=348" target="_blank" rel="noopener" title="Open V6 at 5:48">V6 · 5:48</a></span></li><li><span class="steps"><span class="step">Kipping escape</span></span><span class="refs"><a class="src" href="https://youtu.be/wafcVZd4kiU?t=453" target="_blank" rel="noopener" title="Open V6 at 7:33">V6 · 7:33</a></span></li></ul>
+  </section>
+  <section class="group">
+    <h2><span class="letter">J.</span> Escape side control <span class="count">5</span></h2>
+    <ul class="combos"><li><span class="steps"><span class="step">Manage your energy under side control</span></span><span class="refs"><a class="src" href="https://youtu.be/U9Mk1zoLfJE?t=67" target="_blank" rel="noopener" title="Open V10 at 1:07">V10 · 1:07</a></span></li><li><span class="steps"><span class="step">Set up the escape</span></span><span class="refs"><a class="src" href="https://youtu.be/U9Mk1zoLfJE?t=139" target="_blank" rel="noopener" title="Open V10 at 2:19">V10 · 2:19</a></span></li><li><span class="steps"><span class="step">Shrimp</span><span class="arrow" aria-label="then">→</span><span class="step">escape</span></span><span class="refs"><a class="src" href="https://youtu.be/U9Mk1zoLfJE?t=358" target="_blank" rel="noopener" title="Open V10 at 5:58">V10 · 5:58</a></span></li><li><span class="steps"><span class="step">Alternative transition</span></span><span class="refs"><a class="src" href="https://youtu.be/U9Mk1zoLfJE?t=430" target="_blank" rel="noopener" title="Open V10 at 7:10">V10 · 7:10</a></span></li><li><span class="steps"><span class="step">Side-control reversal</span></span><span class="refs"><a class="src" href="https://youtu.be/2d9fx65Ka7s?t=627" target="_blank" rel="noopener" title="Open V4 at 10:27">V4 · 10:27</a></span></li></ul>
+  </section>
+  <section class="group">
+    <h2><span class="letter">K.</span> Escape the back <span class="count">9</span></h2>
+    <ul class="combos"><li><span class="steps"><span class="step">Protect your neck</span></span><span class="refs"><a class="src" href="https://youtu.be/N6lKNqUOZoY?t=0" target="_blank" rel="noopener" title="Open V14 at 0:00">V14 · 0:00</a></span></li><li><span class="steps"><span class="step">Escape the back</span></span><span class="refs"><a class="src" href="https://youtu.be/N6lKNqUOZoY?t=309" target="_blank" rel="noopener" title="Open V14 at 5:09">V14 · 5:09</a></span></li><li><span class="steps"><span class="step">Back escape when flattened out</span></span><span class="refs"><a class="src" href="https://youtu.be/R_uqIn2lp-0?t=304" target="_blank" rel="noopener" title="Open V2 at 5:04">V2 · 5:04</a></span></li><li><span class="steps"><span class="step">Back escape</span><span class="arrow" aria-label="then">→</span><span class="step">deal with the mount</span></span><span class="refs"><a class="src" href="https://youtu.be/N6lKNqUOZoY?t=423" target="_blank" rel="noopener" title="Open V14 at 7:03">V14 · 7:03</a></span></li><li><span class="steps"><span class="step">Advanced back escapes</span></span><span class="refs"><a class="src" href="https://youtu.be/N6lKNqUOZoY?t=525" target="_blank" rel="noopener" title="Open V14 at 8:45">V14 · 8:45</a></span></li><li><span class="steps"><span class="step">Stop the body triangle</span></span><span class="refs"><a class="src" href="https://youtu.be/-2ei5smf_SA?t=35" target="_blank" rel="noopener" title="Open V9 at 0:35">V9 · 0:35</a></span></li><li><span class="steps"><span class="step">Body triangle</span><span class="arrow" aria-label="then">→</span><span class="step">escape the submission</span></span><span class="refs"><a class="src" href="https://youtu.be/-2ei5smf_SA?t=142" target="_blank" rel="noopener" title="Open V9 at 2:22">V9 · 2:22</a></span></li><li><span class="steps"><span class="step">Body triangle escape</span></span><span class="refs"><a class="src" href="https://youtu.be/-2ei5smf_SA?t=395" target="_blank" rel="noopener" title="Open V9 at 6:35">V9 · 6:35</a></span></li><li><span class="steps"><span class="step">Rolling body-triangle escape</span></span><span class="refs"><a class="src" href="https://youtu.be/-2ei5smf_SA?t=662" target="_blank" rel="noopener" title="Open V9 at 11:02">V9 · 11:02</a></span></li></ul>
+  </section>
+  <section class="group">
+    <h2><span class="letter">L.</span> Grab a leg or the neck <span class="count">5</span></h2>
+    <ul class="combos"><li><span class="steps"><span class="step">Heel hook</span></span><span class="refs"><a class="src" href="https://youtu.be/2d9fx65Ka7s?t=230" target="_blank" rel="noopener" title="Open V4 at 3:50">V4 · 3:50</a></span></li><li><span class="steps"><span class="step">Toe hold</span></span><span class="refs"><a class="src" href="https://youtu.be/2d9fx65Ka7s?t=344" target="_blank" rel="noopener" title="Open V4 at 5:44">V4 · 5:44</a></span></li><li><span class="steps"><span class="step">Advanced toe hold</span></span><span class="refs"><a class="src" href="https://youtu.be/2d9fx65Ka7s?t=495" target="_blank" rel="noopener" title="Open V4 at 8:15">V4 · 8:15</a></span></li><li><span class="steps"><span class="step">Bas Rutten neck crank</span></span><span class="refs"><a class="src" href="https://youtu.be/2d9fx65Ka7s?t=735" target="_blank" rel="noopener" title="Open V4 at 12:15">V4 · 12:15</a></span></li><li><span class="steps"><span class="step">Chicken-wing neck crank set-up</span></span><span class="refs"><a class="src" href="https://youtu.be/2d9fx65Ka7s?t=898" target="_blank" rel="noopener" title="Open V4 at 14:58">V4 · 14:58</a></span></li></ul>
+  </section>
+
+  <p class="footer">Timestamps come from each video's chapters; the Tao of MMA re-uploads use the times from their descriptions. The escapes playlist covers more than escapes, so its videos appear in every group they teach.</p>
+</div>
+</body>
+</html>
