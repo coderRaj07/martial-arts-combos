@@ -6,9 +6,9 @@ Open [`index.html`](index.html) for the formatted pages.
 
 - [Taekwondo Combo Sheet](#taekwondo-combo-sheet): 22 combos from 4 videos
 - [Kickboxing Combo Sheet](#kickboxing-combo-sheet): 48 combos from 5 videos
-- [Sanda Sheet](#sanda-sheet): 20 strike-to-takedown combos from 4 videos
+- [Sanda Sheet](#sanda-sheet): 20 strike-to-takedown combos from 5 videos
 - [Wrestling Sheet](#wrestling-sheet): 21 techniques from 11 videos
-- [Counters Sheet](#counters-sheet): 14 counters from 5 videos
+- [Counters Sheet](#counters-sheet): 41 counters from 15 videos
 
 ## Taekwondo Combo Sheet
 
@@ -163,6 +163,7 @@ Formatted page: [`sanda.html`](sanda.html)
 - **V2:** [Khabib Nurmagomedov MMA Back Sweep Variation](https://youtu.be/BMDj7udRmo4) (BattleBeetle)
 - **V3:** [Wushu Sanda Leg Catch](https://youtu.be/jQFAtWw1vho) (Team Lakay)
 - **V4:** [Thigh Tap: Sanda Shuai Jiao Takedown](https://youtu.be/Mr2I7Jb9394) (Dynasty MMA)
+- **V5:** [How to Counter the Jab](https://youtu.be/hw-YLQvDVAo) (Howcast)
 
 ### A. Knee tap (6)
 
@@ -196,8 +197,8 @@ Formatted page: [`sanda.html`](sanda.html)
 
 ### E. Parry their jab (2)
 
-- Parry the jab → level change → single-leg takedown — no video
-- Parry the jab + outside low kick → step back → level change → single-leg takedown — no video
+- Parry the jab → level change → single-leg takedown — [V5 · 1:29](https://youtu.be/hw-YLQvDVAo?t=89)
+- Parry the jab + outside low kick → step back → level change → single-leg takedown — [V5 · 1:29](https://youtu.be/hw-YLQvDVAo?t=89) _(Video shows the parry into the single leg; add the low kick and step back.)_
 
 20 combos × 10 reps = 200 reps a day. V1 timestamps are matched to its chapters and narration; “Two hands up”, “Inside kick” and the scissor trip are the closest match rather than an exact one.
 
@@ -258,45 +259,100 @@ Timestamps come from each video's chapters. Short videos with no chapters start 
 
 ## Counters Sheet
 
-Counters to the jab, cross, low kick, body kick and takedown, grouped by your first move. Each one is 10 reps.
+Counters to punches, kicks, elbows, takedowns and pins, grouped by your first move. Practise each one 10 times a day.
 
 Formatted page: [`counters.html`](counters.html)
 
 **Videos**
 
-- **V1:** [How to Always Counter the Low Kick](https://youtu.be/0xDQkoSMams) (Jeff Chan MMAShredded)
-- **V2:** [Thigh Tap: Sanda Shuai Jiao Takedown](https://youtu.be/Mr2I7Jb9394) (Dynasty MMA)
-- **V3:** [Wushu Sanda Leg Catch](https://youtu.be/jQFAtWw1vho) (Team Lakay)
-- **V4:** [Countering Double & Sprawl Defenses](https://youtu.be/fu2X6eVvd6E) (Howcast)
-- **V5:** [How to Defend Takedowns Without Sprawling](https://youtu.be/RgFwY9poHgg) (Stay Safe Martial Arts)
+- **V1:** [How to Counter the Jab](https://youtu.be/hw-YLQvDVAo) (Howcast)
+- **V2:** [How to Counter the Cross](https://youtu.be/pRw5N7vIDGk) (Howcast)
+- **V3:** [How to Counter the Hook](https://youtu.be/Dvndr2qV-H0) (Howcast)
+- **V4:** [How to Counter Kicks](https://youtu.be/3G8yXfClh3E) (Howcast)
+- **V5:** [5 Tactics to Counter Kicking Attacks](https://youtu.be/7MoWT_EhR-Q) (Howcast)
+- **V6:** [How to Always Counter the Low Kick](https://youtu.be/0xDQkoSMams) (Jeff Chan MMAShredded)
+- **V7:** [Thigh Tap: Sanda Shuai Jiao Takedown](https://youtu.be/Mr2I7Jb9394) (Dynasty MMA)
+- **V8:** [Wushu Sanda Leg Catch](https://youtu.be/jQFAtWw1vho) (Team Lakay)
+- **V9:** [3 Tactics to Counter Elbow Attacks](https://youtu.be/otIMN2CEoOA) (Howcast)
+- **V10:** [How to Do a Basic Single Leg Counter](https://youtu.be/Ht9teNi-XaE) (Howcast)
+- **V11:** [How to Do Advanced Single Leg Counter](https://youtu.be/Dtiu4orX7-s) (Howcast)
+- **V12:** [Countering Double & Sprawl Defenses](https://youtu.be/fu2X6eVvd6E) (Howcast)
+- **V13:** [How to Defend Takedowns Without Sprawling](https://youtu.be/RgFwY9poHgg) (Stay Safe Martial Arts)
+- **V14:** [Scarfhold Escapes](https://youtu.be/kzJWX1E8niE) (Energia Martial Arts)
+- **V15:** [Knee Pick Counter: Arm Whirl](https://youtu.be/tZL_a5oqHr0) (Joe Scioli)
 
-### A. Parry with the rear hand (vs jab) (4)
+### A. Parry with the rear hand (vs jab) (5)
 
-- Parry the jab → jab and low kick — no video
-- Parry the jab → cross — no video
-- Parry the jab → hook — no video
-- Parry the jab → change angle → level change → snatch the lead leg → single-leg takedown — no video
+- Parry the jab → jab — [V1 · 0:13](https://youtu.be/hw-YLQvDVAo?t=13) _(Move your head off the centre line as you fire back.)_
+- Parry the jab → jab and low kick — [V1 · 0:13](https://youtu.be/hw-YLQvDVAo?t=13) _(Video shows the jab; add the low kick.)_
+- Parry the jab → cross — [V1 · 0:30](https://youtu.be/hw-YLQvDVAo?t=30)
+- Parry the jab → hook — [V1 · 1:13](https://youtu.be/hw-YLQvDVAo?t=73)
+- Parry the jab → change angle → level change → snatch the lead leg → single-leg takedown — [V1 · 1:29](https://youtu.be/hw-YLQvDVAo?t=89)
 
 ### B. Parry with the lead hand (vs cross) (3)
 
 - Parry the cross → jab — no video
 - Parry the cross → lead-leg head kick — no video
-- Parry the cross → lead hook — no video
+- Parry the cross → lead hook — [V2 · 0:35](https://youtu.be/pRw5N7vIDGk?t=35) _(Video slips outside instead of parrying; same hook.)_
 
-### C. Skip back (vs low kick) (3)
+### C. Slip or duck (vs cross) (3)
 
-- Skip back → superman punch — [V1 · 0:21](https://youtu.be/0xDQkoSMams?t=21)
-- Skip back → low kick to their lead leg — [V1 · 0:48](https://youtu.be/0xDQkoSMams?t=48)
-- Skip back → step forward → side kick — no video _(Not shown in the video.)_
+- Slip outside → cross — [V2 · 0:04](https://youtu.be/pRw5N7vIDGk?t=4)
+- Slip outside → lead hook — [V2 · 0:35](https://youtu.be/pRw5N7vIDGk?t=35)
+- Duck the cross → double-leg takedown — [V2 · 1:36](https://youtu.be/pRw5N7vIDGk?t=96)
 
-### D. Block and hold (vs body kick) (2)
+### D. Cover up (vs hook or elbow) (6)
 
-- Block the body kick → hold → rotation throw — [V2 · 0:00](https://youtu.be/Mr2I7Jb9394?t=0)
-- Block the body kick → hold → outside trip — [V3 · 0:00](https://youtu.be/jQFAtWw1vho?t=0)
+- Cover → hook to the head — [V3 · 0:15](https://youtu.be/Dvndr2qV-H0?t=15)
+- Cover → shovel hook to the body — [V3 · 0:49](https://youtu.be/Dvndr2qV-H0?t=49)
+- Cover → step in → uppercut elbow — [V3 · 1:18](https://youtu.be/Dvndr2qV-H0?t=78)
+- Absorb the right elbow → uppercut elbow or hook elbow — [V9 · 0:11](https://youtu.be/otIMN2CEoOA?t=11)
+- Absorb the left elbow → left elbow or hook elbow — [V9 · 0:28](https://youtu.be/otIMN2CEoOA?t=28)
+- Absorb the downward elbow → hook elbow or uppercut elbow — [V9 · 0:43](https://youtu.be/otIMN2CEoOA?t=43)
 
-### E. Stop the shot (vs takedown) (2)
+### E. Skip back (vs low kick) (3)
 
-- Sprawl — [V4 · 0:00](https://youtu.be/fu2X6eVvd6E?t=0)
-- Hip check (no-sprawl defence) — [V5 · 2:41](https://youtu.be/RgFwY9poHgg?t=161)
+- Skip back → superman punch — [V6 · 0:21](https://youtu.be/0xDQkoSMams?t=21)
+- Skip back → low kick to their lead leg — [V6 · 0:48](https://youtu.be/0xDQkoSMams?t=48)
+- Skip back → step forward → side kick — no video _(Not shown in the videos.)_
 
-14 counters × 10 reps = 140 reps a day. Low-kick timestamps (0:21, 0:48) are from your notes and match V1's chapters. Jab and cross counters have no video yet.
+### F. Check, block or jam (vs kick) (6)
+
+- Check the low kick (shin out at 45°) — [V4 · 0:15](https://youtu.be/3G8yXfClh3E?t=15)
+- Take the low kick → step in → cross — [V4 · 0:58](https://youtu.be/3G8yXfClh3E?t=58), [V6 · 1:10](https://youtu.be/0xDQkoSMams?t=70)
+- Block the roundhouse → step down → roundhouse — [V5 · 0:13](https://youtu.be/7MoWT_EhR-Q?t=13)
+- Block the roundhouse → step forward → kick — [V5 · 0:45](https://youtu.be/7MoWT_EhR-Q?t=45) _(No stance switch, so it's faster.)_
+- Push kick into their roundhouse → close the distance → attack — [V5 · 1:13](https://youtu.be/7MoWT_EhR-Q?t=73)
+- Take the high kick on the arms → low kick to the thigh — [V5 · 2:00](https://youtu.be/7MoWT_EhR-Q?t=120)
+
+### G. Block and hold (vs body kick) (2)
+
+- Block the body kick → hold → rotation throw — [V7 · 0:00](https://youtu.be/Mr2I7Jb9394?t=0)
+- Block the body kick → hold → outside trip — [V8 · 0:00](https://youtu.be/jQFAtWw1vho?t=0)
+
+### H. Stop the shot (vs takedown) (3)
+
+- Sprawl — [V12 · 0:13](https://youtu.be/fu2X6eVvd6E?t=13), [V10 · 0:51](https://youtu.be/Ht9teNi-XaE?t=51)
+- Step the leg back → sprawl → cross-face — [V12 · 0:58](https://youtu.be/fu2X6eVvd6E?t=58)
+- Hip check (no-sprawl defence) — [V13 · 2:41](https://youtu.be/RgFwY9poHgg?t=161)
+
+### I. Leg caught (vs single leg) (3)
+
+- Whizzer and head control → grab your thigh → turn → leg out → kick free — [V10 · 0:19](https://youtu.be/Ht9teNi-XaE?t=19)
+- No whizzer → push the head → they push back → guillotine — [V11 · 0:17](https://youtu.be/Dtiu4orX7-s?t=17)
+- Taken down → roll → omoplata — [V11 · 1:16](https://youtu.be/Dtiu4orX7-s?t=76)
+
+### J. Replant the leg (vs knee pick) (1)
+
+- Replant the leg → swim the underhook high → shoulder in the armpit → arm-whirl throw — [V15 · 0:48](https://youtu.be/tZL_a5oqHr0?t=48)
+
+### K. Frame (under the scarf hold) (6)
+
+- Frames to make space — [V14 · 0:32](https://youtu.be/kzJWX1E8niE?t=32)
+- Frames → back take (option 1) — [V14 · 2:41](https://youtu.be/kzJWX1E8niE?t=161)
+- Frames → back take (option 2) — [V14 · 5:26](https://youtu.be/kzJWX1E8niE?t=326)
+- Leg reversal — [V14 · 6:40](https://youtu.be/kzJWX1E8niE?t=400)
+- Double bridge — [V14 · 9:41](https://youtu.be/kzJWX1E8niE?t=581)
+- Arm trap escape — [V14 · 14:08](https://youtu.be/kzJWX1E8niE?t=848)
+
+41 counters × 10 reps = 410 reps a day. Howcast videos have no chapters, so their timestamps come from the narration. Two cross counters still have no video.
