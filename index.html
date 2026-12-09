@@ -59,6 +59,13 @@ h2 { font-size: 1.7rem; }
 .open { font-weight: 600; color: var(--c); }
 .footer { font-size: .85rem; color: var(--muted); border-top: 1px solid var(--line); padding-top: 14px; }
 
+.track { display: grid; gap: 14px; }
+.track-head { display: flex; gap: 14px; align-items: flex-start; }
+.track-head > div { min-width: 0; }
+.track-num { font-family: var(--display); font-weight: 700; font-size: 1.2rem; color: var(--bg); background: var(--fg); border-radius: 999px; width: 2rem; height: 2rem; display: inline-flex; align-items: center; justify-content: center; flex: none; margin-top: 2px; font-variant-numeric: tabular-nums; }
+.track-title { font-size: 1.9rem; color: var(--fg); }
+.track-purpose { margin: 2px 0 0; color: var(--muted); }
+.optional { font-family: var(--body); font-size: .75rem; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); border: 1px solid var(--line); border-radius: 999px; padding: 2px 8px; vertical-align: middle; }
 .theme-toggle {
   position: fixed; z-index: 20;
   top: calc(12px + env(safe-area-inset-top, 0px));
@@ -108,11 +115,40 @@ h2 { font-size: 1.7rem; }
 <div class="wrap">
   <header>
     <h1>Combo Sheets</h1>
-    <p class="lede">Combos, takedowns, counters and MMA lessons collected from YouTube videos. Every technique links to the moment it's shown in the video. Practise each one 10 times a day.</p>
+    <p class="lede">Martial arts techniques collected from YouTube videos, in three tracks: learn the fundamentals, drill championship combos, then take it to sparring. Every technique links to the moment it's shown in the video. Practise each one 10 times a day.</p>
   </header>
 
-  <p class="section-label">Striking combos</p>
-  <div class="sheets">
+  <section class="track">
+    <div class="track-head">
+      <span class="track-num">1</span>
+      <div><h2 class="track-title">Fundamentals</h2>
+      <p class="track-purpose">Learn the basics first: stance, footwork, punches, takedowns and ground work.</p></div>
+    </div>
+    <div class="sheets">
+    <a class="sheet mm" href="mma.html">
+      <h2>MMA Lessons</h2>
+      <div class="stats"><span class="stat">3 lessons</span><span class="stat">234 techniques</span><span class="stat">33 videos</span></div>
+      <p>Must-do fundamentals: striking, wrestling and BJJ, from Duane Ludwig's Tao of MMA, GSP and Matt Arroyo.</p>
+      <p class="groups">Lesson 1: Striking · Lesson 2: Wrestling · Lesson 3: BJJ</p>
+      <span class="open">Open lessons →</span>
+    </a>
+    <a class="sheet wr" href="wrestling.html">
+      <h2>Wrestling <span class="optional">Optional</span></h2>
+      <div class="stats"><span class="stat">21 techniques</span><span class="stat">11 videos</span></div>
+      <p>Takedowns, throws and the scarf-hold system.</p>
+      <p class="groups">Level change · Clinch or underhook · Catch their kick · From the scarf hold</p>
+      <span class="open">Open sheet →</span>
+    </a>
+    </div>
+  </section>
+
+  <section class="track">
+    <div class="track-head">
+      <span class="track-num">2</span>
+      <div><h2 class="track-title">Championship</h2>
+      <p class="track-purpose">Combos for matches: taekwondo and kickboxing patterns that score in competition.</p></div>
+    </div>
+    <div class="sheets">
     <a class="sheet" href="taekwondo.html">
       <h2>Taekwondo</h2>
       <div class="stats"><span class="stat">22 combos</span><span class="stat">4 videos</span><span class="stat">220 reps/day</span></div>
@@ -127,22 +163,21 @@ h2 { font-size: 1.7rem; }
       <p class="groups">Jab · Cross · Hook · Low or calf kick · Body or rear kick · Trap or sweep · Defence first</p>
       <span class="open">Open sheet →</span>
     </a>
-  </div>
+    </div>
+  </section>
 
-  <p class="section-label">Grappling and counters</p>
-  <div class="sheets">
+  <section class="track">
+    <div class="track-head">
+      <span class="track-num">3</span>
+      <div><h2 class="track-title">Sparring</h2>
+      <p class="track-purpose">For direct sparring: strike into takedowns and answer every attack.</p></div>
+    </div>
+    <div class="sheets">
     <a class="sheet sd" href="sanda.html">
       <h2>Sanda</h2>
       <div class="stats"><span class="stat">20 combos</span><span class="stat">5 videos</span><span class="stat">200 reps/day</span></div>
       <p>Striking into double-leg and single-leg takedowns, kick catches and trips.</p>
       <p class="groups">Knee tap · Hand feint or punch · Kick or kick feint · Catch their kick · Parry their jab</p>
-      <span class="open">Open sheet →</span>
-    </a>
-    <a class="sheet wr" href="wrestling.html">
-      <h2>Wrestling</h2>
-      <div class="stats"><span class="stat">21 techniques</span><span class="stat">11 videos</span></div>
-      <p>Takedowns, throws and the scarf-hold system.</p>
-      <p class="groups">Level change · Clinch or underhook · Catch their kick · From the scarf hold</p>
       <span class="open">Open sheet →</span>
     </a>
     <a class="sheet ct" href="counters.html">
@@ -152,20 +187,10 @@ h2 { font-size: 1.7rem; }
       <p class="groups">Parry · Slip or duck · Cover up · Skip back · Check, block or jam · Block and hold · Stop the shot · Leg caught · Replant · Frame</p>
       <span class="open">Open sheet →</span>
     </a>
-  </div>
+    </div>
+  </section>
 
-  <p class="section-label">MMA</p>
-  <div class="sheets">
-    <a class="sheet mm" href="mma.html">
-      <h2>MMA Lessons</h2>
-      <div class="stats"><span class="stat">3 lessons</span><span class="stat">234 techniques</span><span class="stat">33 videos</span></div>
-      <p>Must-do fundamentals: striking, wrestling and BJJ, from Duane Ludwig's Tao of MMA, GSP and Matt Arroyo.</p>
-      <p class="groups">Lesson 1: Striking · Lesson 2: Wrestling · Lesson 3: BJJ</p>
-      <span class="open">Open lessons →</span>
-    </a>
-  </div>
-
-  <p class="footer">How to use: watch the videos first, then drill each group. Combos that start with the same move are grouped together, so you can practise the follow-ups side by side.</p>
+  <p class="footer">How to use: work through the tracks in order. In each sheet, watch the videos first, then drill each group. Techniques that start with the same move are grouped together, so you can practise the follow-ups side by side.</p>
 </div>
 </body>
 </html>
