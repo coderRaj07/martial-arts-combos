@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Taekwondo Combo Sheet</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Source+Sans+3:wght@400;600&display=swap">
+<style>
+/* Layout: one narrow reading column; video key up top, then move groups A–G as compact lists with step chips */
+:root {
+  --bg: #f6f5f3;
+  --surface: #ffffff;
+  --fg: #1d1b1a;
+  --muted: #6b6461;
+  --line: #e2dedb;
+  --accent: #1f4f9c;
+  --accent-soft: #e2eaf7;
+  --chip: #eeebe8;
+  --display: "Barlow Condensed", "Arial Narrow", Arial, sans-serif;
+  --body: "Source Sans 3", "Segoe UI", system-ui, sans-serif;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #161414; --surface: #1f1c1c; --fg: #eeeae7; --muted: #a39b97;
+    --line: #353030; --accent: #7fa6ea; --accent-soft: #1f2a3d; --chip: #2b2727;
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #161414; --surface: #1f1c1c; --fg: #eeeae7; --muted: #a39b97;
+  --line: #353030; --accent: #7fa6ea; --accent-soft: #1f2a3d; --chip: #2b2727;
+  color-scheme: dark;
+}
+body { margin: 0; background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 16px; line-height: 1.5; }
+.wrap {
+  max-width: 760px; margin: 0 auto;
+  padding-block: 32px 56px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 32px;
+}
+h1, h2 { font-family: var(--display); font-weight: 700; letter-spacing: .01em; text-wrap: balance; margin: 0; line-height: 1.1; }
+h1 { font-size: 2.4rem; }
+h2 { font-size: 1.5rem; display: flex; align-items: baseline; gap: 10px; }
+h2 .letter { color: var(--accent); }
+h2 .count { font-family: var(--body); font-size: .85rem; font-weight: 600; color: var(--muted); }
+.lede { color: var(--muted); margin: 8px 0 0; max-width: 62ch; }
+.label { font-size: .75rem; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); margin: 0 0 10px; }
+
+.videos { background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 16px 18px; }
+.videos ol { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
+.videos li { display: grid; grid-template-columns: 44px 1fr; gap: 10px; align-items: baseline; }
+.videos li > div { min-width: 0; }
+.vtag { font-family: var(--display); font-weight: 700; font-size: 1.05rem; color: var(--accent); }
+.videos a { color: var(--fg); font-weight: 600; text-decoration: none; }
+.videos a:hover, .videos a:focus-visible { color: var(--accent); text-decoration: underline; }
+.videos .url { display: block; font-size: .8rem; color: var(--muted); overflow-wrap: anywhere; }
+
+section.group { display: grid; gap: 10px; }
+.combos { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--line); }
+.combos li { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 8px; padding: 10px 0; border-bottom: 1px solid var(--line); }
+.steps { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 6px; flex: 1 1 320px; min-width: 0; }
+.step { background: var(--chip); border-radius: 5px; padding: 1px 8px; font-size: .95rem; }
+.arrow { color: var(--muted); font-size: .9rem; }
+.src { font-family: var(--display); font-weight: 600; font-size: .85rem; color: var(--accent); background: var(--accent-soft); border-radius: 999px; padding: 1px 10px; white-space: nowrap; text-decoration: none; font-variant-numeric: tabular-nums; }
+.src::after { content: " ▸"; font-size: .7rem; }
+.src:hover, .src:focus-visible { background: var(--accent); color: var(--surface); outline: none; }
+.footer a { color: var(--accent); }
+.note { font-size: .8rem; color: var(--muted); font-style: italic; flex-basis: 100%; }
+.footer { font-size: .85rem; color: var(--muted); border-top: 1px solid var(--line); padding-top: 14px; }
+.back { display: inline-block; margin-bottom: 10px; font-size: .9rem; color: var(--muted); text-decoration: none; }
+.back:hover, .back:focus-visible { color: var(--accent); text-decoration: underline; }
+</style>
+</head>
+<body>
+
+<div class="wrap">
+  <header>
+    <a class="back" href="index.html">← All combo sheets</a>
+    <h1>Taekwondo Combo Sheet</h1>
+    <p class="lede">Every sparring combo from four taekwondo videos, grouped by the first move. Practise each one 10 times a day, in open and closed stance.</p>
+  </header>
+
+  <div class="videos">
+    <p class="label">Videos</p>
+    <ol>
+      <li><span class="vtag">V1</span><div><a href="https://youtu.be/vh8WbZ-gsSc" target="_blank" rel="noopener">17 Sparring Drills for Taekwondo Beginners</a><span class="url">Tae Kwon Do Fury · youtu.be/vh8WbZ-gsSc</span></div></li>
+      <li><span class="vtag">V2</span><div><a href="https://youtu.be/FsQq0gUVOt4" target="_blank" rel="noopener">5 Combos Against Aggressive Fighters</a><span class="url">Tae Kwon Do Fury · youtu.be/FsQq0gUVOt4</span></div></li>
+      <li><span class="vtag">V3</span><div><a href="https://youtu.be/JrmHkZRWXvo" target="_blank" rel="noopener">Combos All Beginners Should Learn</a><span class="url">W1 Taekwondo · youtu.be/JrmHkZRWXvo</span></div></li>
+      <li><span class="vtag">V4</span><div><a href="https://youtu.be/xlGp2ap0_nQ" target="_blank" rel="noopener">5 Basic Sparring Moves with Roundhouse</a><span class="url">JYMOON Taekwondo · youtu.be/xlGp2ap0_nQ</span></div></li>
+    </ol>
+  </div>
+
+  <div id="groups"></div>
+
+  <p class="footer">22 combos × 10 reps = 220 reps a day. Tap a video tag to jump to that combo in the video. V1 is a drills video; its combos are taken from inside the drills. V2 times come from the video's chapters.</p>
+</div>
+
+<script>
+const videoIds = { V1: "vh8WbZ-gsSc", V2: "FsQq0gUVOt4", V3: "JrmHkZRWXvo", V4: "xlGp2ap0_nQ" };
+const groups = [
+  { letter: "A", name: "Cut kick", items: [
+    ["Cut → cut → cut, same spot", "V1", "0:40", "Drive them back across the ring."],
+    ["Front-leg cut → roundhouse", "V4", "1:02"],
+    ["Cut → roundhouse body → roundhouse head", "V3", "1:04"],
+    ["Cut → punch", "V3", "5:23", "Variants: roundhouse → punch; closed stance: jump-in punch → short kicks from the clinch."],
+    ["Cut → clash → tight back kick", "V2", "0:40"],
+    ["Front-leg cut → cut → back-leg wrap", "V1", "10:30"],
+    ["Offbeat cut → back-leg wrap", "V1", "11:41"],
+    ["Cut → knee shield → back leg", "V1", "13:21", "Use when they cancel every cut."],
+    ["Cut → offbeat knee shield → punch and crescent", "V2", "3:06"],
+    ["Cut → tap back side → snake/flip kick", "V1", "18:16"],
+    ["Cut into the corner → fake → clear their leg → back hook kick to body", "V1", "15:45"],
+  ]},
+  { letter: "B", name: "Back-leg cut", items: [
+    ["Back-leg cut → roundhouse", "V4", "1:27"],
+  ]},
+  { letter: "C", name: "Retreat step", items: [
+    ["Step back → roundhouse", "V4", "0:10"],
+    ["Shuffle back → roundhouse", "V4", "0:31"],
+    ["Slide-back roundhouse → offbeat roundhouse → two-touch (body, face)", "V2", "7:33"],
+  ]},
+  { letter: "D", name: "Roundhouse", items: [
+    ["Roundhouse → slide back → double-jump roundhouse", "V3", "2:24"],
+    ["Skip roundhouse → double-jump roundhouse (body, head)", "V3", "4:13"],
+  ]},
+  { letter: "E", name: "Fake, tap or check", items: [
+    ["Shoulder check → roundhouse", "V4", "0:51"],
+    ["Tap back side → twist kick", "V1", "17:38"],
+  ]},
+  { letter: "F", name: "Defence first", items: [
+    ["Cancel → drop low → front-leg hook", "V2", "5:47", "Against taller opponents."],
+    ["Angle step → back hook kick", "V2", "10:33", "Against fighters who charge straight in."],
+    ["Cut → cancel (partner drill)", "V1", "1:32"],
+  ]},
+];
+const toSec = ts => ts.split(":").reduce((a, n) => a * 60 + Number(n), 0);
+const tsLink = (src, ts) => `<a class="src" href="https://youtu.be/${videoIds[src]}?t=${toSec(ts)}" target="_blank" rel="noopener" title="Open ${src} at ${ts}">${src} · ${ts}</a>`;
+
+const esc = s => s.replace(/&/g, "&amp;").replace(/</g, "&lt;");
+document.getElementById("groups").innerHTML = groups.map(g => `
+  <section class="group" style="margin-bottom:28px">
+    <h2><span class="letter">${g.letter}.</span> ${esc(g.name)} <span class="count">${g.items.length}</span></h2>
+    <ul class="combos">
+      ${g.items.map(([combo, src, ts, note]) => `
+        <li>
+          <span class="steps">${combo.split(" → ").map(s => `<span class="step">${esc(s)}</span>`).join('<span class="arrow" aria-label="then">→</span>')}</span>
+          ${tsLink(src, ts)}
+          ${note ? `<span class="note">${esc(note)}</span>` : ""}
+        </li>`).join("")}
+    </ul>
+  </section>`).join("");
+</script>
+</body>
+</html>
