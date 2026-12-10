@@ -1,11 +1,11 @@
 # Combo Sheets
 
-Martial arts techniques collected from YouTube videos, with every technique linked to its timestamp. Three tracks: learn the fundamentals, drill championship combos, then take it to sparring. Practise each one 10 times a day.
+Martial arts techniques collected from YouTube videos, with every technique linked to its timestamp. Four tracks: learn the fundamentals, drill championship combos, take it to sparring, then go deeper into grappling. Practise each one 10 times a day.
 
 Open [`index.html`](index.html) for the formatted pages.
 
 **1. Fundamentals**: learn the basics first
-- [MMA](#mma): 4 lessons (striking, wrestling, BJJ, Combat Sambo), 389 techniques from 41 videos
+- [MMA](#mma): 3 lessons (striking, wrestling, BJJ), 234 techniques from 33 videos
 - [Wrestling Sheet](#wrestling-sheet) (optional): 21 techniques from 11 videos
 
 **2. Championship**: combos for matches
@@ -16,9 +16,13 @@ Open [`index.html`](index.html) for the formatted pages.
 - [Sanda Sheet](#sanda-sheet): 20 strike-to-takedown combos from 5 videos
 - [Counters Sheet](#counters-sheet): 41 counters from 15 videos
 
+**4. Grappling**: submission grappling
+- [Combat Sambo](#combat-sambo): 155 techniques from 8 videos
+- [BJJ](#bjj): 141 techniques from 41 videos
+
 ## MMA
 
-Four lessons: striking, wrestling, BJJ and Combat Sambo. Formatted page: [`mma.html`](mma.html)
+Three lessons: striking, wrestling and BJJ. Formatted page: [`mma.html`](mma.html)
 
 ### MMA Striking
 
@@ -424,234 +428,6 @@ Formatted page: [`mma-bjj.html`](mma-bjj.html)
 
 Timestamps come from each video's chapters; the Tao of MMA re-uploads use the times from their descriptions. The escapes playlist covers more than escapes, so its videos appear in every group they teach.
 
-### MMA Combat Sambo
-
-Lesson 4. Falls, throws, leg locks, arm locks, chokes and ground fighting, grouped by the first move or starting position. Practise each one 10 times a day.
-
-Formatted page: [`mma-sambo.html`](mma-sambo.html)
-
-**Videos**
-
-- **V1:** [Breakfalls & Front Rolls (Ukemi)](https://youtu.be/wCWONgAjQzo) (Breakfalls and rolling · Danny Fung)
-- **V2:** [Combat Sambo: Throws, Sweeps and Takedowns (Vol. 7)](https://youtu.be/s6oPaNm6l-Y) (Takedowns · Tony Lopez Combat Sambo)
-- **V3:** [Combat Sambo: Leg, Ankle and Foot Locks](https://youtu.be/3W_OaN7tJF0) (Ankle and foot locks · Tony Lopez Combat Sambo (BudoVideo))
-- **V4:** [Combat Sambo: Arm and Wrist Locks](https://youtu.be/eL_zdi05OJc) (Arm and wrist locks · Tony Lopez Combat Sambo)
-- **V5:** [Combat Sambo: Leg and Arm Lock Fighting Combinations](https://youtu.be/9BxWHxhrmio) (Leg and arm lock combos · Tony Lopez Combat Sambo)
-- **V6:** [Combat Sambo: Chokes, Headlocks and Neck Cranks](https://youtu.be/G_OmAGzxrvU) (Chokes, headlocks, neck cranks · Tony Lopez Combat Sambo)
-- **V7:** [Combat Sambo: Defensive Ground Fighting](https://youtu.be/4QSLhP5CWbM) (Ground defence · Tony Lopez Combat Sambo)
-- **V8:** [Combat Sambo: Offensive Ground Fighting (Vol. 11)](https://youtu.be/otTKE1kG5B4) (Ground offence · Tony Lopez Combat Sambo)
-
-#### A. Fall and roll (4)
-
-- Back breakfall — [V1 · 3:31](https://youtu.be/wCWONgAjQzo?t=211)
-- Side breakfall — [V1 · 6:47](https://youtu.be/wCWONgAjQzo?t=407)
-- Forward roll — [V1 · 9:07](https://youtu.be/wCWONgAjQzo?t=547)
-- Back roll — [V1 · 12:54](https://youtu.be/wCWONgAjQzo?t=774)
-
-#### B. Throw or take down (9)
-
-- Throw 2: they punch → kick, kick → hook the leg, grab low → shoulder roll → two-leg throw — [V2 · 8:17](https://youtu.be/s6oPaNm6l-Y?t=497)
-- Clinch → head inside, squat → lift their leg → roll takedown — [V2 · 14:04](https://youtu.be/s6oPaNm6l-Y?t=844)
-- Clinch → hook the leg → they lean back → switch the hook → ankle or knee lock — [V2 · 16:42](https://youtu.be/s6oPaNm6l-Y?t=1002)
-- Clinch → step on the foot → knee into their knee → twist → takedown — [V2 · 19:36](https://youtu.be/s6oPaNm6l-Y?t=1176)
-- They punch → shield, drop the head → bear hug → heel behind the leg → sit back → ankle lock — [V2 · 21:52](https://youtu.be/s6oPaNm6l-Y?t=1312)
-- They reach for your face → lift the elbow → hook the leg → pull → sweep — [V2 · 26:54](https://youtu.be/s6oPaNm6l-Y?t=1614)
-- They punch → frame → step in → pull → throw with a neck crank — [V2 · 27:21](https://youtu.be/s6oPaNm6l-Y?t=1641)
-- They punch → elbow frame to the jaw → step in → elbow takedown — [V2 · 31:56](https://youtu.be/s6oPaNm6l-Y?t=1916)
-- They pull to sweep you → slide with them → counter sweep — [V2 · 43:09](https://youtu.be/s6oPaNm6l-Y?t=2589)
-
-#### C. Counter their throw or shot (7)
-
-- Rear bear hug → tuck the head, grab the leg → roll forward → knee lock — [V2 · 2:13](https://youtu.be/s6oPaNm6l-Y?t=133)
-- They shoot a single leg → push the head down → sit-through throw → leg lock — [V2 · 12:36](https://youtu.be/s6oPaNm6l-Y?t=756)
-- Hip toss on you → grab the chin → hang on, twist → neck crank counter — [V2 · 34:34](https://youtu.be/s6oPaNm6l-Y?t=2074)
-- They duck under to lift your leg → turn the head → twist over → counter-throw — [V2 · 38:05](https://youtu.be/s6oPaNm6l-Y?t=2285)
-- They hook your leg for a takedown → rotate, kick the leg → counter takedown — [V2 · 41:20](https://youtu.be/s6oPaNm6l-Y?t=2480)
-- They shoot a double leg → hips back, hand on the neck → sprawl → neck crank — [V2 · 47:14](https://youtu.be/s6oPaNm6l-Y?t=2834)
-- They lift you for a double leg → forearm under the chin, grab the belt → lock the hips — [V2 · 51:31](https://youtu.be/s6oPaNm6l-Y?t=3091)
-
-#### D. Grab the foot (ankle and foot locks) (8)
-
-- Ankle lock 1: foot under the armpit → grab your own hand → lift, elbow back — [V3 · 0:27](https://youtu.be/3W_OaN7tJF0?t=27), [V3 · 2:12](https://youtu.be/3W_OaN7tJF0?t=132)
-- Ankle lock 1 grip: forearm across the toe knuckles or the top of the foot — [V3 · 1:19](https://youtu.be/3W_OaN7tJF0?t=79), [V3 · 1:45](https://youtu.be/3W_OaN7tJF0?t=105)
-- Ankle lock 1 finish: lift → squeeze → turn sideways, not straight back — [V3 · 3:27](https://youtu.be/3W_OaN7tJF0?t=207), [V3 · 4:53](https://youtu.be/3W_OaN7tJF0?t=293)
-- Ankle lock 2: foot on your forearm bone → hands to your hip → elbow down — [V3 · 5:09](https://youtu.be/3W_OaN7tJF0?t=309)
-- Ankle lock 3: foot under the armpit → thumb hook → rotate → ankle and knee lock — [V3 · 9:28](https://youtu.be/3W_OaN7tJF0?t=568) _(Not legal in sport Sambo.)_
-- Ankle lock 5: heel turned toward you → toes on your chest → straight foot crush — [V3 · 16:51](https://youtu.be/3W_OaN7tJF0?t=1011)
-- Ankle lock 6: foot across your forearm → hook the knee → thumb to your chest — [V3 · 18:25](https://youtu.be/3W_OaN7tJF0?t=1105)
-- Ankle lock → drop to the foot → rotate — [V3 · 32:41](https://youtu.be/3W_OaN7tJF0?t=1961)
-
-#### E. Catch the kick (3)
-
-- Ankle lock 4: they kick → slip, trap the foot → hook the leg → pull the knee down — [V3 · 11:56](https://youtu.be/3W_OaN7tJF0?t=716)
-- Ankle lock 8: axe kick → punch, head aside → ankle lock — [V3 · 21:32](https://youtu.be/3W_OaN7tJF0?t=1292)
-- They raise the leg → catch it → turn into them → leg lock — [V5 · 10:53](https://youtu.be/9BxWHxhrmio?t=653)
-
-#### F. Opponent down or turtled → leg lock (8)
-
-- Ankle lock 7: opponent on the stomach → hand behind the heel → push the knee down → pull — [V3 · 19:34](https://youtu.be/3W_OaN7tJF0?t=1174)
-- Ankle lock 9 (vs a wrestler): turtled → grab the toes → knee behind the leg → lift — [V3 · 23:16](https://youtu.be/3W_OaN7tJF0?t=1396)
-- Ankle lock 10: flat on the stomach, ankles crossed → knee in → lift → fish-hook the ankle — [V3 · 25:15](https://youtu.be/3W_OaN7tJF0?t=1515)
-- Roll them over → pelvis against the knees → fall back — [V3 · 27:10](https://youtu.be/3W_OaN7tJF0?t=1630)
-- Referee position → grab the shin → step between the legs → rock back → ankle lock — [V3 · 29:09](https://youtu.be/3W_OaN7tJF0?t=1749)
-- Knee lock 5: on the stomach, ankles crossed → lift the knee → lean forward — [V3 · 45:45](https://youtu.be/3W_OaN7tJF0?t=2745)
-- Knee lock 6: opponent flat → step, lift the leg → shoot your leg through → lean forward — [V3 · 47:58](https://youtu.be/3W_OaN7tJF0?t=2878)
-- Knee lock 8: referee position → grab the shin → fall back → knee lock — [V3 · 52:32](https://youtu.be/3W_OaN7tJF0?t=3152)
-
-#### G. Wrap the leg (knee locks) (8)
-
-- Knee lock 1: groin above the knee, ankles crossed → hips out, heels in — [V3 · 34:03](https://youtu.be/3W_OaN7tJF0?t=2043)
-- Knee lock 2: they bend the leg → arm through → sit on the hip → figure four — [V3 · 37:50](https://youtu.be/3W_OaN7tJF0?t=2270)
-- Knee lock 3: they pull you in for a choke → figure four → fall back — [V3 · 40:46](https://youtu.be/3W_OaN7tJF0?t=2446)
-- Knee lock 4: lying across them → grab the heel, elbow in → half circle — [V3 · 44:00](https://youtu.be/3W_OaN7tJF0?t=2640)
-- Knee lock 7: they're inside your legs → rotate the pelvis, grab the ankle → cross the legs — [V3 · 49:57](https://youtu.be/3W_OaN7tJF0?t=2997)
-- They free the leg → heel down → reach back, grab the belt → knee lock — [V3 · 53:54](https://youtu.be/3W_OaN7tJF0?t=3234)
-- Ankle lock → lock hands over the leg → pull → fall into a knee lock — [V3 · 55:10](https://youtu.be/3W_OaN7tJF0?t=3310)
-- They push the heel to the mat → push their hand down → knee lock — [V3 · 56:38](https://youtu.be/3W_OaN7tJF0?t=3398)
-
-#### H. From mount → arm lock (8)
-
-- Mount → push the arm down → drop the elbow → basic armbar — [V4 · 1:34](https://youtu.be/eL_zdi05OJc?t=94)
-- Over the arm → grab your own arm (fish-hook grip) → armbar entry — [V4 · 5:57](https://youtu.be/eL_zdi05OJc?t=357)
-- Arm out → drop the elbow → swim the hand through → roll the wrist → armbar — [V4 · 9:46](https://youtu.be/eL_zdi05OJc?t=586)
-- Punch → they block → grab the arm → rotate the wrist → armbar — [V4 · 11:55](https://youtu.be/eL_zdi05OJc?t=715)
-- They roll to the stomach → hips on hips → push the elbow → armbar — [V4 · 13:00](https://youtu.be/eL_zdi05OJc?t=780)
-- Hook the arm → grab the thumb → bend the wrist over → arm lock — [V4 · 15:37](https://youtu.be/eL_zdi05OJc?t=937)
-- They push up, arm out → both elbows → curl → arm lock — [V4 · 16:27](https://youtu.be/eL_zdi05OJc?t=987)
-- Mount → grab the wrist → rotate toward you → wrist lock — [V4 · 17:43](https://youtu.be/eL_zdi05OJc?t=1063)
-
-#### I. Grab the wrist (wrist locks) (6)
-
-- Guard → they hold your biceps → thumb grip → wrist lock — [V4 · 2:08](https://youtu.be/eL_zdi05OJc?t=128)
-- Strong wrist → grab the thumb → feed it to the other hand → wrist lock — [V4 · 18:26](https://youtu.be/eL_zdi05OJc?t=1106)
-- They grab you from guard → twist the hand → lift the pelvis → wrist lock — [V4 · 21:51](https://youtu.be/eL_zdi05OJc?t=1311)
-- They block the mount with a leg → grab the wrist → arm to your shoulder → wrist lock — [V4 · 25:42](https://youtu.be/eL_zdi05OJc?t=1542)
-- Wrist lock → kick through → pull into an armbar — [V4 · 29:23](https://youtu.be/eL_zdi05OJc?t=1763)
-- Wrist lock → figure four on the elbow → crank the head — [V4 · 31:27](https://youtu.be/eL_zdi05OJc?t=1887)
-
-#### J. Chain arm and leg locks (16)
-
-- Reach back, grab the arm → roll back flat → arm lock (combo 1) — [V5 · 3:37](https://youtu.be/9BxWHxhrmio?t=217)
-- They bend the leg → foot on the ground → press the knee — [V5 · 11:40](https://youtu.be/9BxWHxhrmio?t=700)
-- They lift the leg straight → push down and turn → ankle lock — [V5 · 11:56](https://youtu.be/9BxWHxhrmio?t=716)
-- Straight arm → lock it whichever way the thumb points — [V5 · 16:51](https://youtu.be/9BxWHxhrmio?t=1011)
-- Big, strong opponent → move your knee to the ankle → ankle lock — [V5 · 18:57](https://youtu.be/9BxWHxhrmio?t=1137)
-- Ankle lock → step through → arm lock — [V5 · 19:27](https://youtu.be/9BxWHxhrmio?t=1167)
-- Heavy opponent rolls out → catch the leg → ankle and knee lock — [V5 · 22:53](https://youtu.be/9BxWHxhrmio?t=1373)
-- They base up → catch the leg → knee across their knee → restart the combo — [V5 · 24:24](https://youtu.be/9BxWHxhrmio?t=1464)
-- They roll and you lose the leg → grab the arm mid-air → arm lock — [V5 · 26:25](https://youtu.be/9BxWHxhrmio?t=1585)
-- Armbar is hard to get → wrist bent → wrist lock — [V5 · 27:55](https://youtu.be/9BxWHxhrmio?t=1675)
-- They cross the ankles to defend the armbar → figure-four their ankles — [V5 · 30:12](https://youtu.be/9BxWHxhrmio?t=1812)
-- Flexible opponent resists the armbar → switch to a Y-bar — [V5 · 31:30](https://youtu.be/9BxWHxhrmio?t=1890)
-- They roll → catch the leg → knee lock — [V4 · 34:15](https://youtu.be/eL_zdi05OJc?t=2055)
-- Wrist lock → arm toward the head → elbow lock → knee and ankle locks — [V4 · 35:21](https://youtu.be/eL_zdi05OJc?t=2121)
-- Wrist and elbow lock → heel kick → leg lock — [V4 · 42:19](https://youtu.be/eL_zdi05OJc?t=2539)
-- Wrist lock → figure four → straight or bent knee lock — [V4 · 44:05](https://youtu.be/eL_zdi05OJc?t=2645)
-
-#### K. From behind or the side → choke or neck crank (11)
-
-- Kneeling opponent → relaxed-arm rear choke — [V6 · 5:40](https://youtu.be/G_OmAGzxrvU?t=340)
-- Opponent face down, you on top → underhand rear choke — [V6 · 12:51](https://youtu.be/G_OmAGzxrvU?t=771)
-- Full nelson → correct grip, elbows in → neck crank — [V6 · 17:46](https://youtu.be/G_OmAGzxrvU?t=1066)
-- From behind → two-knuckle grip under the chin → neck crank — [V6 · 25:04](https://youtu.be/G_OmAGzxrvU?t=1504)
-- They cover the neck → knuckles under the chin → push down → neck crank — [V6 · 26:31](https://youtu.be/G_OmAGzxrvU?t=1591)
-- Strong opponent face down → knees below the shoulder blades → neck crank — [V6 · 27:43](https://youtu.be/G_OmAGzxrvU?t=1663)
-- Side headlock → figure-four hook → lift the head — [V6 · 28:30](https://youtu.be/G_OmAGzxrvU?t=1710)
-- Side headlock → grab the triceps, roll the head forward → neck and arm crank — [V6 · 30:11](https://youtu.be/G_OmAGzxrvU?t=1811)
-- Side headlock → grab the biceps, lift the head, turn the hips → neck crank — [V6 · 30:45](https://youtu.be/G_OmAGzxrvU?t=1845)
-- Modified headlock → hand under the chin → crank — [V6 · 32:31](https://youtu.be/G_OmAGzxrvU?t=1951)
-- Partner choked out → revive them safely — [V6 · 1:36](https://youtu.be/G_OmAGzxrvU?t=96)
-
-#### L. Caught in a headlock or choke → escape (10)
-
-- Headlock → grab the collar, kick the heel down → figure four → arm lock — [V6 · 34:08](https://youtu.be/G_OmAGzxrvU?t=2048)
-- Headlock → hand on their hip, hips away → go flat → step over — [V6 · 38:55](https://youtu.be/G_OmAGzxrvU?t=2335)
-- Headlock escape → roll their shoulder over your knuckles → arm lock — [V6 · 41:13](https://youtu.be/G_OmAGzxrvU?t=2473)
-- Headlock escape → arm lock → neck crank — [V6 · 41:44](https://youtu.be/G_OmAGzxrvU?t=2504)
-- Headlock escape → knee up, knee down → wrist lock — [V6 · 43:23](https://youtu.be/G_OmAGzxrvU?t=2603)
-- Neck crank on you → relax, scoot in, arms underneath — [V6 · 43:56](https://youtu.be/G_OmAGzxrvU?t=2636)
-- Neck crank on you → arm underneath → grab their arm → pull and lift — [V6 · 46:43](https://youtu.be/G_OmAGzxrvU?t=2803)
-- Rear choke coming → ear to hand, elbow in → block their arm — [V6 · 47:55](https://youtu.be/G_OmAGzxrvU?t=2875)
-- Rear choke locked in → trap the arm, elbows to hips → hands to their chest — [V6 · 48:57](https://youtu.be/G_OmAGzxrvU?t=2937)
-- Stop the choke early → elbows tight → block the inside arm — [V6 · 50:19](https://youtu.be/G_OmAGzxrvU?t=3019)
-
-#### M. Caught in a lock → escape and counter (9)
-
-- Ankle lock on you → kick the leg through, toes back, heels down — [V3 · 14:01](https://youtu.be/3W_OaN7tJF0?t=841)
-- They kick through → turn away → boot the knee → lean back — [V3 · 14:57](https://youtu.be/3W_OaN7tJF0?t=897)
-- They grab your wrist → slide the hand up → step behind → counter wrist lock — [V4 · 36:44](https://youtu.be/eL_zdi05OJc?t=2204)
-- Standing wrist lock on you → push their leg with your toe → wrist and elbow lock — [V4 · 40:17](https://youtu.be/eL_zdi05OJc?t=2417)
-- Armbar on you → grab the wrist → step in front of the foot → pull and rotate — [V4 · 46:26](https://youtu.be/eL_zdi05OJc?t=2786)
-- Armbar on you → step across → grab the elbow → pull → mount — [V4 · 49:00](https://youtu.be/eL_zdi05OJc?t=2940)
-- Armbar on you → hip heist → push their arm to the groin → escape — [V4 · 51:21](https://youtu.be/eL_zdi05OJc?t=3081)
-- Armbar escape → hip heist → knee in → ankle lock — [V4 · 54:30](https://youtu.be/eL_zdi05OJc?t=3270)
-- Armbar escape → hip heist → duck the head, slide through → ankle lock — [V4 · 55:36](https://youtu.be/eL_zdi05OJc?t=3336)
-
-#### N. On your back → fight from the bottom (19)
-
-- Half-mounted, leg hooked → figure-four the leg → lift → submit — [V7 · 2:22](https://youtu.be/4QSLhP5CWbM?t=142)
-- Mounted → trap their leg, feed the other foot up → knee or ankle lock — [V7 · 4:30](https://youtu.be/4QSLhP5CWbM?t=270)
-- Being mounted → knee to the solar plexus, foot on the hip → turn → arm and ankle squeeze — [V7 · 6:06](https://youtu.be/4QSLhP5CWbM?t=366)
-- Wrestler lifts your leg → leg over → arm across the face → choke — [V7 · 7:59](https://youtu.be/4QSLhP5CWbM?t=479)
-- Guard, they try to pick you up → knees in, grab the heels → hip pop → ankle lock — [V7 · 11:17](https://youtu.be/4QSLhP5CWbM?t=677)
-- Guard, they commit to the slam → lean forward, hook the ankle → fall back — [V7 · 12:46](https://youtu.be/4QSLhP5CWbM?t=766)
-- Wrestler tackles → base leg down → spin the other leg up → hip heist → arm lock — [V7 · 17:15](https://youtu.be/4QSLhP5CWbM?t=1035)
-- On your back vs a standing opponent → the Crunch (knees in, feet on hips) → push and kick — [V7 · 19:45](https://youtu.be/4QSLhP5CWbM?t=1185)
-- Crunch, they push your leg down → smack the knee → hip heist → mount — [V7 · 21:48](https://youtu.be/4QSLhP5CWbM?t=1308)
-- Crunch, they crowd in → kick the knees → lift → mount — [V7 · 24:22](https://youtu.be/4QSLhP5CWbM?t=1462)
-- Crunch, they crowd in → grab the head and knee → roll → knee lock — [V7 · 25:20](https://youtu.be/4QSLhP5CWbM?t=1520)
-- Crunch, they try to mount → slip the knee in, centre them → roll them over — [V7 · 29:28](https://youtu.be/4QSLhP5CWbM?t=1768), [V7 · 30:13](https://youtu.be/4QSLhP5CWbM?t=1813)
-- They step a knee in and sit back → push the leg through → sit on the foot → ankle lock — [V7 · 33:26](https://youtu.be/4QSLhP5CWbM?t=2006)
-- Feet on their hips (judo style) → kick → choke or armbar — [V7 · 36:42](https://youtu.be/4QSLhP5CWbM?t=2202)
-- They grab your legs → lift a leg through → ankle or leg lock — [V7 · 38:42](https://youtu.be/4QSLhP5CWbM?t=2322)
-- They push your legs → go with it → spin onto them — [V7 · 39:30](https://youtu.be/4QSLhP5CWbM?t=2370), [V7 · 39:46](https://youtu.be/4QSLhP5CWbM?t=2386)
-- They're in your guard, arm down → figure-four head choke — [V7 · 45:25](https://youtu.be/4QSLhP5CWbM?t=2725)
-- Guard, arm down → figure four → pop the hips → trap the arm → elbow lock — [V7 · 46:13](https://youtu.be/4QSLhP5CWbM?t=2773)
-- They stand over your guard → move to the ankle → turn the foot → ankle lock — [V7 · 48:04](https://youtu.be/4QSLhP5CWbM?t=2884)
-
-#### O. Under the mount → escape or reverse (8)
-
-- Mount escape 1: trap the arm → hook the foot → bridge high → roll them over — [V8 · 29:22](https://youtu.be/otTKE1kG5B4?t=1762)
-- Mount escape 3: trap the arm and foot → bridge and kick with the hips → throw them off — [V8 · 17:30](https://youtu.be/otTKE1kG5B4?t=1050)
-- Mounted → hip heist (sit-out) → throw them off — [V8 · 19:00](https://youtu.be/otTKE1kG5B4?t=1140)
-- Heavy opponent mounted → slide out the back door → kick the leg free — [V8 · 20:15](https://youtu.be/otTKE1kG5B4?t=1215)
-- Under the mount → arms in → push the knees → stop them settling — [V8 · 22:00](https://youtu.be/otTKE1kG5B4?t=1320)
-- Mounted, they punch → slip the punch → catch the arm → hook the leg — [V8 · 26:28](https://youtu.be/otTKE1kG5B4?t=1588)
-- Mounted → control the head and belt → hip heist → back-kick motion → reverse — [V8 · 33:07](https://youtu.be/otTKE1kG5B4?t=1987)
-- Mounted, they attack the neck or arm → hook the elbow → hip-heist roll → armbar — [V8 · 36:49](https://youtu.be/otTKE1kG5B4?t=2209)
-
-#### P. From guard (bottom) → attack (5)
-
-- Guard, ankles crossed → grab the heel → ankle lock → roll them over — [V8 · 0:51](https://youtu.be/otTKE1kG5B4?t=51)
-- Guard, legs high, knees in → grab the leg → pull it to you → mount — [V8 · 4:13](https://youtu.be/otTKE1kG5B4?t=253)
-- Guard, they hold your arms → knee up → ankle lock — [V8 · 41:35](https://youtu.be/otTKE1kG5B4?t=2495)
-- Guard, they hold your arms → pass the leg through → ankle lock — [V8 · 42:04](https://youtu.be/otTKE1kG5B4?t=2524)
-- They push you away → scoot up → knees in → armbar — [V8 · 48:36](https://youtu.be/otTKE1kG5B4?t=2916)
-
-#### Q. In their guard (top) (4)
-
-- In their guard → posture up, hands inside the thighs → stand up — [V8 · 9:38](https://youtu.be/otTKE1kG5B4?t=578)
-- In their guard → knee to their buttocks → grab the ankles → stack — [V8 · 12:04](https://youtu.be/otTKE1kG5B4?t=724)
-- They squeeze your ribs → slide the legs out → better position — [V8 · 13:24](https://youtu.be/otTKE1kG5B4?t=804)
-- Guard escape → hips tight on their hips → slide out as they throw you — [V8 · 16:06](https://youtu.be/otTKE1kG5B4?t=966)
-
-#### R. On top → mount and submit (12)
-
-- Chest to chest → grab the raised leg → slide the hips across → mount — [V8 · 6:14](https://youtu.be/otTKE1kG5B4?t=374)
-- Their knees block the mount → step over the knee → grab the head → mount — [V8 · 39:05](https://youtu.be/otTKE1kG5B4?t=2345)
-- Ankle lock → they straighten the leg → combination into a knee lock — [V8 · 42:48](https://youtu.be/otTKE1kG5B4?t=2568)
-- Bent arm → keylock (Americana) → 90-degree angle → half-moon finish — [V8 · 43:48](https://youtu.be/otTKE1kG5B4?t=2628)
-- Strong opponent → grab the arm → slide over → leg over → arm lock — [V8 · 46:19](https://youtu.be/otTKE1kG5B4?t=2779)
-- Same-size opponent → shift the hips → sit through → arm lock — [V8 · 47:02](https://youtu.be/otTKE1kG5B4?t=2822)
-- Arm choke → thumb into the neck → crank the arm — [V8 · 49:40](https://youtu.be/otTKE1kG5B4?t=2980)
-- They block the arm → make a fist → bring the arms together → choke — [V8 · 50:07](https://youtu.be/otTKE1kG5B4?t=3007)
-- Half mount, legs hooked → turn them sideways → cloth choke — [V8 · 51:05](https://youtu.be/otTKE1kG5B4?t=3065)
-- No jacket → feed the arm through → catch it → choke — [V8 · 51:47](https://youtu.be/otTKE1kG5B4?t=3107)
-- Lift their hips → elbow into the neck → submission — [V8 · 52:58](https://youtu.be/otTKE1kG5B4?t=3178)
-- They go for guard → lift the belt → knee under → ankle lock — [V8 · 54:39](https://youtu.be/otTKE1kG5B4?t=3279), [V8 · 55:07](https://youtu.be/otTKE1kG5B4?t=3307)
-
-Breakfall timestamps come from the video's chapters. Tony Lopez's videos have no chapters, so their timestamps come from the narration; the ankle-lock and knee-lock numbers and times come from a viewer's timestamp list on the leg-lock video. Your original takedown and offensive-groundfighting links (George Afutu Jr.) are age-restricted, so this lesson uses Tony Lopez's own uploads of those volumes: takedowns, offensive groundfighting.
-
 ## Wrestling Sheet
 
 Takedowns, throws and the scarf-hold system, grouped by how each move starts. Tags jump to the part of the video that shows it.
@@ -998,3 +774,466 @@ Formatted page: [`counters.html`](counters.html)
 - Arm trap escape — [V14 · 14:08](https://youtu.be/kzJWX1E8niE?t=848)
 
 41 counters × 10 reps = 410 reps a day. Howcast videos have no chapters, so their timestamps come from the narration. Two cross counters still have no video.
+
+## Combat Sambo
+
+Falls, throws, leg locks, arm locks, chokes and ground fighting, grouped by the first move or starting position. Practise each one 10 times a day.
+
+Formatted page: [`sambo.html`](sambo.html)
+
+**Videos**
+
+- **V1:** [Breakfalls & Front Rolls (Ukemi)](https://youtu.be/wCWONgAjQzo) (Breakfalls and rolling · Danny Fung)
+- **V2:** [Combat Sambo: Throws, Sweeps and Takedowns (Vol. 7)](https://youtu.be/s6oPaNm6l-Y) (Takedowns · Tony Lopez Combat Sambo)
+- **V3:** [Combat Sambo: Leg, Ankle and Foot Locks](https://youtu.be/3W_OaN7tJF0) (Ankle and foot locks · Tony Lopez Combat Sambo (BudoVideo))
+- **V4:** [Combat Sambo: Arm and Wrist Locks](https://youtu.be/eL_zdi05OJc) (Arm and wrist locks · Tony Lopez Combat Sambo)
+- **V5:** [Combat Sambo: Leg and Arm Lock Fighting Combinations](https://youtu.be/9BxWHxhrmio) (Leg and arm lock combos · Tony Lopez Combat Sambo)
+- **V6:** [Combat Sambo: Chokes, Headlocks and Neck Cranks](https://youtu.be/G_OmAGzxrvU) (Chokes, headlocks, neck cranks · Tony Lopez Combat Sambo)
+- **V7:** [Combat Sambo: Defensive Ground Fighting](https://youtu.be/4QSLhP5CWbM) (Ground defence · Tony Lopez Combat Sambo)
+- **V8:** [Combat Sambo: Offensive Ground Fighting (Vol. 11)](https://youtu.be/otTKE1kG5B4) (Ground offence · Tony Lopez Combat Sambo)
+
+### A. Fall and roll (4)
+
+- Back breakfall — [V1 · 3:31](https://youtu.be/wCWONgAjQzo?t=211)
+- Side breakfall — [V1 · 6:47](https://youtu.be/wCWONgAjQzo?t=407)
+- Forward roll — [V1 · 9:07](https://youtu.be/wCWONgAjQzo?t=547)
+- Back roll — [V1 · 12:54](https://youtu.be/wCWONgAjQzo?t=774)
+
+### B. Throw or take down (9)
+
+- Throw 2: they punch → kick, kick → hook the leg, grab low → shoulder roll → two-leg throw — [V2 · 8:17](https://youtu.be/s6oPaNm6l-Y?t=497)
+- Clinch → head inside, squat → lift their leg → roll takedown — [V2 · 14:04](https://youtu.be/s6oPaNm6l-Y?t=844)
+- Clinch → hook the leg → they lean back → switch the hook → ankle or knee lock — [V2 · 16:42](https://youtu.be/s6oPaNm6l-Y?t=1002)
+- Clinch → step on the foot → knee into their knee → twist → takedown — [V2 · 19:36](https://youtu.be/s6oPaNm6l-Y?t=1176)
+- They punch → shield, drop the head → bear hug → heel behind the leg → sit back → ankle lock — [V2 · 21:52](https://youtu.be/s6oPaNm6l-Y?t=1312)
+- They reach for your face → lift the elbow → hook the leg → pull → sweep — [V2 · 26:54](https://youtu.be/s6oPaNm6l-Y?t=1614)
+- They punch → frame → step in → pull → throw with a neck crank — [V2 · 27:21](https://youtu.be/s6oPaNm6l-Y?t=1641)
+- They punch → elbow frame to the jaw → step in → elbow takedown — [V2 · 31:56](https://youtu.be/s6oPaNm6l-Y?t=1916)
+- They pull to sweep you → slide with them → counter sweep — [V2 · 43:09](https://youtu.be/s6oPaNm6l-Y?t=2589)
+
+### C. Counter their throw or shot (7)
+
+- Rear bear hug → tuck the head, grab the leg → roll forward → knee lock — [V2 · 2:13](https://youtu.be/s6oPaNm6l-Y?t=133)
+- They shoot a single leg → push the head down → sit-through throw → leg lock — [V2 · 12:36](https://youtu.be/s6oPaNm6l-Y?t=756)
+- Hip toss on you → grab the chin → hang on, twist → neck crank counter — [V2 · 34:34](https://youtu.be/s6oPaNm6l-Y?t=2074)
+- They duck under to lift your leg → turn the head → twist over → counter-throw — [V2 · 38:05](https://youtu.be/s6oPaNm6l-Y?t=2285)
+- They hook your leg for a takedown → rotate, kick the leg → counter takedown — [V2 · 41:20](https://youtu.be/s6oPaNm6l-Y?t=2480)
+- They shoot a double leg → hips back, hand on the neck → sprawl → neck crank — [V2 · 47:14](https://youtu.be/s6oPaNm6l-Y?t=2834)
+- They lift you for a double leg → forearm under the chin, grab the belt → lock the hips — [V2 · 51:31](https://youtu.be/s6oPaNm6l-Y?t=3091)
+
+### D. Grab the foot (ankle and foot locks) (8)
+
+- Ankle lock 1: foot under the armpit → grab your own hand → lift, elbow back — [V3 · 0:27](https://youtu.be/3W_OaN7tJF0?t=27), [V3 · 2:12](https://youtu.be/3W_OaN7tJF0?t=132)
+- Ankle lock 1 grip: forearm across the toe knuckles or the top of the foot — [V3 · 1:19](https://youtu.be/3W_OaN7tJF0?t=79), [V3 · 1:45](https://youtu.be/3W_OaN7tJF0?t=105)
+- Ankle lock 1 finish: lift → squeeze → turn sideways, not straight back — [V3 · 3:27](https://youtu.be/3W_OaN7tJF0?t=207), [V3 · 4:53](https://youtu.be/3W_OaN7tJF0?t=293)
+- Ankle lock 2: foot on your forearm bone → hands to your hip → elbow down — [V3 · 5:09](https://youtu.be/3W_OaN7tJF0?t=309)
+- Ankle lock 3: foot under the armpit → thumb hook → rotate → ankle and knee lock — [V3 · 9:28](https://youtu.be/3W_OaN7tJF0?t=568) _(Not legal in sport Sambo.)_
+- Ankle lock 5: heel turned toward you → toes on your chest → straight foot crush — [V3 · 16:51](https://youtu.be/3W_OaN7tJF0?t=1011)
+- Ankle lock 6: foot across your forearm → hook the knee → thumb to your chest — [V3 · 18:25](https://youtu.be/3W_OaN7tJF0?t=1105)
+- Ankle lock → drop to the foot → rotate — [V3 · 32:41](https://youtu.be/3W_OaN7tJF0?t=1961)
+
+### E. Catch the kick (3)
+
+- Ankle lock 4: they kick → slip, trap the foot → hook the leg → pull the knee down — [V3 · 11:56](https://youtu.be/3W_OaN7tJF0?t=716)
+- Ankle lock 8: axe kick → punch, head aside → ankle lock — [V3 · 21:32](https://youtu.be/3W_OaN7tJF0?t=1292)
+- They raise the leg → catch it → turn into them → leg lock — [V5 · 10:53](https://youtu.be/9BxWHxhrmio?t=653)
+
+### F. Opponent down or turtled → leg lock (8)
+
+- Ankle lock 7: opponent on the stomach → hand behind the heel → push the knee down → pull — [V3 · 19:34](https://youtu.be/3W_OaN7tJF0?t=1174)
+- Ankle lock 9 (vs a wrestler): turtled → grab the toes → knee behind the leg → lift — [V3 · 23:16](https://youtu.be/3W_OaN7tJF0?t=1396)
+- Ankle lock 10: flat on the stomach, ankles crossed → knee in → lift → fish-hook the ankle — [V3 · 25:15](https://youtu.be/3W_OaN7tJF0?t=1515)
+- Roll them over → pelvis against the knees → fall back — [V3 · 27:10](https://youtu.be/3W_OaN7tJF0?t=1630)
+- Referee position → grab the shin → step between the legs → rock back → ankle lock — [V3 · 29:09](https://youtu.be/3W_OaN7tJF0?t=1749)
+- Knee lock 5: on the stomach, ankles crossed → lift the knee → lean forward — [V3 · 45:45](https://youtu.be/3W_OaN7tJF0?t=2745)
+- Knee lock 6: opponent flat → step, lift the leg → shoot your leg through → lean forward — [V3 · 47:58](https://youtu.be/3W_OaN7tJF0?t=2878)
+- Knee lock 8: referee position → grab the shin → fall back → knee lock — [V3 · 52:32](https://youtu.be/3W_OaN7tJF0?t=3152)
+
+### G. Wrap the leg (knee locks) (8)
+
+- Knee lock 1: groin above the knee, ankles crossed → hips out, heels in — [V3 · 34:03](https://youtu.be/3W_OaN7tJF0?t=2043)
+- Knee lock 2: they bend the leg → arm through → sit on the hip → figure four — [V3 · 37:50](https://youtu.be/3W_OaN7tJF0?t=2270)
+- Knee lock 3: they pull you in for a choke → figure four → fall back — [V3 · 40:46](https://youtu.be/3W_OaN7tJF0?t=2446)
+- Knee lock 4: lying across them → grab the heel, elbow in → half circle — [V3 · 44:00](https://youtu.be/3W_OaN7tJF0?t=2640)
+- Knee lock 7: they're inside your legs → rotate the pelvis, grab the ankle → cross the legs — [V3 · 49:57](https://youtu.be/3W_OaN7tJF0?t=2997)
+- They free the leg → heel down → reach back, grab the belt → knee lock — [V3 · 53:54](https://youtu.be/3W_OaN7tJF0?t=3234)
+- Ankle lock → lock hands over the leg → pull → fall into a knee lock — [V3 · 55:10](https://youtu.be/3W_OaN7tJF0?t=3310)
+- They push the heel to the mat → push their hand down → knee lock — [V3 · 56:38](https://youtu.be/3W_OaN7tJF0?t=3398)
+
+### H. From mount → arm lock (8)
+
+- Mount → push the arm down → drop the elbow → basic armbar — [V4 · 1:34](https://youtu.be/eL_zdi05OJc?t=94)
+- Over the arm → grab your own arm (fish-hook grip) → armbar entry — [V4 · 5:57](https://youtu.be/eL_zdi05OJc?t=357)
+- Arm out → drop the elbow → swim the hand through → roll the wrist → armbar — [V4 · 9:46](https://youtu.be/eL_zdi05OJc?t=586)
+- Punch → they block → grab the arm → rotate the wrist → armbar — [V4 · 11:55](https://youtu.be/eL_zdi05OJc?t=715)
+- They roll to the stomach → hips on hips → push the elbow → armbar — [V4 · 13:00](https://youtu.be/eL_zdi05OJc?t=780)
+- Hook the arm → grab the thumb → bend the wrist over → arm lock — [V4 · 15:37](https://youtu.be/eL_zdi05OJc?t=937)
+- They push up, arm out → both elbows → curl → arm lock — [V4 · 16:27](https://youtu.be/eL_zdi05OJc?t=987)
+- Mount → grab the wrist → rotate toward you → wrist lock — [V4 · 17:43](https://youtu.be/eL_zdi05OJc?t=1063)
+
+### I. Grab the wrist (wrist locks) (6)
+
+- Guard → they hold your biceps → thumb grip → wrist lock — [V4 · 2:08](https://youtu.be/eL_zdi05OJc?t=128)
+- Strong wrist → grab the thumb → feed it to the other hand → wrist lock — [V4 · 18:26](https://youtu.be/eL_zdi05OJc?t=1106)
+- They grab you from guard → twist the hand → lift the pelvis → wrist lock — [V4 · 21:51](https://youtu.be/eL_zdi05OJc?t=1311)
+- They block the mount with a leg → grab the wrist → arm to your shoulder → wrist lock — [V4 · 25:42](https://youtu.be/eL_zdi05OJc?t=1542)
+- Wrist lock → kick through → pull into an armbar — [V4 · 29:23](https://youtu.be/eL_zdi05OJc?t=1763)
+- Wrist lock → figure four on the elbow → crank the head — [V4 · 31:27](https://youtu.be/eL_zdi05OJc?t=1887)
+
+### J. Chain arm and leg locks (16)
+
+- Reach back, grab the arm → roll back flat → arm lock (combo 1) — [V5 · 3:37](https://youtu.be/9BxWHxhrmio?t=217)
+- They bend the leg → foot on the ground → press the knee — [V5 · 11:40](https://youtu.be/9BxWHxhrmio?t=700)
+- They lift the leg straight → push down and turn → ankle lock — [V5 · 11:56](https://youtu.be/9BxWHxhrmio?t=716)
+- Straight arm → lock it whichever way the thumb points — [V5 · 16:51](https://youtu.be/9BxWHxhrmio?t=1011)
+- Big, strong opponent → move your knee to the ankle → ankle lock — [V5 · 18:57](https://youtu.be/9BxWHxhrmio?t=1137)
+- Ankle lock → step through → arm lock — [V5 · 19:27](https://youtu.be/9BxWHxhrmio?t=1167)
+- Heavy opponent rolls out → catch the leg → ankle and knee lock — [V5 · 22:53](https://youtu.be/9BxWHxhrmio?t=1373)
+- They base up → catch the leg → knee across their knee → restart the combo — [V5 · 24:24](https://youtu.be/9BxWHxhrmio?t=1464)
+- They roll and you lose the leg → grab the arm mid-air → arm lock — [V5 · 26:25](https://youtu.be/9BxWHxhrmio?t=1585)
+- Armbar is hard to get → wrist bent → wrist lock — [V5 · 27:55](https://youtu.be/9BxWHxhrmio?t=1675)
+- They cross the ankles to defend the armbar → figure-four their ankles — [V5 · 30:12](https://youtu.be/9BxWHxhrmio?t=1812)
+- Flexible opponent resists the armbar → switch to a Y-bar — [V5 · 31:30](https://youtu.be/9BxWHxhrmio?t=1890)
+- They roll → catch the leg → knee lock — [V4 · 34:15](https://youtu.be/eL_zdi05OJc?t=2055)
+- Wrist lock → arm toward the head → elbow lock → knee and ankle locks — [V4 · 35:21](https://youtu.be/eL_zdi05OJc?t=2121)
+- Wrist and elbow lock → heel kick → leg lock — [V4 · 42:19](https://youtu.be/eL_zdi05OJc?t=2539)
+- Wrist lock → figure four → straight or bent knee lock — [V4 · 44:05](https://youtu.be/eL_zdi05OJc?t=2645)
+
+### K. From behind or the side → choke or neck crank (11)
+
+- Kneeling opponent → relaxed-arm rear choke — [V6 · 5:40](https://youtu.be/G_OmAGzxrvU?t=340)
+- Opponent face down, you on top → underhand rear choke — [V6 · 12:51](https://youtu.be/G_OmAGzxrvU?t=771)
+- Full nelson → correct grip, elbows in → neck crank — [V6 · 17:46](https://youtu.be/G_OmAGzxrvU?t=1066)
+- From behind → two-knuckle grip under the chin → neck crank — [V6 · 25:04](https://youtu.be/G_OmAGzxrvU?t=1504)
+- They cover the neck → knuckles under the chin → push down → neck crank — [V6 · 26:31](https://youtu.be/G_OmAGzxrvU?t=1591)
+- Strong opponent face down → knees below the shoulder blades → neck crank — [V6 · 27:43](https://youtu.be/G_OmAGzxrvU?t=1663)
+- Side headlock → figure-four hook → lift the head — [V6 · 28:30](https://youtu.be/G_OmAGzxrvU?t=1710)
+- Side headlock → grab the triceps, roll the head forward → neck and arm crank — [V6 · 30:11](https://youtu.be/G_OmAGzxrvU?t=1811)
+- Side headlock → grab the biceps, lift the head, turn the hips → neck crank — [V6 · 30:45](https://youtu.be/G_OmAGzxrvU?t=1845)
+- Modified headlock → hand under the chin → crank — [V6 · 32:31](https://youtu.be/G_OmAGzxrvU?t=1951)
+- Partner choked out → revive them safely — [V6 · 1:36](https://youtu.be/G_OmAGzxrvU?t=96)
+
+### L. Caught in a headlock or choke → escape (10)
+
+- Headlock → grab the collar, kick the heel down → figure four → arm lock — [V6 · 34:08](https://youtu.be/G_OmAGzxrvU?t=2048)
+- Headlock → hand on their hip, hips away → go flat → step over — [V6 · 38:55](https://youtu.be/G_OmAGzxrvU?t=2335)
+- Headlock escape → roll their shoulder over your knuckles → arm lock — [V6 · 41:13](https://youtu.be/G_OmAGzxrvU?t=2473)
+- Headlock escape → arm lock → neck crank — [V6 · 41:44](https://youtu.be/G_OmAGzxrvU?t=2504)
+- Headlock escape → knee up, knee down → wrist lock — [V6 · 43:23](https://youtu.be/G_OmAGzxrvU?t=2603)
+- Neck crank on you → relax, scoot in, arms underneath — [V6 · 43:56](https://youtu.be/G_OmAGzxrvU?t=2636)
+- Neck crank on you → arm underneath → grab their arm → pull and lift — [V6 · 46:43](https://youtu.be/G_OmAGzxrvU?t=2803)
+- Rear choke coming → ear to hand, elbow in → block their arm — [V6 · 47:55](https://youtu.be/G_OmAGzxrvU?t=2875)
+- Rear choke locked in → trap the arm, elbows to hips → hands to their chest — [V6 · 48:57](https://youtu.be/G_OmAGzxrvU?t=2937)
+- Stop the choke early → elbows tight → block the inside arm — [V6 · 50:19](https://youtu.be/G_OmAGzxrvU?t=3019)
+
+### M. Caught in a lock → escape and counter (9)
+
+- Ankle lock on you → kick the leg through, toes back, heels down — [V3 · 14:01](https://youtu.be/3W_OaN7tJF0?t=841)
+- They kick through → turn away → boot the knee → lean back — [V3 · 14:57](https://youtu.be/3W_OaN7tJF0?t=897)
+- They grab your wrist → slide the hand up → step behind → counter wrist lock — [V4 · 36:44](https://youtu.be/eL_zdi05OJc?t=2204)
+- Standing wrist lock on you → push their leg with your toe → wrist and elbow lock — [V4 · 40:17](https://youtu.be/eL_zdi05OJc?t=2417)
+- Armbar on you → grab the wrist → step in front of the foot → pull and rotate — [V4 · 46:26](https://youtu.be/eL_zdi05OJc?t=2786)
+- Armbar on you → step across → grab the elbow → pull → mount — [V4 · 49:00](https://youtu.be/eL_zdi05OJc?t=2940)
+- Armbar on you → hip heist → push their arm to the groin → escape — [V4 · 51:21](https://youtu.be/eL_zdi05OJc?t=3081)
+- Armbar escape → hip heist → knee in → ankle lock — [V4 · 54:30](https://youtu.be/eL_zdi05OJc?t=3270)
+- Armbar escape → hip heist → duck the head, slide through → ankle lock — [V4 · 55:36](https://youtu.be/eL_zdi05OJc?t=3336)
+
+### N. On your back → fight from the bottom (19)
+
+- Half-mounted, leg hooked → figure-four the leg → lift → submit — [V7 · 2:22](https://youtu.be/4QSLhP5CWbM?t=142)
+- Mounted → trap their leg, feed the other foot up → knee or ankle lock — [V7 · 4:30](https://youtu.be/4QSLhP5CWbM?t=270)
+- Being mounted → knee to the solar plexus, foot on the hip → turn → arm and ankle squeeze — [V7 · 6:06](https://youtu.be/4QSLhP5CWbM?t=366)
+- Wrestler lifts your leg → leg over → arm across the face → choke — [V7 · 7:59](https://youtu.be/4QSLhP5CWbM?t=479)
+- Guard, they try to pick you up → knees in, grab the heels → hip pop → ankle lock — [V7 · 11:17](https://youtu.be/4QSLhP5CWbM?t=677)
+- Guard, they commit to the slam → lean forward, hook the ankle → fall back — [V7 · 12:46](https://youtu.be/4QSLhP5CWbM?t=766)
+- Wrestler tackles → base leg down → spin the other leg up → hip heist → arm lock — [V7 · 17:15](https://youtu.be/4QSLhP5CWbM?t=1035)
+- On your back vs a standing opponent → the Crunch (knees in, feet on hips) → push and kick — [V7 · 19:45](https://youtu.be/4QSLhP5CWbM?t=1185)
+- Crunch, they push your leg down → smack the knee → hip heist → mount — [V7 · 21:48](https://youtu.be/4QSLhP5CWbM?t=1308)
+- Crunch, they crowd in → kick the knees → lift → mount — [V7 · 24:22](https://youtu.be/4QSLhP5CWbM?t=1462)
+- Crunch, they crowd in → grab the head and knee → roll → knee lock — [V7 · 25:20](https://youtu.be/4QSLhP5CWbM?t=1520)
+- Crunch, they try to mount → slip the knee in, centre them → roll them over — [V7 · 29:28](https://youtu.be/4QSLhP5CWbM?t=1768), [V7 · 30:13](https://youtu.be/4QSLhP5CWbM?t=1813)
+- They step a knee in and sit back → push the leg through → sit on the foot → ankle lock — [V7 · 33:26](https://youtu.be/4QSLhP5CWbM?t=2006)
+- Feet on their hips (judo style) → kick → choke or armbar — [V7 · 36:42](https://youtu.be/4QSLhP5CWbM?t=2202)
+- They grab your legs → lift a leg through → ankle or leg lock — [V7 · 38:42](https://youtu.be/4QSLhP5CWbM?t=2322)
+- They push your legs → go with it → spin onto them — [V7 · 39:30](https://youtu.be/4QSLhP5CWbM?t=2370), [V7 · 39:46](https://youtu.be/4QSLhP5CWbM?t=2386)
+- They're in your guard, arm down → figure-four head choke — [V7 · 45:25](https://youtu.be/4QSLhP5CWbM?t=2725)
+- Guard, arm down → figure four → pop the hips → trap the arm → elbow lock — [V7 · 46:13](https://youtu.be/4QSLhP5CWbM?t=2773)
+- They stand over your guard → move to the ankle → turn the foot → ankle lock — [V7 · 48:04](https://youtu.be/4QSLhP5CWbM?t=2884)
+
+### O. Under the mount → escape or reverse (8)
+
+- Mount escape 1: trap the arm → hook the foot → bridge high → roll them over — [V8 · 29:22](https://youtu.be/otTKE1kG5B4?t=1762)
+- Mount escape 3: trap the arm and foot → bridge and kick with the hips → throw them off — [V8 · 17:30](https://youtu.be/otTKE1kG5B4?t=1050)
+- Mounted → hip heist (sit-out) → throw them off — [V8 · 19:00](https://youtu.be/otTKE1kG5B4?t=1140)
+- Heavy opponent mounted → slide out the back door → kick the leg free — [V8 · 20:15](https://youtu.be/otTKE1kG5B4?t=1215)
+- Under the mount → arms in → push the knees → stop them settling — [V8 · 22:00](https://youtu.be/otTKE1kG5B4?t=1320)
+- Mounted, they punch → slip the punch → catch the arm → hook the leg — [V8 · 26:28](https://youtu.be/otTKE1kG5B4?t=1588)
+- Mounted → control the head and belt → hip heist → back-kick motion → reverse — [V8 · 33:07](https://youtu.be/otTKE1kG5B4?t=1987)
+- Mounted, they attack the neck or arm → hook the elbow → hip-heist roll → armbar — [V8 · 36:49](https://youtu.be/otTKE1kG5B4?t=2209)
+
+### P. From guard (bottom) → attack (5)
+
+- Guard, ankles crossed → grab the heel → ankle lock → roll them over — [V8 · 0:51](https://youtu.be/otTKE1kG5B4?t=51)
+- Guard, legs high, knees in → grab the leg → pull it to you → mount — [V8 · 4:13](https://youtu.be/otTKE1kG5B4?t=253)
+- Guard, they hold your arms → knee up → ankle lock — [V8 · 41:35](https://youtu.be/otTKE1kG5B4?t=2495)
+- Guard, they hold your arms → pass the leg through → ankle lock — [V8 · 42:04](https://youtu.be/otTKE1kG5B4?t=2524)
+- They push you away → scoot up → knees in → armbar — [V8 · 48:36](https://youtu.be/otTKE1kG5B4?t=2916)
+
+### Q. In their guard (top) (4)
+
+- In their guard → posture up, hands inside the thighs → stand up — [V8 · 9:38](https://youtu.be/otTKE1kG5B4?t=578)
+- In their guard → knee to their buttocks → grab the ankles → stack — [V8 · 12:04](https://youtu.be/otTKE1kG5B4?t=724)
+- They squeeze your ribs → slide the legs out → better position — [V8 · 13:24](https://youtu.be/otTKE1kG5B4?t=804)
+- Guard escape → hips tight on their hips → slide out as they throw you — [V8 · 16:06](https://youtu.be/otTKE1kG5B4?t=966)
+
+### R. On top → mount and submit (12)
+
+- Chest to chest → grab the raised leg → slide the hips across → mount — [V8 · 6:14](https://youtu.be/otTKE1kG5B4?t=374)
+- Their knees block the mount → step over the knee → grab the head → mount — [V8 · 39:05](https://youtu.be/otTKE1kG5B4?t=2345)
+- Ankle lock → they straighten the leg → combination into a knee lock — [V8 · 42:48](https://youtu.be/otTKE1kG5B4?t=2568)
+- Bent arm → keylock (Americana) → 90-degree angle → half-moon finish — [V8 · 43:48](https://youtu.be/otTKE1kG5B4?t=2628)
+- Strong opponent → grab the arm → slide over → leg over → arm lock — [V8 · 46:19](https://youtu.be/otTKE1kG5B4?t=2779)
+- Same-size opponent → shift the hips → sit through → arm lock — [V8 · 47:02](https://youtu.be/otTKE1kG5B4?t=2822)
+- Arm choke → thumb into the neck → crank the arm — [V8 · 49:40](https://youtu.be/otTKE1kG5B4?t=2980)
+- They block the arm → make a fist → bring the arms together → choke — [V8 · 50:07](https://youtu.be/otTKE1kG5B4?t=3007)
+- Half mount, legs hooked → turn them sideways → cloth choke — [V8 · 51:05](https://youtu.be/otTKE1kG5B4?t=3065)
+- No jacket → feed the arm through → catch it → choke — [V8 · 51:47](https://youtu.be/otTKE1kG5B4?t=3107)
+- Lift their hips → elbow into the neck → submission — [V8 · 52:58](https://youtu.be/otTKE1kG5B4?t=3178)
+- They go for guard → lift the belt → knee under → ankle lock — [V8 · 54:39](https://youtu.be/otTKE1kG5B4?t=3279), [V8 · 55:07](https://youtu.be/otTKE1kG5B4?t=3307)
+
+Breakfall timestamps come from the video's chapters. Tony Lopez's videos have no chapters, so their timestamps come from the narration; the ankle-lock and knee-lock numbers and times come from a viewer's timestamp list on the leg-lock video. Your original takedown and offensive-groundfighting links (George Afutu Jr.) are age-restricted, so this lesson uses Tony Lopez's own uploads of those volumes: takedowns, offensive groundfighting.
+
+## BJJ
+
+No-gi jiu-jitsu from The B-Team (Craig Jones, Nicky Ryan, Nicky Rod, Ethan Crelinsten and Jay Rod), grouped by the first move or starting position. Practise each one 10 times a day.
+
+Formatted page: [`bjj.html`](bjj.html)
+
+**Videos**
+
+- **V1:** [Best Warm-Up for Jiu-Jitsu: Cameron Shayne's Budokan](https://youtu.be/eKVcygzipiE) (The B-Team)
+- **V2:** [How to Pass K-Guard and Not Get Leglocked](https://youtu.be/VA_csQEmYXc) (The B-Team)
+- **V3:** [Nicky Ryan's New Submission: the Nickotine](https://youtu.be/Fqp5kpoS2-I) (The B-Team)
+- **V4:** [No-Gi Mount Masterclass with Nicky Ryan](https://youtu.be/sTn25xj9UGw) (The B-Team)
+- **V5:** [The King of All Submissions (RNC) with Ethan Crelinsten](https://youtu.be/kitboNiSLq0) (The B-Team)
+- **V6:** [Easy High-Percentage Foot Sweep (Nicky Ryan)](https://youtu.be/ECZ6msR_fpc) (The B-Team)
+- **V7:** [Instantly Make Your Triangle Choke Better (Ethan Crelinsten)](https://youtu.be/M8fNXpS6feg) (The B-Team)
+- **V8:** [Best No-Gi Submission for Wrestlers: The Anaconda Choke](https://youtu.be/OWVMvV4gmIo) (The B-Team)
+- **V9:** [False Reap to Inside Heel Hook (Chris Wojcik)](https://youtu.be/Ey1ogivIC_s) (The B-Team)
+- **V10:** [Jozef Chen Guard Passing Clinic](https://youtu.be/M0rY6gZ0ehQ) (The B-Team)
+- **V11:** [Wrestling Up for Blue Belts (Nicky Rod)](https://youtu.be/WNXBBag37eo) (The B-Team)
+- **V12:** [Nicky Ryan's Favourite Strangle: Seated Kata-Gatame](https://youtu.be/x9r0K-2_emQ) (The B-Team)
+- **V13:** [How I Beat the Monkey King (Ethan Crelinsten)](https://youtu.be/BQOW1ZIHVx0) (The B-Team)
+- **V14:** [High-Wrist Guillotine (Nicky Ryan)](https://youtu.be/BP7uTM-nmxI) (The B-Team)
+- **V15:** [Don't Be the Dumb Blue Belt: Guillotine Defence (Ethan Crelinsten)](https://youtu.be/KjN7ctdh_XI) (The B-Team)
+- **V16:** [Attack from Guard Every Blue Belt Should Know (Nicky Ryan)](https://youtu.be/lxrc3I7JjVk) (The B-Team)
+- **V17:** [The Takedown Every Blue Belt Needs (Jay Rod)](https://youtu.be/xGSVfwj1z2I) (The B-Team)
+- **V18:** [Relentless Pressure Passing (Ethan Crelinsten)](https://youtu.be/A3A5MLIA_Q0) (The B-Team)
+- **V19:** [3 Common Buggy Choke Mistakes (Jay Rod)](https://youtu.be/MjKERx4N4mY) (The B-Team)
+- **V20:** [How We Won at UFC Fight Pass Invitational 6](https://youtu.be/_X3ZQJk9QZk) (The B-Team)
+- **V21:** [High Ground: New No-Gi Attack System](https://youtu.be/5hndeCexV6E) (The B-Team)
+- **V22:** [ADCC-Tested Submissions (Ethan Crelinsten)](https://youtu.be/Eeux0M2ev2Q) (The B-Team)
+- **V23:** [Funky Back Takes (Nicky Ryan)](https://youtu.be/ilzUgeTe54Q) (The B-Team)
+- **V24:** [Nicky Ryan Breaks Down His WNO Match](https://youtu.be/CDZNOwABfq8) (The B-Team)
+- **V25:** [Technique Talk: Fixing UFC Fight Pass Match Problems](https://youtu.be/Sh2UcviWJGE) (The B-Team)
+- **V26:** [Unstoppable Body Lock Pass Details (Nicky Ryan)](https://youtu.be/we3wrU-Ctbw) (The B-Team)
+- **V27:** [Triangles for Short Guys (Nicky Ryan)](https://youtu.be/DOjT8k4HhQU) (The B-Team)
+- **V28:** [How to Use Wrestling to Beat Jiu-Jitsu (Craig Jones)](https://youtu.be/pIx6-xoDifI) (The B-Team)
+- **V29:** [3 Simple Takedowns from Rear Body Lock (Nicky Rod)](https://youtu.be/coa9MpcPFew) (The B-Team)
+- **V30:** [Wrestling Up: 3 Ways to Counter Resistance (Damien Anderson)](https://youtu.be/l-PEzJsb-2c) (The B-Team)
+- **V31:** [Craig Jones Morning Class: Arm-Triangle Choke](https://youtu.be/yWX1TRm67S8) (The B-Team)
+- **V32:** [Pass Without Getting Leglocked (Nicky Ryan)](https://youtu.be/e1ZW2vQniKk) (The B-Team)
+- **V33:** [Throws to Counter the Duck-Under (Nicky Ryan)](https://youtu.be/v7ddcMpWehI) (The B-Team)
+- **V34:** [Yoko Sankaku (Nicky Rod)](https://youtu.be/UinlUsDrrmA) (The B-Team)
+- **V35:** [How to Defend the False Reap](https://youtu.be/3LQiZjkfYwM) (The B-Team)
+- **V36:** [The Reach Around, aka Octopus Guard (Craig Jones)](https://youtu.be/PwzqqnWESxw) (The B-Team)
+- **V37:** [ADCC-Tested Guillotine Choke (Craig Jones)](https://youtu.be/bEo7bj0lxUY) (The B-Team)
+- **V38:** [How Craig Hit the 2nd Fastest Sub at ADCC](https://youtu.be/Vb5wX2Vf1Wc) (The B-Team)
+- **V39:** [Craig Jones Fixes His ADCC False Reap Mistake](https://youtu.be/nwHGAwRtKRI) (The B-Team)
+- **V40:** [How Nicky Rod Passed Felipe Pena's Guard at ADCC](https://youtu.be/4q990jVDLk4) (The B-Team)
+- **V41:** [Wrestling Techniques with Nicky Rod](https://youtu.be/__s1HQI1oK8) (The B-Team)
+
+### A. Move and warm up (7)
+
+- Ground spiral — [V1 · 1:46](https://youtu.be/eKVcygzipiE?t=106)
+- Kneeling get-up — [V1 · 7:50](https://youtu.be/eKVcygzipiE?t=470)
+- Knee walking — [V1 · 13:01](https://youtu.be/eKVcygzipiE?t=781)
+- Granby roll — [V1 · 14:31](https://youtu.be/eKVcygzipiE?t=871)
+- Gorilla walk — [V1 · 16:13](https://youtu.be/eKVcygzipiE?t=973)
+- Head spring — [V1 · 19:05](https://youtu.be/eKVcygzipiE?t=1145)
+- Chain the patterns together — [V1 · 25:40](https://youtu.be/eKVcygzipiE?t=1540)
+
+### B. Stand up → take down (12)
+
+- Duck-under → rear body lock — [V17 · 1:34](https://youtu.be/xGSVfwj1z2I?t=94), [V20 · 0:29](https://youtu.be/_X3ZQJk9QZk?t=29)
+- Duck-under → don't get caught in the guillotine — [V17 · 4:39](https://youtu.be/xGSVfwj1z2I?t=279)
+- Rear body lock → take them to the mat — [V17 · 5:37](https://youtu.be/xGSVfwj1z2I?t=337), [V29 · 0:00](https://youtu.be/coa9MpcPFew?t=0)
+- Rear body lock → S-grip → lift, rotate → kick the ankle (foot sweep) — [V6 · 0:58](https://youtu.be/ECZ6msR_fpc?t=58)
+- Rear body lock → track their steps → sweep the unweighted foot — [V6 · 2:01](https://youtu.be/ECZ6msR_fpc?t=121)
+- Rear body lock → back take and control — [V29 · 2:04](https://youtu.be/coa9MpcPFew?t=124)
+- Rear body lock → suplex — [V29 · 2:39](https://youtu.be/coa9MpcPFew?t=159)
+- Rear body lock → re-attack the legs — [V29 · 3:57](https://youtu.be/coa9MpcPFew?t=237)
+- Single leg → circle behind → lock the hands → backstep → sit them down — [V41 · 3:10](https://youtu.be/__s1HQI1oK8?t=190)
+- Single leg → lock around the waist → wedge → sit over the knee — [V41 · 4:50](https://youtu.be/__s1HQI1oK8?t=290)
+- Single leg → sticky hook → step deeper → sit them down — [V41 · 5:40](https://youtu.be/__s1HQI1oK8?t=340)
+- Collar and elbow → osoto gari → they drive back → harai goshi — [V33 · 0:00](https://youtu.be/v7ddcMpWehI?t=0)
+
+### C. Wrestle up (from seated guard) (13)
+
+- Wrestle up from seated guard — [V11 · 0:51](https://youtu.be/WNXBBag37eo?t=51), [V20 · 14:16](https://youtu.be/_X3ZQJk9QZk?t=856)
+- Wrestle up → they sprawl → counter — [V11 · 1:50](https://youtu.be/WNXBBag37eo?t=110)
+- Wrestle up → they whizzer → deal with it — [V11 · 3:31](https://youtu.be/WNXBBag37eo?t=211)
+- Wrestle up → finish the takedown safely — [V11 · 4:26](https://youtu.be/WNXBBag37eo?t=266)
+- Wrestle up → foot sweeps — [V11 · 7:21](https://youtu.be/WNXBBag37eo?t=441)
+- Arm drag → wrestle up from guard — [V24 · 0:00](https://youtu.be/CDZNOwABfq8?t=0)
+- Single leg → they sprawl → kosoto hook → shelf the leg — [V30 · 0:29](https://youtu.be/l-PEzJsb-2c?t=29)
+- Shelved single → build to the waist → double leg — [V30 · 2:08](https://youtu.be/l-PEzJsb-2c?t=128)
+- Shelved single → hooks → power half → back — [V30 · 2:23](https://youtu.be/l-PEzJsb-2c?t=143)
+- Dogfight single leg → work behind → hooks — [V30 · 5:52](https://youtu.be/l-PEzJsb-2c?t=352)
+- Strong whizzer → scoop under the body → hooks → power half — [V30 · 6:36](https://youtu.be/l-PEzJsb-2c?t=396)
+- Whizzer lifts you → dive under → scoop the far leg → back take — [V30 · 8:16](https://youtu.be/l-PEzJsb-2c?t=496)
+- Back take safety → lock the ride before the power half — [V30 · 10:25](https://youtu.be/l-PEzJsb-2c?t=625)
+
+### D. From guard (bottom) → sweep or submit (17)
+
+- Overhook → sumi-gaeshi — [V16 · 0:49](https://youtu.be/lxrc3I7JjVk?t=49)
+- Sumi-gaeshi → they base out → enter the legs, wrestle up or front headlock — [V16 · 4:34](https://youtu.be/lxrc3I7JjVk?t=274)
+- Sumi-gaeshi → they hop the knees aside → follow up — [V16 · 8:37](https://youtu.be/lxrc3I7JjVk?t=517)
+- Octopus guard → block the posting arm → hip-bump sweep — [V36 · 0:28](https://youtu.be/PwzqqnWESxw?t=28)
+- Octopus guard → they drop the hip → hip bump to side control — [V36 · 1:46](https://youtu.be/PwzqqnWESxw?t=106)
+- Guard → near-side triangle entry — [V7 · 1:12](https://youtu.be/M8fNXpS6feg?t=72)
+- Guard → far-side triangle entry — [V7 · 1:55](https://youtu.be/M8fNXpS6feg?t=115)
+- Triangle → finish it — [V7 · 3:15](https://youtu.be/M8fNXpS6feg?t=195)
+- Front triangle (for short legs) — [V27 · 0:16](https://youtu.be/DOjT8k4HhQU?t=16)
+- Wrong-side triangle — [V27 · 3:14](https://youtu.be/DOjT8k4HhQU?t=194)
+- Ankle sankaku — [V27 · 5:52](https://youtu.be/DOjT8k4HhQU?t=352)
+- Back triangle — [V27 · 7:55](https://youtu.be/DOjT8k4HhQU?t=475)
+- Spiderweb → armbar attacks — [V25 · 7:53](https://youtu.be/Sh2UcviWJGE?t=473)
+- Troy-bar grip → arm saddle → armbar — [V38 · 1:25](https://youtu.be/Vb5wX2Vf1Wc?t=85)
+- Bottom side control → buggy choke: fix mistake 1 — [V19 · 0:14](https://youtu.be/MjKERx4N4mY?t=14)
+- Buggy choke: fix mistake 2 — [V19 · 1:55](https://youtu.be/MjKERx4N4mY?t=115)
+- Buggy choke: fix mistake 3 — [V19 · 3:52](https://youtu.be/MjKERx4N4mY?t=232)
+
+### E. Pass the open guard (13)
+
+- K-guard → pass without getting leg-locked — [V2 · 0:35](https://youtu.be/VA_csQEmYXc?t=35), [V2 · 1:48](https://youtu.be/VA_csQEmYXc?t=108)
+- K-guard → alternative pass — [V2 · 3:14](https://youtu.be/VA_csQEmYXc?t=194)
+- Headquarters → go vertical → invert → wedge → back take — [V32 · 1:11](https://youtu.be/e1ZW2vQniKk?t=71)
+- Headquarters → they stay on the hip → backstep → pass — [V32 · 5:15](https://youtu.be/e1ZW2vQniKk?t=315)
+- Control the bottom leg — [V10 · 0:00](https://youtu.be/M0rY6gZ0ehQ?t=0)
+- Neutralise their frames — [V10 · 1:32](https://youtu.be/M0rY6gZ0ehQ?t=92)
+- Tripod pass — [V10 · 3:28](https://youtu.be/M0rY6gZ0ehQ?t=208)
+- Secure the pass — [V10 · 5:53](https://youtu.be/M0rY6gZ0ehQ?t=353)
+- Guard pass 1 (vs the Monkey King) — [V13 · 0:43](https://youtu.be/BQOW1ZIHVx0?t=43)
+- Guard pass 2 — [V13 · 2:59](https://youtu.be/BQOW1ZIHVx0?t=179)
+- Elbow pass — [V20 · 13:07](https://youtu.be/_X3ZQJk9QZk?t=787)
+- High-step pass → cartwheel back take — [V24 · 6:00](https://youtu.be/CDZNOwABfq8?t=360)
+- Flatten them → high step → knee slide → pass (vs Felipe Pena) — [V40 · 0:29](https://youtu.be/4q990jVDLk4?t=29)
+
+### F. Pressure pass (half guard, body lock) (8)
+
+- Heavy pressure passing, part 1 — [V18 · 1:31](https://youtu.be/A3A5MLIA_Q0?t=91)
+- Heavy pressure passing, part 2 — [V18 · 10:47](https://youtu.be/A3A5MLIA_Q0?t=647)
+- How to feel heavy on top — [V18 · 19:44](https://youtu.be/A3A5MLIA_Q0?t=1184)
+- Heavy pressure passing, part 3 — [V18 · 21:17](https://youtu.be/A3A5MLIA_Q0?t=1277)
+- Body lock → enter half guard — [V26 · 0:12](https://youtu.be/we3wrU-Ctbw?t=12)
+- Body lock pass → next step — [V26 · 3:30](https://youtu.be/we3wrU-Ctbw?t=210)
+- Body lock → near-side underhook → pass — [V26 · 4:14](https://youtu.be/we3wrU-Ctbw?t=254)
+- Keep the passing pressure on — [V25 · 17:57](https://youtu.be/Sh2UcviWJGE?t=1077)
+
+### G. From mount → submit (8)
+
+- Mount → counter the knee-elbow escape — [V4 · 1:26](https://youtu.be/sTn25xj9UGw?t=86)
+- Mount → counter the kipping escape — [V4 · 2:56](https://youtu.be/sTn25xj9UGw?t=176)
+- Mount → open their underhooks — [V4 · 4:22](https://youtu.be/sTn25xj9UGw?t=262), [V4 · 7:31](https://youtu.be/sTn25xj9UGw?t=451)
+- Mount → armbar — [V4 · 8:48](https://youtu.be/sTn25xj9UGw?t=528)
+- Mount → triangle — [V4 · 11:54](https://youtu.be/sTn25xj9UGw?t=714)
+- Mount → kata-gatame — [V4 · 15:02](https://youtu.be/sTn25xj9UGw?t=902)
+- Mount → chain the submissions — [V4 · 18:07](https://youtu.be/sTn25xj9UGw?t=1087)
+- Mount → isolate a limb — [V13 · 5:14](https://youtu.be/BQOW1ZIHVx0?t=314)
+
+### H. Side control or north-south → submit (6)
+
+- Arm-triangle (kata-gatame): the usual flaws — [V31 · 0:00](https://youtu.be/yWX1TRm67S8?t=0)
+- Arm-triangle: the improved version — [V31 · 3:45](https://youtu.be/yWX1TRm67S8?t=225)
+- Arm-triangle: pressure and angle — [V31 · 6:08](https://youtu.be/yWX1TRm67S8?t=368)
+- Arm-triangle: finish — [V31 · 9:52](https://youtu.be/yWX1TRm67S8?t=592)
+- Arm-triangle: troubleshooting and drills — [V31 · 13:16](https://youtu.be/yWX1TRm67S8?t=796)
+- North-south position — [V25 · 1:35](https://youtu.be/Sh2UcviWJGE?t=95)
+
+### I. Front headlock → choke (13)
+
+- Front headlock → anaconda set-up — [V8 · 0:00](https://youtu.be/OWVMvV4gmIo?t=0)
+- Anaconda → roll — [V8 · 1:28](https://youtu.be/OWVMvV4gmIo?t=88)
+- Anaconda → finish — [V8 · 2:30](https://youtu.be/OWVMvV4gmIo?t=150)
+- Front headlock → chin strap → high-wrist guillotine — [V14 · 1:44](https://youtu.be/BP7uTM-nmxI?t=104)
+- They shoot → chin strap → arm-in guillotine → closed guard — [V37 · 4:14](https://youtu.be/bEo7bj0lxUY?t=254)
+- Seated kata-gatame: mechanics — [V12 · 1:03](https://youtu.be/x9r0K-2_emQ?t=63)
+- Seated kata-gatame → finish — [V12 · 3:13](https://youtu.be/x9r0K-2_emQ?t=193)
+- Seated kata-gatame → follow to top — [V12 · 4:49](https://youtu.be/x9r0K-2_emQ?t=289)
+- Seated kata-gatame → anaconda — [V12 · 5:56](https://youtu.be/x9r0K-2_emQ?t=356)
+- Seated kata-gatame → take the back — [V12 · 10:02](https://youtu.be/x9r0K-2_emQ?t=602)
+- The Nickotine — [V3 · 0:27](https://youtu.be/Fqp5kpoS2-I?t=27)
+- The Nickotine: the key detail — [V3 · 8:45](https://youtu.be/Fqp5kpoS2-I?t=525)
+- Tighten the d'arce — [V25 · 22:25](https://youtu.be/Sh2UcviWJGE?t=1345)
+
+### J. High ground (seated top on the turtle) (10)
+
+- Seated high ground — [V21 · 0:29](https://youtu.be/5hndeCexV6E?t=29)
+- High ground → crucifix and kimura — [V21 · 1:27](https://youtu.be/5hndeCexV6E?t=87)
+- High ground → reverse omoplata — [V21 · 2:32](https://youtu.be/5hndeCexV6E?t=152)
+- High ground → reverse half guard — [V21 · 3:23](https://youtu.be/5hndeCexV6E?t=203)
+- High ground → guillotines and d'arce — [V21 · 5:07](https://youtu.be/5hndeCexV6E?t=307)
+- High ground → more submissions — [V21 · 6:15](https://youtu.be/5hndeCexV6E?t=375)
+- High ground → back takes and twisters — [V21 · 7:33](https://youtu.be/5hndeCexV6E?t=453)
+- Advanced d'arce set-ups — [V21 · 12:26](https://youtu.be/5hndeCexV6E?t=746)
+- Anaconda and smothering — [V21 · 15:05](https://youtu.be/5hndeCexV6E?t=905)
+- Shin-to-shin set-ups — [V21 · 16:47](https://youtu.be/5hndeCexV6E?t=1007)
+
+### K. On top of the turtle → take the back (6)
+
+- Turtle → power half — [V28 · 1:00](https://youtu.be/pIx6-xoDifI?t=60)
+- Power half → forehead post → knee cut → shake them off — [V28 · 2:49](https://youtu.be/pIx6-xoDifI?t=169)
+- Funky back take 1 — [V23 · 0:00](https://youtu.be/ilzUgeTe54Q?t=0)
+- Funky back take 2 (from the sumi-gaeshi) — [V23 · 3:04](https://youtu.be/ilzUgeTe54Q?t=184)
+- Rau drag — [V20 · 3:20](https://youtu.be/_X3ZQJk9QZk?t=200)
+- Turtle → shallow kimura → yoko sankaku → triangle — [V34 · 1:00](https://youtu.be/UinlUsDrrmA?t=60)
+
+### L. From the back → choke (6)
+
+- Top-side body triangle — [V5 · 2:36](https://youtu.be/kitboNiSLq0?t=156)
+- Arm switch — [V5 · 7:28](https://youtu.be/kitboNiSLq0?t=448)
+- Hand fighting — [V5 · 10:43](https://youtu.be/kitboNiSLq0?t=643)
+- Torso control and retention — [V5 · 14:53](https://youtu.be/kitboNiSLq0?t=893)
+- Finish the rear naked choke — [V5 · 20:51](https://youtu.be/kitboNiSLq0?t=1251), [V20 · 5:01](https://youtu.be/_X3ZQJk9QZk?t=301)
+- Rear naked choke vs their defence — [V25 · 6:07](https://youtu.be/Sh2UcviWJGE?t=367)
+
+### M. Enter the legs → leg lock (8)
+
+- False reap → inside heel hook — [V9 · 0:32](https://youtu.be/Ey1ogivIC_s?t=32)
+- Chris Wojcik's ADCC leg lock — [V9 · 2:27](https://youtu.be/Ey1ogivIC_s?t=147)
+- K-guard hook → they step in → false reap — [V39 · 0:41](https://youtu.be/nwHGAwRtKRI?t=41)
+- Knee shield blocked → foot on the hip → false reap — [V39 · 3:32](https://youtu.be/nwHGAwRtKRI?t=212)
+- False reap → they take the back → knee bar — [V39 · 6:01](https://youtu.be/nwHGAwRtKRI?t=361)
+- Z-lock → outside heel hook → toe hold or knee bar — [V22 · 0:29](https://youtu.be/Eeux0M2ev2Q?t=29)
+- Mexican toe hold stand-off — [V20 · 9:01](https://youtu.be/_X3ZQJk9QZk?t=541)
+- Craig Jones's heel hook vs Lovato — [V20 · 15:57](https://youtu.be/_X3ZQJk9QZk?t=957)
+
+### N. Defend and escape (14)
+
+- Guillotine: spot it early — [V15 · 1:01](https://youtu.be/KjN7ctdh_XI?t=61)
+- Guillotine: early-stage defence — [V15 · 2:33](https://youtu.be/KjN7ctdh_XI?t=153)
+- Guillotine: mid-stage defence — [V15 · 3:35](https://youtu.be/KjN7ctdh_XI?t=215)
+- Guillotine: late-stage defence — [V15 · 6:41](https://youtu.be/KjN7ctdh_XI?t=401)
+- Closed-guard guillotine defence — [V15 · 9:32](https://youtu.be/KjN7ctdh_XI?t=572)
+- False reap: defend it — [V35 · 0:00](https://youtu.be/3LQiZjkfYwM?t=0)
+- False reap → backstep counter — [V35 · 1:45](https://youtu.be/3LQiZjkfYwM?t=105)
+- False reap → take the back from top — [V35 · 3:53](https://youtu.be/3LQiZjkfYwM?t=233)
+- Emergency 50/50 defence — [V35 · 6:20](https://youtu.be/3LQiZjkfYwM?t=380)
+- False reap → alternative guard controls — [V35 · 8:18](https://youtu.be/3LQiZjkfYwM?t=498)
+- Power half on you → frame → pummel the head in → barrel roll — [V28 · 4:34](https://youtu.be/pIx6-xoDifI?t=274)
+- They duck under → leg between theirs → back roll to top — [V33 · 2:19](https://youtu.be/v7ddcMpWehI?t=139)
+- Armbar on you → rotate the thumb along the mat — [V38 · 2:28](https://youtu.be/Vb5wX2Vf1Wc?t=148)
+- Armbar escape (Nicky Rod) — [V25 · 16:32](https://youtu.be/Sh2UcviWJGE?t=992)
+
+Timestamps come from each video's chapters. Thirteen videos have no chapters, so their timestamps come from the narration. The playlist's training-camp vlog is left out because it teaches no techniques.
